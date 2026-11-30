@@ -127522,9 +127522,409 @@
       "status": "pending",
       "firstSeenAt": 1795986590.813607,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6x29nl15n9po",
+      "provider": "BBC",
+      "title": "Flights delayed across US on one of busiest travel days of the year More than 3 million people were expected to pass through US airports on Sunday, as foul weather and large numbers of passengers led to flight delays. 1 hr ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2017508,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6zjrp3lk84zo",
+      "provider": "BBC",
+      "title": "Kim Jong Un to visit China, says state media This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June. 35 mins ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2017758,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwe9kdjzex99o",
+      "provider": "BBC",
+      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old. 4 hrs ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2020667,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx2rd4glgy0o",
+      "provider": "BBC",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis. 5 hrs ago Middle East",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2021115,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm792ldwj01do",
+      "provider": "BBC",
+      "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+      "status": "pending",
+      "firstSeenAt": 1796006470.202464,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c64gn0lkvzq9o",
+      "provider": "BBC",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2024782,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxnv4ej21zrpo",
+      "provider": "BBC",
+      "title": "Man in 90s dies after house fire in County Donegal",
+      "status": "pending",
+      "firstSeenAt": 1796006470.202493,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cjy5xpn0n9pko",
+      "provider": "BBC",
+      "title": "What's a tax code? And why you should check yours Millions of people will receive their tax code digitally rather than through the post from February.",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2025313,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/formula1/articles/cwe85zdmgzjeo",
+      "provider": "BBC",
+      "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2027779,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/tennis/articles/c6174941dke1o",
+      "provider": "BBC",
+      "title": "Musetti leads Italy to fourth straight Davis Cup",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2028167,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm9d75xx5x33o",
+      "provider": "BBC",
+      "title": "6 hrs ago 'My blood was boiling' - AI photos of broken items used in refund claims against small businesses It can be difficult for businesses to call out suspected use of AI in refund claims, experts say. 6 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2650254,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckz6q0gpdlywo",
+      "provider": "BBC",
+      "title": "16 hrs ago Pupils take AI education plea to Downing Street Gateshead and Birtley schools want AI lessons to prepare pupils for \"careers that don't exist yet\". 16 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2650578,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq0l3k5xe2j9o",
+      "provider": "BBC",
+      "title": "17 hrs ago Fire service's festive lithium-ion battery warning Hampshire and Isle of Wight firefighters say they have dealt with more than 70 incidents this year. 17 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2650754,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw62pd3dperyo",
+      "provider": "BBC",
+      "title": "19 hrs ago Future pilots hope RAF will still need them in the cockpit Teenagers eyeing careers in the air force are facing a future of unmanned jets and AI technology. 19 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2650912,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6pw47q19kngo",
+      "provider": "BBC",
+      "title": "1 day ago Human tutors beat AI at difficult maths teaching Students were less stressed and solved more problems with help from a human teacher, study shows. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.265107,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6074pyreg2eo",
+      "provider": "BBC",
+      "title": "1 day ago Burnham's No 10 influencer row shows reach matters - but so does scrutiny Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far? 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2651246,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c920x6071g10o",
+      "provider": "BBC",
+      "title": "2 days ago Babydoll singer lands longest-running UK number one by Welsh artist in 56 years Jamie Miller, originally from Cardiff, claims the top spot in the UK singles chart for the sixth week. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.2651415,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckz74123x2jvo",
+      "provider": "BBC",
+      "title": "2 days ago Chicken Shop Date: The perfect end or a disappointing send-off? Amelia Dimoldenberg has called time on her hit YouTube series Chicken Shop Date after more than a decade. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.265158,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwdr1k28z4p3o",
+      "provider": "BBC",
+      "title": "2 days ago AI use risks eroding police skills, report warns Newly trained officers may never learn key policing skills if they rely on AI, a report warns. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796006470.265176,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/au-kam-san-macau-politician-jailed-china",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3731582,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/nov/30/jess-wilson-sworn-in-premier-victoria-state-election-historic-victory-politics",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3732357,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/nov/30/pauline-hanson-names-liberal-party-defector-colleen-harkin-leader-one-nation-victoria-state-election-politics-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3732488,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/nov/30/beau-lamarre-condon-mother-coleen-lamarre-spoke-code-court-hears-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.373261,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/nov/30/harry-styles-fan-hospitalised-balcony-fall-melbourne-concert-marvel-stadium",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.373273,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/nov/30/victoria-state-election-2026-labor-alp-pay-back-millions-vec-victorian-electoral-commission",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3732858,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/triumph-right-in-spain-shockwaves-europe",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3733149,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3733516,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/education/2026/nov/30/children-as-young-as-five-to-learn-digital-skills-in-national-curriculum-revamp-in-england",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3735485,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/chile-arrests-french-runners-trespassing-giant-of-tarapaca-atacama-desert",
+      "provider": "The Guardian",
+      "title": "Chile arrests French runners for allegedly trespassing on 600-year-old ‘Giant of Tarapaca’ artwork",
+      "status": "pending",
+      "firstSeenAt": 1796006470.3738127,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/tv-and-radio/2026/nov/29/heal-with-the-princess-of-wales-review-meghan-harry-must-be-wailing-weeping",
+      "provider": "The Guardian",
+      "title": "Heal with the Princess of Wales review – Meghan and Harry must be absolutely wailing and weeping at this",
+      "status": "pending",
+      "firstSeenAt": 1796006470.373839,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/deputy-premier-nationals-danny-obrien-one-nation-voters-distrust/107156530",
+      "provider": "ABC News Australia",
+      "title": "Voter distrust a focus for Victorian Nationals amid record One Nation vote",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8247733,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/beau-lamarre-condon-mother-coleen-lamarre-bail-relaxed/107441858",
+      "provider": "ABC News Australia",
+      "title": "Beau Lamarre-Condon's mother has bail conditions relaxed",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8248806,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/miscarriage-prevention-drug-utrogestan-added-to-pbs/107441616",
+      "provider": "ABC News Australia",
+      "title": "Cost of miscarriage prevention drug slashed to $25 per script",
+      "status": "pending",
+      "firstSeenAt": 1796006470.824917,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/taipan-crash-report-exposes-failures/107442318",
+      "provider": "ABC News Australia",
+      "title": "Damning inquiry exposes failures before fatal Taipan crash",
+      "status": "pending",
+      "firstSeenAt": 1796006470.824998,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/qld-parents-protest-gold-coast-stomping-penalties/107441898",
+      "provider": "ABC News Australia",
+      "title": "Push for stomping to face stronger penalties following alleged attack on 15yo",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8250306,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/kim-jong-un-to-make-state-visit-to-china/107442278",
+      "provider": "ABC News Australia",
+      "title": "Kim Jong Un to make state visit to China",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8250637,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/right-wing-parties-lead-incumbent-pedro-s%C3%A1nchez/107441054",
+      "provider": "ABC News Australia",
+      "title": "Socialists ousted from power by conservatives in Spain",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8250952,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/sunshine-coast-ebike-crisis-police-crackdown/107422082",
+      "provider": "ABC News Australia",
+      "title": "Trail bikes, tow trucks deployed for 'e-bikes crisis' in Qld beachside town",
+      "status": "pending",
+      "firstSeenAt": 1796006470.825123,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/40-year-anniversary-pope-john-paul-2-visit-to-alice-springs/107439990",
+      "provider": "ABC News Australia",
+      "title": "40 years after pope's visit to Alice Springs, his words still resonate",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8252466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/qld-police-union-watch-house-overcrowding/107442342",
+      "provider": "ABC News Australia",
+      "title": "'Outrageous' watch house overcapacity on first day of Queensland bail reforms",
+      "status": "pending",
+      "firstSeenAt": 1796006470.825629,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/former-lgh-nurse-richard-john-guy-appeal-fails/107442402",
+      "provider": "ABC News Australia",
+      "title": "Former nurse fails to overturn conviction for indecently assaulting child",
+      "status": "pending",
+      "firstSeenAt": 1796006470.825669,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/man-pleads-guilty-to-stabbing-murder-of-scot-phillips/107442100",
+      "provider": "ABC News Australia",
+      "title": "Stabbing murder guilty plea after 19yo lured outside by power cut",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8257043,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/exmouth-workers-priced-out-of-rentals-sleeping-in-swags/107422564",
+      "provider": "ABC News Australia",
+      "title": "Tourist town workers priced out of rentals and sleeping in swags",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8258846,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/homebirth-insurance-changes-impacting-regional-women/107435794",
+      "provider": "ABC News Australia",
+      "title": "Changes to midwives' insurance raise fears freebirths will become more common",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8260958,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328",
+      "provider": "ABC News Australia",
+      "title": "Salmon industry offers $20m in compensation for antibiotic use",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8261538,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/outback-queensland-fertiliser-plant-approved-reduce-imports/107435114",
+      "provider": "ABC News Australia",
+      "title": "Outback fertiliser plant aims to reduce Australia's reliance on imports",
+      "status": "pending",
+      "firstSeenAt": 1796006470.826185,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/boxing-jermell-charlo-tim-tszyu-fight-chance-washed-dead/107442076",
+      "provider": "ABC News Australia",
+      "title": "US boxing star Charlo labels long-awaited Tszyu fight 'washed and dead'",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8262515,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/rugby-sevens-dubai-world-series-australia-third-japan/107441634",
+      "provider": "ABC News Australia",
+      "title": "Aussie world champs claim bronze after shock loss to Japan at Dubai 7s",
+      "status": "pending",
+      "firstSeenAt": 1796006470.826282,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/tingle-forest-prescribed-burns-backdown/107439900",
+      "provider": "ABC News Australia",
+      "title": "Rare tingle forest off the prescribed burn list for now",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8263116,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-11-30/salibury-downs-station-sold-to-conservation-group/107439946",
+      "provider": "ABC News Australia",
+      "title": "'Magic' outback station bought by private conservation group",
+      "status": "pending",
+      "firstSeenAt": 1796006470.8263726,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 3,
+  "section_index": 4,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
