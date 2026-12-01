@@ -128450,9 +128450,905 @@
       "status": "pending",
       "firstSeenAt": 1796041098.459742,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw30gv1myq3vo",
+      "provider": "BBC",
+      "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+      "status": "pending",
+      "firstSeenAt": 1796092159.09554,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9kgmz28x484o",
+      "provider": "BBC",
+      "title": "What Spain's election means for Europe Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right. 7 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1796092159.095576,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvze760e47ddo",
+      "provider": "BBC",
+      "title": "Los Angeles braces for 'life-threatening' storms and flash floods Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves. 23 mins ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1796092159.095594,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6vg2vnz3vg5o",
+      "provider": "BBC",
+      "title": "India could get a bigger parliament - but will that make democracy stronger? India plans to expand parliament, but will more MPs strengthen democracy without reforms to ensure accountability and scrutiny? 2 hrs ago India",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0956225,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261125-the-oldest-bakery-in-the-us-still-makes-the-countrys-oldest-cookies",
+      "provider": "BBC",
+      "title": "This bakery still makes the US's oldest cookies Moravian biscuits have been made for Christmas for more than 250 years in Winston-Salem, North Carolina. So why do so few people outside of the region know about them?",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0956743,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmly74nvjglzo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0959356,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9d762pew2zo",
+      "provider": "BBC",
+      "title": "Bodies of woman and two children found in Sydney a day after husband drowned while fishing Two children have been found dead in an apartment hours after their mother's body was pulled from the ocean. 2 hrs ago Australia",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0959609,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cjn50165p149o",
+      "provider": "BBC",
+      "title": "Death of former manager Paul McGuinness an 'incalculable loss' - U2 Paul McGuinness, who managed U2 for 35 years, has died aged 75. 4 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0959773,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crx270jgdpjvo",
+      "provider": "BBC",
+      "title": "Russell Brand accuser speaks out to criticise use of rape myths in court Saima Afzal has waived her anonymity to speak about her experience to Channel 4 News. 4 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0959928,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6rrgeevnw8lo",
+      "provider": "BBC",
+      "title": "'Slopaganda' named Oxford word of the year 2026 It describes low quality propaganda produced using AI and distributed online, said Oxford University Press. 4 hrs ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0960095,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr0jxd6w5zevo",
+      "provider": "BBC",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time A 36-year-old woman has been charged with attempted murder for the shooting in March. 6 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1796092159.096026,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck0531v1551yo",
+      "provider": "BBC",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns. 4 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0960422,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckregx21n237o",
+      "provider": "BBC",
+      "title": "John Wayne's name could be removed from California airport California officials will soon vote on stripping the movie star's name from a Santa Ana airport over past remarks about race.",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0962737,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cv1j6wlneg4yo",
+      "provider": "BBC",
+      "title": "'People made it seem like an El Dorado already': Why content creators are visiting Burkina Faso Despite travel warnings, content creators from around the world have been drawn to Burkina Faso.",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0963304,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx2el4knly2o",
+      "provider": "BBC",
+      "title": "Eight people arrested for allegedly assisting fugitive who gunned down police",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0963433,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvn0dg9yzedro",
+      "provider": "BBC",
+      "title": "Canada 'disappointed' after losing global sports events over Russian athlete restrictions",
+      "status": "pending",
+      "firstSeenAt": 1796092159.096355,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm2l5pxvw0xlo",
+      "provider": "BBC",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "status": "pending",
+      "firstSeenAt": 1796092159.096367,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm8x012rged9o",
+      "provider": "BBC",
+      "title": "US issues rare warning over risks of doing business in China The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0963917,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmlywr43871do",
+      "provider": "BBC",
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0964046,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c68x019reje4o",
+      "provider": "BBC",
+      "title": "Man City contact Pro Ref over incidents v Arsenal Manchester City ask for an explanation over five incidents during Sunday's draw with Arsenal in a letter to the Premier League referees' body.",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0966506,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cqj6lnnlj0w2o",
+      "provider": "BBC",
+      "title": "VAR-style manager challenges set for EFL Trophy trial",
+      "status": "pending",
+      "firstSeenAt": 1796092159.096665,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c64gnwre1z9wo",
+      "provider": "BBC",
+      "title": "Tactics, January spending and financial fears as Man Utd face relegation fight",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0966775,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cv0l37ke4k7do",
+      "provider": "BBC",
+      "title": "Why Chelsea are backing Alonso despite another difficult run",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0967004,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmvg2vvjpwv6o",
+      "provider": "BBC",
+      "title": "Dirty Sanchez co-star 'overwhelmed' by support for Pancho ahead of funeral Mathew Pritchard says he's known Pancho since he was 14 and saw him as a little brother.",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0967877,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmze7604xre3o",
+      "provider": "BBC",
+      "title": "Fashion Awards 2026: Stars on the red carpet in pictures",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0968025,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm0qjp4keyx4o",
+      "provider": "BBC",
+      "title": "Outlander's Sam Heughan to feature in latest Lord of the Rings film",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0968168,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckqx5glpvj8do",
+      "provider": "BBC",
+      "title": "Sir Tom Jones and Michael Sheen hometowns vying for £3m culture prize",
+      "status": "pending",
+      "firstSeenAt": 1796092159.0968294,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck5y193llx7ro",
+      "provider": "BBC",
+      "title": "Pedro Pascal speaks of grief about his mother's death The star describes how he has struggled with his mother's loss - and has had therapy - almost all his life. 11 hrs ago World",
+      "status": "pending",
+      "firstSeenAt": 1796092159.145796,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3ewv4nkw8dno",
+      "provider": "BBC",
+      "title": "BBC funding must be 'fair to everyone', PM says after licence fee speculation",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1460142,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9ly4zz6vr22o",
+      "provider": "BBC",
+      "title": "PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1460392,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckgj3d11q085o",
+      "provider": "BBC",
+      "title": "9 hrs ago RSC designer's archive to be opened to the public The grant will enable the Shakespeare Birthplace Trust to catalogue the work of Abd'Elkader Farrah. 9 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.146372,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cky86v582706o",
+      "provider": "BBC",
+      "title": "9 hrs ago Child abuse survivor 'incensed' at Edwards' coverage A campaigner is petitioning for Channel 4 and the Observer to not publish their stories about Huw Edwards 9 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1463888,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmde1g6gedllo",
+      "provider": "BBC",
+      "title": "9 hrs ago Politicians clash over Strabane's withdrawal from UK Town of Culture Unionists have criticised SDLP, Sinn Féin and independent councillors who voted to withdraw Strabane's bid last week. 9 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1464043,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwx2el5mvezmo",
+      "provider": "BBC",
+      "title": "10 hrs ago Grimsby submits Town of Culture bid It will be judged in the large towns category, competing against Basildon, Birkenhead and Rotherham. 10 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1464198,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr868l008epno",
+      "provider": "BBC",
+      "title": "15 hrs ago Inside cinema where Beatles and Stones played Campaigners launch a new fundraising initiative to try to buy the Reel cinema in Plymouth. 15 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1464474,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9d7xgn3qx2o",
+      "provider": "BBC",
+      "title": "20 hrs ago The bookshop bringing love stories to the high street Lizzie Champion is the owner of Kiss and Tell Books, Shrewsbury's first romance-only bookshop. 20 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1464736,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmd91x3zey45o",
+      "provider": "BBC",
+      "title": "20 hrs ago How a red dress and river views inspired crafters A global art scheme inspires crafters to stitch and celebrate their home town. 20 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1464894,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6792vpj8v42o",
+      "provider": "BBC",
+      "title": "23 hrs ago One man's search to identify late mother's mystery cello music Ben Tyers turned to social media hoping someone could solve a mystery musical puzzle. 23 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1465046,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm792vy4dw7do",
+      "provider": "BBC",
+      "title": "1 day ago Tank fundraising about half way complete The King Tiger has been at the Tank Museum in Bovington since the 1950s. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1796092159.1465323,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/machado-issues-come-home-and-help-plea-to-venezuelas-8m-expatriates",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3197663,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/meta-smart-glasses-theft-canada",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3197813,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.319846,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3199198,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/01/race-to-save-king-jarrah-south-tree-wa-transplanting-sapwood",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.319932,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/01/woman-dead-sydney-wedding-cake-rock-two-children-deceased-riverwood-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3199437,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3199549,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/01/victoria-election-jess-wilson-pledge-to-scrap-first-nations-treaty-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3199668,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/netflix-italian-court-michelangelo-joke",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3199944,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/vox-party-spain-future-sanchez-stands-down",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3200066,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/ulf-kristersson-reelected-sweden-pm-centre-party-switches-support",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3200185,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/nov/30/kent-pupil-referred-prevent-singing-irish-protest-song-school-assembly",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3200417,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/education/2026/nov/30/powell-education-curriculum-analysis-gove-legacy",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3202121,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/nov/30/criminal-inquiry-post-office-horizon-scandal-suspects",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.320224,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/education/2026/nov/30/gcse-exam-time-cut-england-curriculum-education",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3202353,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/nov/30/labour-unions-public-sector-pay-real-terms-cut",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3202474,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/nov/30/delia-smith-campaign-against-norfolk-datacentre-ai-risks",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.320259,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3202932,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3203187,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/thomas-noguchi-coroner-dies-marilyn-monroe-rfk",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3203342,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/los-angeles-california-storm-remote-work",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3203516,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/united-nations-at-stalemate-in-vote-to-elect-new-secretary-general",
+      "provider": "The Guardian",
+      "title": "United Nations at stalemate in vote to elect new secretary general",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3204093,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/odesa-black-sea-blockade-vladimir-putin-city-unlivable-russia-ukraine-war-civilians",
+      "provider": "The Guardian",
+      "title": "Odesa’s residents bear brunt of Black Sea blockade as Putin seeks to make city unlivable",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3204322,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/nov/30/sanchez-defeat-latest-stage-of-centre-left-vertiginous-fall-across-eu",
+      "provider": "The Guardian",
+      "title": "EU’s centre left was once mighty; now it’s out of power almost everywhere. What went wrong?",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3204465,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/video/2026/nov/30/this-toxin-is-the-leading-suspect-in-the-rise-of-colorectal-cancer-among-under-50s-video",
+      "provider": "The Guardian",
+      "title": "This toxin is the leading suspect in the rise of colorectal cancer among under 50s - video",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3205085,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers",
+      "provider": "The Guardian",
+      "title": "Anthropic says it has cracked form of advanced data protection encryption",
+      "status": "pending",
+      "firstSeenAt": 1796092159.320523,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/nov/30/trump-silence-media",
+      "provider": "The Guardian",
+      "title": "double quotation mark This is how tyranny works",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3205605,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/nov/30/woman-who-alleges-russell-brand-raped-her-criticises-use-of-myths-in-court",
+      "provider": "The Guardian",
+      "title": "Woman who accused Russell Brand waives anonymity to condemn rape myths in court",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3205743,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/nov/30/iowa-lead-bomb-politics-opinion",
+      "provider": "The Guardian",
+      "title": "double quotation mark The detonation of 10,000lb of lead in Iowa reveals the rot in American politics",
+      "status": "pending",
+      "firstSeenAt": 1796092159.320588,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/nov/30/north-carolina-police-video-woman-dragged",
+      "provider": "The Guardian",
+      "title": "North Carolina police investigated after video shows woman dragged from home",
+      "status": "pending",
+      "firstSeenAt": 1796092159.3206232,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/ng-interactive/2026/nov/30/amazon-dark-patterns-price-fixing-lawsuits",
+      "provider": "The Guardian",
+      "title": "‘Almost impossible to escape’: how Amazon won millions of customers – then ensnared them",
+      "status": "pending",
+      "firstSeenAt": 1796092159.320638,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/victoria-election-results-greens-opposition-williamstown-victory/107445198",
+      "provider": "ABC News Australia",
+      "title": "Greens to be Victorian opposition as Labor's path closes",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5955763,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/federal-politics-live-blog-dec-1/107442794",
+      "provider": "ABC News Australia",
+      "title": "PM distances federal government from Labor's defeat in Victoria",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5956647,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/victoria-parliament-election-upper-house-legislative-council/107444504",
+      "provider": "ABC News Australia",
+      "title": "Victoria's upper house to be dominated by major parties after election",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5956872,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/nsw-police-investigate-women-children-deaths-in-sydney/107445188",
+      "provider": "ABC News Australia",
+      "title": "Mother and two children found dead day after father drowned",
+      "status": "pending",
+      "firstSeenAt": 1796092159.595726,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194",
+      "provider": "ABC News Australia",
+      "title": "Forced house sales a 'realistic scenario' in biggest price slump in 40 years",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5957642,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/australia-first-liver-transplant-terminal-bowel-cancer-meeniyan/107399216",
+      "provider": "ABC News Australia",
+      "title": "Death was certain for these neighbours until a medical change saved them",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5957966,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/dezi-freeman-police-investigation-eight-arrested-assistance/107445800",
+      "provider": "ABC News Australia",
+      "title": "Police arrest eight people accused of helping police killer Dezi Freeman",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5958524,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/nsw-sheriff-officer-stabbed-during-eviction-in-liverpool/107446380",
+      "provider": "ABC News Australia",
+      "title": "Sheriff's officer stabbed during eviction in Sydney's south-west",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5958824,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/cia-accused-of-cover-up-over-jfk-assassination/107445924",
+      "provider": "ABC News Australia",
+      "title": "CIA accused of cover-up over JFK assassination in congressional report",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5959022,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/tas-police-confirm-remains-belong-to-man-anthony-goodyer/107446414",
+      "provider": "ABC News Australia",
+      "title": "Human remains found by search group belong to different missing man",
+      "status": "pending",
+      "firstSeenAt": 1796092159.595956,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/productivity-problem-about-much-more-than-red-tape/107443524",
+      "provider": "ABC News Australia",
+      "title": "Discontent being driven by a stark decline in living standards",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5959752,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/asx-markets-business-live-news-december-1-2026/107445458",
+      "provider": "ABC News Australia",
+      "title": "Australian fashion retailer saved, David Jones axes loyalty program",
+      "status": "pending",
+      "firstSeenAt": 1796092159.596004,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/western-sydney-caught-up-in-data-centre-boom/107435452",
+      "provider": "ABC News Australia",
+      "title": "Western Sydney residents fight mega data centre planned near homes, schools",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5960224,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/inpex-ichthys-lng-gas-plant-infrared-camera-shows-pollution-nt/107426526",
+      "provider": "ABC News Australia",
+      "title": "Specialised camera captures pollution spewing into air over LNG plant",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5960512,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/nidal-hasan-stay-of-execution-fort-hood-military-shootings/107445308",
+      "provider": "ABC News Australia",
+      "title": "US judge pauses firing squad execution of Nidal Hasan",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5960796,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/yemen-holds-independence-day-rallies-as-houthis-advance/107445086",
+      "provider": "ABC News Australia",
+      "title": "As Houthis set sights on Aden, ABC hears from those vowing to 'defend the land'",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5961094,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/why-i-thrift-and-never-wear-black/107379432",
+      "provider": "ABC News Australia",
+      "title": "Why I thrift and never wear black",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5961618,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/what-are-ultraprocessed-foods-what-to-avoid/107293312",
+      "provider": "ABC News Australia",
+      "title": "The three food additives putting our health at risk",
+      "status": "pending",
+      "firstSeenAt": 1796092159.596201,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/christie-whelan-browne-all-about-eve-malthouse-theatre/107431366",
+      "provider": "ABC News Australia",
+      "title": "Christie Whelan Browne survives tough decade to land challenging role",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5962298,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/queensland-audit-report-unify-system-child-safety/107444248",
+      "provider": "ABC News Australia",
+      "title": "$187.6m Qld child safety system went live with 60 defects, audit finds",
+      "status": "pending",
+      "firstSeenAt": 1796092159.596517,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/celebrity-coroner-thomas-noguchi-dies-aged-99/107445808",
+      "provider": "ABC News Australia",
+      "title": "'Coroner to the stars' Thomas Noguchi dies aged 99",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5965502,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/two-arrested-police-allege-runover-attempt-whittlesea/107446226",
+      "provider": "ABC News Australia",
+      "title": "Two arrested after allegedly trying to run over police near Melbourne",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5965743,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/nsw-will-hopoate-faces-manly-court-on-child-assault-charges/107446250",
+      "provider": "ABC News Australia",
+      "title": "Ex-NRL player Hopoate pleads not guilty to assaulting child",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5966563,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/nt-education-minister-bans-high-school-womens-studies/107444186",
+      "provider": "ABC News Australia",
+      "title": "NT bans high school subject after 'outrageous, unacceptable' assignment",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5966837,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/adelaide-traffic-blocked-as-protesters-march-against-tree-chop/107445666",
+      "provider": "ABC News Australia",
+      "title": "Protestors march on city streets opposing tree felling for MotoGP track",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5967274,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/grid-boss-warns-of-reliability-as-coal-closures-escalate/107443724",
+      "provider": "ABC News Australia",
+      "title": "Energy market operator warns reliability at risk if renewable rollout runs over",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5967739,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/cricket-corey-rocchiccioli-bunnings-keeper-test-squad-lyon/107445370",
+      "provider": "ABC News Australia",
+      "title": "Australia's Lyon replacement labels himself a 'failed wicketkeeper'",
+      "status": "pending",
+      "firstSeenAt": 1796092159.596832,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/greens-back-eu-fta-sidelining-coalition/107444236",
+      "provider": "ABC News Australia",
+      "title": "Coalition sidelined as Greens back EU trade deal",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5968807,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/southern-bell-frog-returns-to-lower-murray/107401024",
+      "provider": "ABC News Australia",
+      "title": "Threatened frog returns to Lower Murray for the first time in decades",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5969114,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/sweden-prime-minister-kristersson-reinstated-far-right-support/107445794",
+      "provider": "ABC News Australia",
+      "title": "Swedish PM reinstated with far-right support after post-election deadlock",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5969434,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/hobart-council-abandons-airbnb-ban-scraps-bike-lanes/107442310",
+      "provider": "ABC News Australia",
+      "title": "Hobart's new council abandons Airbnb ban, scraps bike lanes",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5969713,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/mount-gambier-wheelchair-user-finds-humiliating-parking-sticker/107442238",
+      "provider": "ABC News Australia",
+      "title": "Wheelchair user finds 'humiliating' parking sticker on her car",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5970027,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/sydney-priest-huy-viet-nguyen-seriously-injured-after-attack/107444670",
+      "provider": "ABC News Australia",
+      "title": "Sydney priest seriously injured in 'unprovoked' attack",
+      "status": "pending",
+      "firstSeenAt": 1796092159.597046,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/hotham-hikers-rescue-australian-alps-walking-track/107445292",
+      "provider": "ABC News Australia",
+      "title": "Night rescue of 'poorly prepared' hiker lost near Mount Hotham",
+      "status": "pending",
+      "firstSeenAt": 1796092159.597071,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/estonia-closes-land-borders-to-russia/107442528",
+      "provider": "ABC News Australia",
+      "title": "Estonia closes land borders with Russia after sabotage attack",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5971,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/tian-jarrah-denniss-inquest-findings/107442054",
+      "provider": "ABC News Australia",
+      "title": "'More than just a number': Sister's plea after preventable custody death",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5971262,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/tasmania-liberty-bell-bay-smelter-concessions-rti/107337568",
+      "provider": "ABC News Australia",
+      "title": "Internal documents reveal concession wishlist in deal to buy failed smelter",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5971553,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/jenna-forrester-world-short-course-swimming-championships/107240276",
+      "provider": "ABC News Australia",
+      "title": "Birdwatching grounds Jenna Forrester as her career continues to soar",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5976565,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/werder-bremen-fans-accused-of-racism/107445496",
+      "provider": "ABC News Australia",
+      "title": "German football club condemns racism after alleged Nazi salutes",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5976892,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/graham-leads-aus-at-first-wheelchair-rugby-womens-world-champs/107438468",
+      "provider": "ABC News Australia",
+      "title": "After 49 years, wheelchair rugby has its first Women's World Championship",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5977204,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/former-tasmanian-treasury-secretary-says-stadium-unaffordable/107444024",
+      "provider": "ABC News Australia",
+      "title": "Hobart stadium project will cripple economy, ex-treasury boss says",
+      "status": "pending",
+      "firstSeenAt": 1796092159.59775,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-01/international-day-of-people-with-disability-ambassador-2026/107424042",
+      "provider": "ABC News Australia",
+      "title": "Disability ambassador says community has 'dreams, talents and so much to offer'",
+      "status": "pending",
+      "firstSeenAt": 1796092159.5979245,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
