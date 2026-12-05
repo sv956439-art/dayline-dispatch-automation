@@ -135130,9 +135130,505 @@
       "status": "pending",
       "firstSeenAt": 1796491482.0608842,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cv8e0507432jo",
+      "provider": "BBC",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8694203,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckreg03197ygo",
+      "provider": "BBC",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency. 2 hrs ago Technology",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8694558,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cklyezl0e366o",
+      "provider": "BBC",
+      "title": "Hezbollah says it is launching political movement to defend its existence It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon. 4 hrs ago Middle East",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8694694,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crgj3zn13qy1o",
+      "provider": "BBC",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson. 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1796512850.869482,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cqx2w4jwkvv1o",
+      "provider": "BBC",
+      "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+      "status": "pending",
+      "firstSeenAt": 1796512850.869555,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm5y1gl3n5e4o",
+      "provider": "BBC",
+      "title": "Frank stunned as Palace suffer late heartbreak twice in four days",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8695662,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c615ex72kw9ko",
+      "provider": "BBC",
+      "title": "Greece tax site temporarily taken offline over cyber-attack Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8700252,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cj62pdvd1zyeo",
+      "provider": "BBC",
+      "title": "Chaos, confusion and a game that nearly didn't happen Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8702652,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ckge3z3j1y47o",
+      "provider": "BBC",
+      "title": "Wiegman building England 2.0 as World Cup beckons",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8702765,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/formula1/articles/c6vg2jdj55q4o",
+      "provider": "BBC",
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8702958,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq0l3x4228y7o",
+      "provider": "BBC",
+      "title": "The Pakistani dramas winning fans in India – despite the divide Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8703618,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c804w1yykx2ko",
+      "provider": "BBC",
+      "title": "First look at Matthew Rhys in new BBC drama Dragon Slayers",
+      "status": "pending",
+      "firstSeenAt": 1796512850.8703725,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwz0kpzd3dmdo",
+      "provider": "BBC",
+      "title": "9 hrs ago Gold ring found in garden sold to museum for £15k The ring, thought to have been made between 1500 and 1700, was found in a garden and declared treasure. 9 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796512850.9229784,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crx20wvxpkk0o",
+      "provider": "BBC",
+      "title": "1 day ago Designer Sir Paul Smith pledges estate to foundation Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1796512850.9230356,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr62pdjl55p3o",
+      "provider": "BBC",
+      "title": "2 days ago Museum at old workhouse where Chaplin lived at risk The venue needs to raise £500,000 by the end of the year to secure a 999-year lease on the building. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796512850.9230485,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c61wrz3njvlgo",
+      "provider": "BBC",
+      "title": "2 days ago Licence fee decision will be made with cost of living in mind, PM says Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796512850.9230692,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqd01yg10xz0o",
+      "provider": "BBC",
+      "title": "2 days ago Can't rein them in: Sam Fender and Olivia Dean track named Radio 1's song of the year Female artists dominate, with Ella Langley and Zara Larsson also in the station's top three \"biggest songs\" of 2026. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796512850.9230912,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6ly5e89key8o",
+      "provider": "BBC",
+      "title": "2 days ago Jeff and Matt Stelling 'vulnerable' on TV race Jeff Stelling and his son Matt encountered some difficult moments on BBC One's Race Across the World. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796512850.9231057,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cklyewglje6jo",
+      "provider": "BBC",
+      "title": "2 days ago Unesco Roman site bids again after lottery refusal North Tyneside Council says it plans to submit a bid for £250,000 of Lottery cash by Christmas. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796512850.923118,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2983618,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2983742,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2983844,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/05/three-people-die-english-channel-crossings-two-days-girl-11",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2986104,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2986772,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/fort-hood-firing-squad-execution-hegseth",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2986965,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2987068,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/chicago-man-arrested-michigan-coast-guard-boat",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2987173,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/05/california-el-nino-winter",
+      "provider": "The Guardian",
+      "title": "California has already been rocked by El Niño this winter. But the danger is far from over",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2988641,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/05/jfk-assassination-november-1963-movie",
+      "provider": "The Guardian",
+      "title": "‘I want to lay something out for you’: was the mob involved in the JFK assassination?",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2988772,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/06/filicide-rates-are-increasing-in-australia-but-why-does-a-parent-kill-their-own-child",
+      "provider": "The Guardian",
+      "title": "Filicide rates are increasing in Australia. But why does a parent kill their own child?",
+      "status": "pending",
+      "firstSeenAt": 1796512851.2988992,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/australian-killed-in-pakistan-mine-terror-attack/107466834",
+      "provider": "ABC News Australia",
+      "title": "Australian among eight hostages killed after militants attack Pakistan mine",
+      "status": "pending",
+      "firstSeenAt": 1796512851.826549,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/why-balochistan-militants-took-australians-hostage-in-pakistan/107466186",
+      "provider": "ABC News Australia",
+      "title": "Why did militants in Pakistan take Australians hostage?",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8265803,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/documents-show-risk-to-economy-of-private-credit/107461292",
+      "provider": "ABC News Australia",
+      "title": "RBA FOI documents reveal financial contagion fears",
+      "status": "pending",
+      "firstSeenAt": 1796512851.826599,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/hot-weather-to-continue-across-parts-of-australia/107465444",
+      "provider": "ABC News Australia",
+      "title": "'Hair dryer' heat to exceed 40C across parts of Australia",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8266258,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/evan-zlatkis-bondi-beach-shooting-terror-attack-survivor-speaks/107439530",
+      "provider": "ABC News Australia",
+      "title": "Evan was 'millimetres from death' in the Bondi attack. His anger lingers",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8266525,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/hack-afghanistan-womens-names-history-taliban/107448180",
+      "provider": "ABC News Australia",
+      "title": "The deeper story behind reported Taliban ban on women's names",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8266933,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/chinese-humanoid-robot-soldier-revealed-china-us-export-rules/107446938",
+      "provider": "ABC News Australia",
+      "title": "Chinese robot soldier emerges as US-China tech war expands to humanoids",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8267195,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/victoria-police-charges-fatal-crash-narre-warren/107466854",
+      "provider": "ABC News Australia",
+      "title": "Man charged over Melbourne crash that killed woman and unborn child",
+      "status": "pending",
+      "firstSeenAt": 1796512851.826748,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/surfer-missing-after-shark-sighting/107466990",
+      "provider": "ABC News Australia",
+      "title": "Surfer missing in suspected shark attack on NSW south coast",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8268003,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/spain-victoria-election-preferences-right-wing/107463066",
+      "provider": "ABC News Australia",
+      "title": "On opposite sides of the world, two elections show how the right rose to power",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8268206,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/top-takeaways-from-historic-victorian-election/107461682",
+      "provider": "ABC News Australia",
+      "title": "Top takeaways from the historic Victorian election",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8268552,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/vic-treaty-repeal-economic-benefits-modelling-report/107463852",
+      "provider": "ABC News Australia",
+      "title": "Victoria's Treaty costs $1.1 billion, but could generate twice that",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8268797,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/mangione-asks-for-no-more-than-25-year-sentence-for-ceo-killing/107467000",
+      "provider": "ABC News Australia",
+      "title": "Mangione asks judge for no more than 25 years in jail for CEO killing",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8268962,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/fort-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866",
+      "provider": "ABC News Australia",
+      "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8269207,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/shark-bite-attack-beach-ocean-neta-derrett-history/107447448",
+      "provider": "ABC News Australia",
+      "title": "How a shark bite in 1924 changed the way Australians swim in the sea",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8269448,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/horror-week-on-queensland-roads/107465790",
+      "provider": "ABC News Australia",
+      "title": "Horror week on Queensland roads takes death toll towards 16-year high",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8269854,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/police-warn-3d-printed-firearms-in-homes-are-a-growing-problem/107465280",
+      "provider": "ABC News Australia",
+      "title": "They look like toys, but guns printed in bedrooms pose deadly risk",
+      "status": "pending",
+      "firstSeenAt": 1796512851.82702,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/grace-cummings-bloodhorse-beatles-botox-album-tour-dates/107395174",
+      "provider": "ABC News Australia",
+      "title": "Botox and The Beatles inspire Grace Cummings's intense new album",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8270452,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/australia-summer-music-festivals-climate-risk/107456356",
+      "provider": "ABC News Australia",
+      "title": "Can Australia's summer music festivals weather the rising cost of climate risk?",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8270843,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/weather-quiz-more-less-spring/107451200",
+      "provider": "ABC News Australia",
+      "title": "Weather quiz: Rank Australia's hottest, wettest and c-c-coldest places",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8271098,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/sea-cucumbers-trepang-hold-key-to-groote-eylandt-economic-future/107379544",
+      "provider": "ABC News Australia",
+      "title": "Delicacy most Aussies have never eaten could net millions for island",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8271344,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/cape-otway-koala-population-boom-raises-cull-fears/107383920",
+      "provider": "ABC News Australia",
+      "title": "Koala cull fears as Cape Otway colony booms, stripping manna gumtrees bare",
+      "status": "pending",
+      "firstSeenAt": 1796512851.82737,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/suburban-rail-loop-review-jess-wilson/107466924",
+      "provider": "ABC News Australia",
+      "title": "Transport infrastructure expert to lead review of Suburban Rail Loop",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8274148,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/search-for-missing-boy-tristan-frank-remote-wa/107337236",
+      "provider": "ABC News Australia",
+      "title": "Family of missing 14yo shares his story for first time in hope of finding him",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8274393,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/protesting-fans-block-manchester-united-bus-delay-epl-game/107466882",
+      "provider": "ABC News Australia",
+      "title": "Protesting fans block Manchester United bus, delay EPL game",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8274844,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/hadjar-s-first-pole-gives-red-bull-edge-mclaren-piastri-fifth/107466930",
+      "provider": "ABC News Australia",
+      "title": "Hadjar's first pole gives Red Bull edge over McLaren as Piastri fifth",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8275096,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/australian-diamonds-lose-number-one-world-ranking/107465404",
+      "provider": "ABC News Australia",
+      "title": "Diamonds dethroned in world rankings after 13 years on top",
+      "status": "pending",
+      "firstSeenAt": 1796512851.827535,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/pollination-coordination-becomes-full-time-job/107461134",
+      "provider": "ABC News Australia",
+      "title": "As bee numbers collapse, pollination is a full-time job",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8275685,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/adhd-diagnosis-general-practitioners-reduce-waiting-times-cost/107428658",
+      "provider": "ABC News Australia",
+      "title": "Woman avoids 18-month wait for ADHD specialist by seeing GP",
+      "status": "pending",
+      "firstSeenAt": 1796512851.827595,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/sa-drivers-bear-cost-of-pothole-pain/107455732",
+      "provider": "ABC News Australia",
+      "title": "Pothole pain has SA drivers fearing 'becoming like Victoria'",
+      "status": "pending",
+      "firstSeenAt": 1796512851.827619,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/breast-cancer-screening-bus-delayed-again-tasmania/107424182",
+      "provider": "ABC News Australia",
+      "title": "Another delay means possible breast cancer risk for regional women",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8276603,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/aussie-duo-win-world-gold-for-dolphins-in-beijing/107466850",
+      "provider": "ABC News Australia",
+      "title": "Aussie duo strike world gold for Dolphins in Beijing",
+      "status": "pending",
+      "firstSeenAt": 1796512851.8277779,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
