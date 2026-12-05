@@ -134810,9 +134810,329 @@
       "status": "pending",
       "firstSeenAt": 1796459372.6268663,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c63rgz4d957qo",
+      "provider": "BBC",
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "status": "pending",
+      "firstSeenAt": 1796491481.5995383,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwvg2vqem094o",
+      "provider": "BBC",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz? Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October. 7 hrs ago World",
+      "status": "pending",
+      "firstSeenAt": 1796491481.5995865,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crp3eze24w1po",
+      "provider": "BBC",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945. 8 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1796491481.5996058,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261203-julmys-the-swedish-art-of-christmas-cosiness",
+      "provider": "BBC",
+      "title": "'Don't try to fight the season': Julmys, the Swedish art of 'Christmas cosiness' From candlelit breakfasts to a mandatory Christmas Eve date with Donald Duck, Sweden's tradition of \"julmys\" offers a supremely cosy way to embrace the darkest time of the year.",
+      "status": "pending",
+      "firstSeenAt": 1796491481.5996475,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20261204-the-bizarre-plan-to-build-a-giant-nuclear-missile-base-in-greenlands-ice-sheet",
+      "provider": "BBC",
+      "title": "The 1960s US nuclear base hidden under Greenland's ice During the Cold War, the US military set up an outpost under Greenland's ice, warmed by a portable nuclear reactor – the first step in a bold plan to build a nuclear missile base.",
+      "status": "pending",
+      "firstSeenAt": 1796491481.5996664,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cqn0de2xn63wo",
+      "provider": "BBC",
+      "title": "Man Utd v Coventry kicks off 95 minutes late after fan blockade",
+      "status": "pending",
+      "firstSeenAt": 1796491481.5997243,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm894q94xy08o",
+      "provider": "BBC",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\". 1 hr ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6000779,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260317-the-worlds-happiest-countries-for-2026",
+      "provider": "BBC",
+      "title": "The world's happiest countries for 2026 – and what they get right Residents share what makes them happy - and how travellers can experience a taste of local life.",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6001363,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c67423j09vwzo",
+      "provider": "BBC",
+      "title": "Trump renames California forest after John Wayne after airport removes actor's name In an executive order, Trump announced that the San Bernardino National Forest will now be named after late actor John Wayne.",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6003075,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmqx5y505vx4o",
+      "provider": "BBC",
+      "title": "Council concerned over Russian 'shadow fleet' tanker The Smyrtos has been anchored off Weymouth since 14 June but what happened to its crew?",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6004145,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/formula1/articles/cqzjrg23mkm9o",
+      "provider": "BBC",
+      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6006782,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw074jp0n78mo",
+      "provider": "BBC",
+      "title": "Behind the magic: Theatre unveils pantomime photos The display at Wolverhampton Grand Theatre includes behind-the-scenes images, including of rehearsals.",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6007981,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck205g3e4wzpo",
+      "provider": "BBC",
+      "title": "The 'madness' of Muppet Christmas Carol film set",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6008263,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9143mk8xlymo",
+      "provider": "BBC",
+      "title": "Plans to reopen 'over-budget' theatre delayed",
+      "status": "pending",
+      "firstSeenAt": 1796491481.600841,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwyvd5epv77vo",
+      "provider": "BBC",
+      "title": "Flu in five charts: How bad could it get this winter in the UK? Flu is hitting earlier and harder this year, with hospital cases in England already double last year's level. How bad might it get?",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6508617,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx2e5n5e709o",
+      "provider": "BBC",
+      "title": "Navigating the first Christmas without a loved one - from those who have done it Three women tell us how they cope over the festive period having lost parents and children.",
+      "status": "pending",
+      "firstSeenAt": 1796491481.6508806,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/05/china-electric-vehicle-price-war-coming-to-uk-geely-boss-says",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7657833,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7659397,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7659528,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7659652,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/ukraine-kharkiv-clears-up-russian-bombing-resilience",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.765979,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7660081,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/05/farmers-england-nature-environment-conservation-funding",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.766155,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/05/protesters-march-london-demand-ai-regulation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7661676,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7661793,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/tv-and-radio/2026/dec/05/welsh-tv-drama-y-streic-fawr-great-strike",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7661908,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/05/firefighters-england-floods-funding",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7662032,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/ohio-democrat-wins-uncounted-ballots",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7662616,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/luigi-mangione-unitedhealthcare-ceo-killing-sentence",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7662735,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/texas-democrat-declared-ineligible-state-house",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7662847,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/hiroshima-atomic-bomb-survivor-setsuko-thurlow-still-dreams-of-a-nuclear-free-world",
+      "provider": "The Guardian",
+      "title": "Eighty-one years since she was pulled from the rubble of Hiroshima, one woman still fights for her dream of a nuclear-free world",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7664196,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/05/manchester-united-players-blocked-from-leaving-training-ground-before-coventry-game-protest",
+      "provider": "The Guardian",
+      "title": "Manchester United’s Premier League match against Coventry delayed by protest",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7664456,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/05/polish-bare-knuckle-fighter-janusz-magdon-dies-after-bout",
+      "provider": "The Guardian",
+      "title": "Polish bare-knuckle fighter Janusz Magdon dies after bout",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7664711,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/05/the-tupac-tapes-netflix-review",
+      "provider": "The Guardian",
+      "title": "The Tupac Tapes strips away the hagiography of the lauded rapper",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7664852,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/culture/2026/dec/05/idris-elba-interview-50s-ageing-above-the-below-king-charles",
+      "provider": "The Guardian",
+      "title": "‘I’m greying. My muscles aren’t as bulgy as they once were’: Idris Elba on ageing, ambition and his ‘old mate’ King Charles",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7664993,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
+      "provider": "The Guardian",
+      "title": "US to execute Fort Hood shooter by military firing squad",
+      "status": "pending",
+      "firstSeenAt": 1796491481.766536,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026",
+      "provider": "The Guardian",
+      "title": "The best books of 2026",
+      "status": "pending",
+      "firstSeenAt": 1796491481.7665496,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/iran-says-friendly-fire-responsible-for-us-jet-downed/107466188",
+      "provider": "ABC News Australia",
+      "title": "Iran says US fighter jet downed by friendly fire near Strait of Hormuz",
+      "status": "pending",
+      "firstSeenAt": 1796491482.0604067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/koala-park-officially-opens/107456868",
+      "provider": "ABC News Australia",
+      "title": "Minister says new koala park will protect thousands of key species",
+      "status": "pending",
+      "firstSeenAt": 1796491482.0607631,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/sydney-sixers-perth-scorchers-wbbl-final/107466180",
+      "provider": "ABC News Australia",
+      "title": "Sixers win WBBL title with thrilling last-over victory over Scorchers",
+      "status": "pending",
+      "firstSeenAt": 1796491482.0608842,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 4,
+  "section_index": 5,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
