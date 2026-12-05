@@ -134330,9 +134330,489 @@
       "status": "pending",
       "firstSeenAt": 1796431549.0835497,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6wy48yv4xw7o",
+      "provider": "BBC",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1105704,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm782xw1dw56o",
+      "provider": "BBC",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan. 18 mins ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1796459372.110597,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3zxv7r15wpno",
+      "provider": "BBC",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony. 5 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1106186,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6894k714nelo",
+      "provider": "BBC",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat. 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1106634,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqrkg78j3vkeo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1109684,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c804w1wrg597o",
+      "provider": "BBC",
+      "title": "Regent Street's car-free Festive Mile returns Regent Street will close to traffic from 14:00 to 21:00 on Saturday to encourage Christmas shopping. 27 mins ago London",
+      "status": "pending",
+      "firstSeenAt": 1796459372.110997,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx27ej6x556o",
+      "provider": "BBC",
+      "title": "'I moved abroad for a dream life - then reality hit' British expats reveal why they returned to the UK as life overseas was not what they expected. 59 mins ago England",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1110165,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c962p3znvkvmo",
+      "provider": "BBC",
+      "title": "Where to see festive tractor sleighs this Christmas Tractor runs have become a much-loved festive tradition in the county. 60 mins ago Lincolnshire",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1110353,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwlyl0n5nq24o",
+      "provider": "BBC",
+      "title": "Passengers face longer waits on Windrush line The changes mean gaps between trains may increase by up to six minutes during peak periods. 28 mins ago London",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1110835,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm15exq1vkw3o",
+      "provider": "BBC",
+      "title": "Cannabis farm worth £750k found on industrial park More than 870 plants are found during a raid a unit on an industrial park, say police. 36 mins ago Beds, Herts & Bucks",
+      "status": "pending",
+      "firstSeenAt": 1796459372.111107,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqrmglrz24npo",
+      "provider": "BBC",
+      "title": "Flu hospital admissions triple ahead of Christmas Flu hospital admissions reach record levels for this time of year across the West. 57 mins ago England",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1111271,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw8r73x37nlxo",
+      "provider": "BBC",
+      "title": "Bird flu cases could rise, says chief vet Bird owners are advised to \"do everything they can\" to protect their flocks amid bird flu outbreaks. 58 mins ago Isle of Man/Ellan Vannin",
+      "status": "pending",
+      "firstSeenAt": 1796459372.111146,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmg46g5657e6o",
+      "provider": "BBC",
+      "title": "Highway tunnel fire in China kills 26, state media reports A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1114326,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cx987p44lrdgo",
+      "provider": "BBC",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1114488,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c893rn6153qdo",
+      "provider": "BBC",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1114645,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck879lwz3xl9o",
+      "provider": "BBC",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1115084,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cjy5x9rw9k59o",
+      "provider": "BBC",
+      "title": "From Anfield to Harvard: Origi on Liverpool and life after football Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1117902,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6lym5p7jvp1o",
+      "provider": "BBC",
+      "title": "My four days of filming with Tom Hanks for three seconds of fame A movie extra recalls the 'amazing experience' of filming The Da Vinci Code in Lincoln.",
+      "status": "pending",
+      "firstSeenAt": 1796459372.111911,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckge3x0j7wjpo",
+      "provider": "BBC",
+      "title": "The inclusive band nights that give SEND musicians a chance to shine",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1119268,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6x29prvjrw5o",
+      "provider": "BBC",
+      "title": "Panto dame's milestone with 999 shows behind him",
+      "status": "pending",
+      "firstSeenAt": 1796459372.111942,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqvg2drp11xvo",
+      "provider": "BBC",
+      "title": "Batman's bike from The Dark Knight sells for £450k",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1119578,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6gr8814lzxeo",
+      "provider": "BBC",
+      "title": "7 hrs ago 15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months. 7 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1796459372.166121,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6gre1p7150jo",
+      "provider": "BBC",
+      "title": "2 days ago Telecoms prices competitive, watchdog says Peter Hetherington says the findings of a review into prices was positive. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1661808,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqde1xknrewjo",
+      "provider": "BBC",
+      "title": "2 days ago Microsoft to relocate to King's Cross in 2028 The US tech giant plans to move from its Paddington office to the so-called \"knowledge quarter\". 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1662004,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cj20qgddvkpgo",
+      "provider": "BBC",
+      "title": "3 days ago Choir with MND have voices recreated with AI Charity Challenging MND says the project was to show people \"that they can get their voice back\". 3 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796459372.166271,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crp3e92v4z43o",
+      "provider": "BBC",
+      "title": "3 days ago Universal Credit back online six days after cyber attack hit DWP Millions of people lost access to online services following the cyber attack. 3 days ago",
+      "status": "pending",
+      "firstSeenAt": 1796459372.1663017,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/cuba-freedom-leaflets-havana-canada-pilot",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2650483,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2652423,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/05/anthony-albanese-visit-mar-a-lago-first-time-donald-trump-relocates-g20-dinner-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2652583,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.265332,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/05/tory-selections-chaos-conservative-parliamentary-candidates",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2656035,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/media/2026/dec/05/ft-journalists-escalate-row-return-to-office-acas-dispute",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.265618,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/05/shabana-mahmood-meets-lgbt-mps-activists-police-pride-marches",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2656326,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/trump-picks-mike-waltz-as-next-white-house-press-secretary",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.265713,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/04/trump-defends-iran-war",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2657404,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/04/donald-trump-pardon-billie-holiday",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2657542,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "provider": "The Guardian",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2658541,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/who-killed-robert-boulin-50-years-on-family-hopes-to-find-out",
+      "provider": "The Guardian",
+      "title": "Who killed Robert Boulin? Nearly 50 years on, family of French minister hopes to find out",
+      "status": "pending",
+      "firstSeenAt": 1796459372.2658727,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/ukraine-war-briefing-uk-defence-secretary-backs-calls-for-nato-help-to-protect-ukraine-neighbours",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: UK defence secretary backs calls for Nato help to protect Ukraine neighbours",
+      "status": "pending",
+      "firstSeenAt": 1796459372.26589,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848",
+      "provider": "ABC News Australia",
+      "title": "At least two Australians among hostages taken in attack at Pakistan mine",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6244307,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/michael-waltz-new-white-house-press-secretary/107465908",
+      "provider": "ABC News Australia",
+      "title": "Trump appoints official behind war group chat scandal as press secretary",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6244965,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/china-jikeng-tunnel-fire-fujian-dozens-trapped/107465778",
+      "provider": "ABC News Australia",
+      "title": "China tunnel fire kills 26 people after dozens trapped",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6245353,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/rottnest-search-launched-for-teen-missing-on-jet-ski/107465722",
+      "provider": "ABC News Australia",
+      "title": "Teen who went missing off Rottnest on jet ski found safe",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6246614,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/nvidia-jensen-huang-could-not-recall-answers-hundreds-of-times/107465604",
+      "provider": "ABC News Australia",
+      "title": "Nvidia chief said 'don't recall, don't know' over 250 times in grilling",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6247327,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/indonesia-teenagers-alleged-murder-sparks-unrest/107456626",
+      "provider": "ABC News Australia",
+      "title": "Teenagers arrested over alleged brutal murder of Indonesian student",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6248267,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/cybersecurity-risk-scares-bitcoin-cryptocurrencies-down/107465566",
+      "provider": "ABC News Australia",
+      "title": "Why bitcoin and crypto are falling due to cybersecurity scare",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6248617,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/australian-open-golf-third-round-elvis-smylie-rory-mcilroy/107465602",
+      "provider": "ABC News Australia",
+      "title": "Smylie equals course record to roar into Australian Open contention",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6249182,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/iron-lung-preserved-royal-perth-hospital-museum/107458754",
+      "provider": "ABC News Australia",
+      "title": "Iron lung that gave Paul Berry 47 years of life and art preserved",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6249537,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/naoero-imposes-compulsory-hiv-testing-for-fiji-travellers/107462340",
+      "provider": "ABC News Australia",
+      "title": "This Pacific country will now require certain travellers to provide a HIV test",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6250198,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/longreach-distance-education-school-outback-musical-/107445838",
+      "provider": "ABC News Australia",
+      "title": "Distance is no barrier for these young outback musical performers",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6251469,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/too-soon-to-tell-if-giant-australian-cuttlefish-recovered/107461760",
+      "provider": "ABC News Australia",
+      "title": "Too soon to tell if giant cuttlefish have recovered from algal bloom",
+      "status": "pending",
+      "firstSeenAt": 1796459372.625505,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/cameron-bancroft-andrew-mcdonald-cricket-test-selection/107465914",
+      "provider": "ABC News Australia",
+      "title": "In-form Bancroft a candidate for Test selection despite sandpaper tension",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6255658,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/us-investigating-f16-crash-strait-of-hormuz-pilot-rescued/107465512",
+      "provider": "ABC News Australia",
+      "title": "US fighter pilot rescued after crashing over Strait of Hormuz",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6258872,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/vic-police-look-for-truck-after-donnybrook-fatal/107465410",
+      "provider": "ABC News Australia",
+      "title": "Police look for truck after rock kills bus driver",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6259234,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/fort-hood-shooter-nidal-hasan-tries-block-firing-squad-execution/107465446",
+      "provider": "ABC News Australia",
+      "title": "Fort Hood shooter makes last attempt to block execution",
+      "status": "pending",
+      "firstSeenAt": 1796459372.626001,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/all-abilities-parade-disabled-community-carnarvon-wa/107453924",
+      "provider": "ABC News Australia",
+      "title": "All Abilities Parade gives purpose to disabled residents",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6260242,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/whyalla-steelworks-push-for-pre-christmas-sale/107465542",
+      "provider": "ABC News Australia",
+      "title": "SA premier says Whyalla steelworks deal possible before Christmas",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6260688,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/man-arrested-after-womans-suspicious-death-in-malak/107465820",
+      "provider": "ABC News Australia",
+      "title": "Police arrest man after woman's 'suspicious' death in Darwin's north",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6261058,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/ebony-marinoff-requests-aflw-trade-from-adelaide-crows/107465840",
+      "provider": "ABC News Australia",
+      "title": "Crows captain requests AFLW trade away from Adelaide",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6267633,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/tiger-woods-sits-dead-last-after-putting-woes/107465554",
+      "provider": "ABC News Australia",
+      "title": "Tiger Woods last, Scottie Scheffler first at Hero World Challenge",
+      "status": "pending",
+      "firstSeenAt": 1796459372.6268663,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 3,
+  "section_index": 4,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
