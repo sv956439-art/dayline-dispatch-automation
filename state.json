@@ -135626,9 +135626,305 @@
       "status": "pending",
       "firstSeenAt": 1796512851.8277779,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmlywz07290po",
+      "provider": "BBC",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking 3 hrs ago BBC InDepth",
+      "status": "pending",
+      "firstSeenAt": 1796529740.238493,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqg7le3xp31eo",
+      "provider": "BBC",
+      "title": "Surfer dies in shark attack in eastern Australia Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales. 56 mins ago Australia",
+      "status": "pending",
+      "firstSeenAt": 1796529740.2385318,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c893rwdrx26xo",
+      "provider": "BBC",
+      "title": "King and Queen reveal 2026 Christmas card They have chosen a photograph taken during Trooping the Colour, with Charles and Camilla seen waving from the Buckingham Palace balcony. 6 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1796529740.2391496,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3ewv8e1q2evo",
+      "provider": "BBC",
+      "title": "Slopaganda? Never heard of it. How dictionaries choose their words of the year Choosing the word of the year is \"something you’re always thinking about\", says an editor from Oxford English Dictionary. 4 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1796529740.2392013,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxvg21mzypyyo",
+      "provider": "BBC",
+      "title": "I let an AI agent organise my life and it became weirdly protective of me Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen. 4 hrs ago Technology",
+      "status": "pending",
+      "firstSeenAt": 1796529740.2392747,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwm25d75l8gro",
+      "provider": "BBC",
+      "title": "Hits, misses and hidden gems - the games that made 2026 These are the games that caught our attention, and what they told us about the wider video game industry. 3 hrs ago Technology",
+      "status": "pending",
+      "firstSeenAt": 1796529740.2393057,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260706-the-worlds-most-liveable-cities-in-2026",
+      "provider": "BBC",
+      "title": "The world's most liveable cities in 2026 The latest Global Liveability Index ranks the world's top cities. We asked residents what makes them such enjoyable places to call home.",
+      "status": "pending",
+      "firstSeenAt": 1796529740.239335,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6174zezjlvzo",
+      "provider": "BBC",
+      "title": "Do you need a back-up bank account? Why millions of people already have one From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+      "status": "pending",
+      "firstSeenAt": 1796529740.2398627,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c63rgz3wpz4ro",
+      "provider": "BBC",
+      "title": "The lowest-quality title race in years? Man City and Co stumble again",
+      "status": "pending",
+      "firstSeenAt": 1796529740.2403262,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/snooker/articles/cve87wg8zgk6o",
+      "provider": "BBC",
+      "title": "Trump to face world champion Wu in UK final",
+      "status": "pending",
+      "firstSeenAt": 1796529740.240352,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cj4gn0xwxqx9o",
+      "provider": "BBC",
+      "title": "The Disney star who turned Eurovision setback into pop success The singer's had a meteoric rise since almost pulling out of Junior Eurovision with illness in 2022.",
+      "status": "pending",
+      "firstSeenAt": 1796529740.240488,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/06/wilson-government-weighs-cancellation-of-melbourne-suburban-rail-loop-as-review-into-project-ordered",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796529740.6985571,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796529740.698583,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/06/albanese-vows-to-contest-2028-federal-election-amid-labor-disquiet-over-victorian-wipeout",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796529740.6986098,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796529740.6988447,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/06/india-tiger-zoo-escape-search-drones-commandos-goats-tamil-nadu-arignar-anna",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796529740.6989794,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-public-housing-rally",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1796529740.6992552,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/06/ukraine-war-briefing-more-than-600000-russian-troops-killed-in-war-says-british-spy-chief",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: More than 600,000 Russian troops killed in war, says British spy chief",
+      "status": "pending",
+      "firstSeenAt": 1796529740.699466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/ng-interactive/2026/dec/06/bondi-massacre-sydney-jewish-community-sorrow-resilience-ntwnfb",
+      "provider": "The Guardian",
+      "title": "‘We can’t live in perpetual fear’: sorrow and resilience in Sydney’s Jewish community a year on from the Bondi massacre",
+      "status": "pending",
+      "firstSeenAt": 1796529740.6996217,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/prime-minister-anthony-albanese-to-contest-2028-election/107467048",
+      "provider": "ABC News Australia",
+      "title": "PM says it is 'in the country's interests' for him to remain as leader",
+      "status": "pending",
+      "firstSeenAt": 1796529741.139024,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/charter-boat-barwon-heads-deaths-victoria-police/107467296",
+      "provider": "ABC News Australia",
+      "title": "Two people die after charter boat capsizes off Bellarine Peninsula",
+      "status": "pending",
+      "firstSeenAt": 1796529741.139271,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/artificial-intelligence-cameras-bushfire-smoke-western-australia/107458174",
+      "provider": "ABC News Australia",
+      "title": "AI smoke camera won't replace existing fire detection in new trial",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1394181,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/outback-adventurers-rescue-dingo-stuck-in-simpson-desert/107462574",
+      "provider": "ABC News Australia",
+      "title": "Dingo pup's lucky rescue from collapsed den in Simpson Desert",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1395218,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/british-spy-chief-blaise-metreweli-warns-of-ai-risks/107467186",
+      "provider": "ABC News Australia",
+      "title": "British spy chief warns AI could have 'catastrophic risks'",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1397867,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/mal-meninga-perth-bears-coach-drink-driving/107467398",
+      "provider": "ABC News Australia",
+      "title": "Bears board to meet after coach Mal Meninga charged with drink driving",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1398375,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/pride-and-prejudice-2026-emma-corrin-jack-lowden/107463064",
+      "provider": "ABC News Australia",
+      "title": "What fans and critics are saying about the cosy new Pride and Prejudice",
+      "status": "pending",
+      "firstSeenAt": 1796529741.13998,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/creamy-chicken-pasta-salad-recipe/107435474",
+      "provider": "ABC News Australia",
+      "title": "A simple chicken pasta salad loaded with veggies",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1401393,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/police-search-missing-man-wa-michael-polyakov/107467268",
+      "provider": "ABC News Australia",
+      "title": "Authorities try to locate missing man in WA's north",
+      "status": "pending",
+      "firstSeenAt": 1796529741.140555,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/river-torrens-christmas-lights-display-to-close-for-two-years/107467180",
+      "provider": "ABC News Australia",
+      "title": "Christmas tradition to close for SA brewery site redevelopment work",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1405933,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/busselton-triathlete-mick-bray-retire-ironman/107463682",
+      "provider": "ABC News Australia",
+      "title": "Triathlete Mick Bray set to retire after 37 Ironman events",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1409626,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/fire-crews-conduct-back-burning-tasmania-east-coast-sunday/107466994",
+      "provider": "ABC News Australia",
+      "title": "Back-burning planned for Tasmanian bushfire ahead of severe winds",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1410198,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/man-accused-of-assaulting-woman-critical-after-brisbane-crash/107467020",
+      "provider": "ABC News Australia",
+      "title": "Man accused of assaulting woman critical after Brisbane CBD crash",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1410775,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/fire-truck-catches-alight-clayton-station-melbourne/107467106",
+      "provider": "ABC News Australia",
+      "title": "Union says blaze at fire station a 'damning' indictment of former Vic govt",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1413777,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/doctor-poetry-captures-life-and-death-in-paediatric-icu/107457662",
+      "provider": "ABC News Australia",
+      "title": "Poems capture devastation and beauty of life and death in paediatric ICU",
+      "status": "pending",
+      "firstSeenAt": 1796529741.141438,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/american-submarines-wwii-brisbane-river/107455960",
+      "provider": "ABC News Australia",
+      "title": "The obscure WWII history of this stretch of the Brisbane River",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1419024,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-06/wbbl-final-a-thriller-but-sides-declare-pitch-a-fizzer/107467084",
+      "provider": "ABC News Australia",
+      "title": "WBBL final a thriller but sides declare pitch a fizzer",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1427732,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-05/critics-choice-awards-2027-nominees-announced/107462158",
+      "provider": "ABC News Australia",
+      "title": "Full list of Critics Choice Awards nominations",
+      "status": "pending",
+      "firstSeenAt": 1796529741.1433911,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 6,
+  "section_index": 7,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
