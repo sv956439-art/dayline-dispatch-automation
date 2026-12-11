@@ -143770,9 +143770,817 @@
       "status": "pending",
       "firstSeenAt": 1796961433.317271,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm782y0v445do",
+      "provider": "BBC",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8166292,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3n0lvylpgevo",
+      "provider": "BBC",
+      "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas. 3 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8166673,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxr5gjy349nmo",
+      "provider": "BBC",
+      "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent. 7 hrs ago World",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8166869,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm8792v3zn8lo",
+      "provider": "BBC",
+      "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago. 5 hrs ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8167048,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8p3v6r36qn6o",
+      "provider": "BBC",
+      "title": "Napoleon sword sells for €3.16m but must remain permanently in France The sword is said to have been carried by Napoleon Bonaparte at the Battle of Marengo, which was key to his rise to emperor. 3 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1797020536.816725,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxq6e15l223vo",
+      "provider": "BBC",
+      "title": "How Canada's Carney and India's Modi are mending ruptured ties The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade. 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8167412,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261210-india-is-opening-the-worlds-largest-museum",
+      "provider": "BBC",
+      "title": "The story of 1.5 billion people: India is opening the world's largest museum In 2027, the first phase of India's ambitious \"civilisational\" museum will be unveiled. The museum's architect reveals how it will tell the nation's 5,000-year history.",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8167582,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20260409-the-best-films-of-2026",
+      "provider": "BBC",
+      "title": "The 26 best films of 2026 BBC film critics Caryn James and Nicholas Barber pick their cinema highlights of the year – from a crowd-pleasing Julianne Moore comedy-drama to a sweeping gay Spanish historical epic.",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8167758,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwj0538ngd21o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.816994,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm894225d17zo",
+      "provider": "BBC",
+      "title": "Eritreans flee to the mountains as military call-up intensifies The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s. 1 hr ago Africa",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8170288,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm752x02zy57o",
+      "provider": "BBC",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century. 14 hrs ago Science & Environment",
+      "status": "pending",
+      "firstSeenAt": 1797020536.817045,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c95y1zyyvd1lo",
+      "provider": "BBC",
+      "title": "No decision has been made on BBC funding yet, says Burnham The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation. 2 hrs ago Politics",
+      "status": "pending",
+      "firstSeenAt": 1797020536.817062,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3vg2qy2v857o",
+      "provider": "BBC",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East. 6 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1797020536.817078,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20250313-lithuanias-fermented-drink-to-ward-off-a-cold",
+      "provider": "BBC",
+      "title": "Lithuania's fermented drink to ward off a cold Sweet, tangy and packed with probiotics, gira has long been a go-to winter tonic – and is now making a comeback in craft breweries and kombucha-style artisanal brands.",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8171284,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20261210-how-lab-made-lightning-is-creating-cleaner-fertiliser-without-fossil-fuels",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8172343,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c62l5y41k197o",
+      "provider": "BBC",
+      "title": "Crossbow found at rural property where father and son found dead Gardaí went to the scene on Thursday night but only \"gained safe access\" on Friday afternoon.",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8173494,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw8082m5ydx7o",
+      "provider": "BBC",
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8173726,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6z745dg4q7go",
+      "provider": "BBC",
+      "title": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8173912,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3y0x4zqzrplo",
+      "provider": "BBC",
+      "title": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8174043,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6d71w0v1030o",
+      "provider": "BBC",
+      "title": "Who is Time Person of The Year Dario Amodei? It comes as advances made by AI are triggering increased concerns about the technology.",
+      "status": "pending",
+      "firstSeenAt": 1797020536.817432,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6gm3dmwye4yo",
+      "provider": "BBC",
+      "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems Eaton Zveare is a hacker who tries to find weaknesses before criminals can - but AI is changing the game.",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8174875,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw62p1pevy79o",
+      "provider": "BBC",
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8175004,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckreglqz01e2o",
+      "provider": "BBC",
+      "title": "Burnham releases list of 54 events showing dealings with Manchester City Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8176703,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmedq4d9j9xyo",
+      "provider": "BBC",
+      "title": "England drawn with Colombia for 2027 Women's World Cup",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8176863,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/boxing/articles/ckn9041w0q0wo",
+      "provider": "BBC",
+      "title": "When the world stopped for Cardiff's first Battle of Britain",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8177123,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmn0d778rdxro",
+      "provider": "BBC",
+      "title": "Eamonn Holmes death like losing a member of my family, says Hunniford The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8177965,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm93r2v42xd6o",
+      "provider": "BBC",
+      "title": "Unpublished John le Carré Smiley novel discovered",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8178115,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqn0d7njnw0jo",
+      "provider": "BBC",
+      "title": "Clash over Beast Games filming new series in Rome's Colosseum",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8178256,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c64gnywzrgd7o",
+      "provider": "BBC",
+      "title": "Take That to be honoured by Brits 'in the city where it all started'",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8178384,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c60mdjg9vnv8o",
+      "provider": "BBC",
+      "title": "Cubans' mental health at breaking point as US blockade bites The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis. 14 hrs ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8579369,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmvg279qjj4eo",
+      "provider": "BBC",
+      "title": "Catherine hosts annual royal carol service at Westminster Abbey The Princess of Wales was joined by senior royals, stars and charity workers for her carol concert. 45 mins ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8580403,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwz0k2rrz3g3o",
+      "provider": "BBC",
+      "title": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made. 11 hrs ago Newsbeat",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8580868,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmn80q0dw93lo",
+      "provider": "BBC",
+      "title": "Coventry to file report over Man Utd delay Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United. 4 hrs ago Football",
+      "status": "pending",
+      "firstSeenAt": 1797020536.8582075,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9383736,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9384582,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9384737,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9385424,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9385548,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9385672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/japan-inflation-surging-prices-food-costs-christmas",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.938582,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9386327,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/11/alan-jones-trial-defence-closing-arguments-money-desperation-opportunism-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.938656,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9386675,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/11/william-conqueror-thigh-bone-unearthed-1000th-birthday",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9386947,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.938707,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9387298,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/11/bae-systems-wins-deal-with-raf-weeks-after-revealing-job-cut-plans",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9387417,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9387686,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/andy-burnham-un-secretary-general-uae",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.93878,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/escaped-tiger-india-evades-capture-tranquiliser-dart",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9388416,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9389274,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.938939,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9389622,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/11/fraudster-jailed-alse-identities-creditors",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9389749,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/11/florida-dengue-outbreak",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9390225,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/11/owl-attacks-humans-massachusetts",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9390347,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9390469,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9390607,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/japan-deploys-long-range-missiles-near-russia-amid-rising-tensions-with-moscow",
+      "provider": "The Guardian",
+      "title": "Japan deploys long-range missiles near Russia amid rising tensions with Moscow",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9391341,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/uk-urgently-investigating-claims-passport-details-royals-world-leaders-exposed",
+      "provider": "The Guardian",
+      "title": "UK urgently investigating claims passport details of royals and ex-PMs have been exposed",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9391663,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
+      "provider": "The Guardian",
+      "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9391809,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/11/james-lankford-oklahoma-christmas-tree-bomb",
+      "provider": "The Guardian",
+      "title": "Republican US senator facing criticism after displaying 500lb bomb as Christmas ‘tree’ in congressional office",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9392097,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/11/secrets-to-living-long-healthy-life",
+      "provider": "The Guardian",
+      "title": "The secrets to living a long and healthy life",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9392242,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/11/texas-firefighter-ice-detention",
+      "provider": "The Guardian",
+      "title": "Decorated Texas firefighter who won life-saving award detained by ICE",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9392376,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/11/lewis-hamilton-collision-course-elon-musk",
+      "provider": "The Guardian",
+      "title": "double quotation mark Lewis Hamilton’s collision course with Elon Musk sets a much-needed example for us",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9392521,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/11/wood-burning-stoveolder-people-heat-solid-fuel-lung-function",
+      "provider": "The Guardian",
+      "title": "Older people who heat homes with solid fuel see lung function decline faster, says study",
+      "status": "pending",
+      "firstSeenAt": 1797020536.939275,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/11/us-runners-deaths-rhabdo-cardiac",
+      "provider": "The Guardian",
+      "title": "Two young US runners’ shock deaths were blamed on ‘rhabdo’ – some physicians say ‘it’s very unlikely’",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9392884,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/picture/2026/dec/11/martin-rowson-ousting-benjamin-netanyahu-cartoon",
+      "provider": "The Guardian",
+      "title": "Martin Rowson on the ousting of Benjamin Netanyahu – cartoon",
+      "status": "pending",
+      "firstSeenAt": 1797020536.9393108,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/ai-cracks-cryptography-foundation-of-digital-security/107488864",
+      "provider": "ABC News Australia",
+      "title": "Ominous global warnings as AI cracks security foundations of the internet",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1082432,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006",
+      "provider": "ABC News Australia",
+      "title": "Mid-year budget shows how much our society has changed",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1082942,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
+      "provider": "ABC News Australia",
+      "title": "What you need to know about the cuts to the home battery rebate",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1083302,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/eisenkot-restore-trust-new-leader-israel/107488674",
+      "provider": "ABC News Australia",
+      "title": "Israel now has a new leader, but how much will actually be different?",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1083748,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582",
+      "provider": "ABC News Australia",
+      "title": "How Australia's worst terror attack changed the future of surf lifesaving",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1084132,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+      "provider": "ABC News Australia",
+      "title": "Putin agrees to holiday ceasefire after Russian strikes kill 29",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1084487,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/lasers-rockets-machine-guns-part-of-defence-drone-strategy/107491056",
+      "provider": "ABC News Australia",
+      "title": "The $7 billion search for answers to Defence's drone problem",
+      "status": "pending",
+      "firstSeenAt": 1797020537.108496,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/indigenous-leaders-call-for-action-on-racism-inquiry-findings/107474430",
+      "provider": "ABC News Australia",
+      "title": "'Sick and tired' of inquiries, First Nations leaders want action on racism",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1085296,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/passport-data-may-have-been-breached/107491686",
+      "provider": "ABC News Australia",
+      "title": "Prince Harry's and Meghan's passports leaked in data breach",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1085618,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/little-scholars-academy-child-safety-risk-suspension/107483838",
+      "provider": "ABC News Australia",
+      "title": "Regulator suspends learning centre for 'unacceptable risks' to children",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1085906,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-analysis/107491434",
+      "provider": "ABC News Australia",
+      "title": "New Zealand edges ahead in Perth with the energy and intent Australia lacks",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1086233,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/australia-new-zealand-first-test-day-three-quick-hits/107490740",
+      "provider": "ABC News Australia",
+      "title": "Quick hits: Starc clips Cornes over 'unfit' claim as Cummins nabs screamer",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1086664,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/womens-world-cup-2027-australia-matildas-draw-spain/107492214",
+      "provider": "ABC News Australia",
+      "title": "Matildas to face champions Spain in tough World Cup opener",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1087053,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/hans-zimmer-interview-dune-part-three/107470884",
+      "provider": "ABC News Australia",
+      "title": "Why Hans Zimmer wasn't there to accept his Oscar for Dune",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1087549,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/ulysses-toy-run-santas-little-helpers-hit-the-road/107438292",
+      "provider": "ABC News Australia",
+      "title": "Santa's little helpers hit the road on motorbikes for kids in need",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1087985,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/abc-5050-quiz/107475984",
+      "provider": "ABC News Australia",
+      "title": "ABC 50/50 quiz: American Pie, Pride and Prejudice and Barbie vs Titanic",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1088436,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/ngv-triennial-exhibition-2026/107484408",
+      "provider": "ABC News Australia",
+      "title": "Why everything looks different at the NGV",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1088643,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/cyberhacks-data-breach-briefing-bunnings-woolworths/107488198",
+      "provider": "ABC News Australia",
+      "title": "What to know about the hacks on Australian businesses",
+      "status": "pending",
+      "firstSeenAt": 1797020537.108952,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432",
+      "provider": "ABC News Australia",
+      "title": "No time to read the mid-year budget's 322 pages? Here's the short version",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1090133,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-set-up-to-fail/107488318",
+      "provider": "ABC News Australia",
+      "title": "By making the mid-year budget a big deal, Jim Chalmers set himself up to fail",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1090355,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/cooper-woods-returns-to-world-cup-a-year-after-olympic-gold/107223732",
+      "provider": "ABC News Australia",
+      "title": "How Cooper Woods calms the chaos of a 'dream' year following Olympic gold",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1091611,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/athletics-zatopek-10-lauren-ryan-seth-o-donnell-melbourne/107491664",
+      "provider": "ABC News Australia",
+      "title": "This world-class Aussie long-distance runner is also a golf content creator",
+      "status": "pending",
+      "firstSeenAt": 1797020537.109198,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-12/jess-wilson-suburban-rail-loop-srl-future-decision/107489888",
+      "provider": "ABC News Australia",
+      "title": "Jess Wilson's decision on the Suburban Rail Loop may be start of her legacy",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1092384,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/victorian-election-2026-electorate-results-broadmeadows-essendon/107485108",
+      "provider": "ABC News Australia",
+      "title": "Liberals claim Essendon and Ivanhoe as final Victorian lower house results roll in",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1093197,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/jacinta-nampijinpa-price-to-pay-500k-in-defamation-costs/107489922",
+      "provider": "ABC News Australia",
+      "title": "Jacinta Nampijinpa Price ordered to pay $500k in defamation costs",
+      "status": "pending",
+      "firstSeenAt": 1797020537.109474,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/indonesia-vice-president-andi-amran-sulaiman-elected/107491458",
+      "provider": "ABC News Australia",
+      "title": "Indonesia elects new vice-president in a sign of reconfiguring power",
+      "status": "pending",
+      "firstSeenAt": 1797020537.109508,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/punch-the-baby-monkey-dies-japan-ichikawa-zoo-says/107491490",
+      "provider": "ABC News Australia",
+      "title": "Punch the abandoned baby monkey dies, Japanese zoo says",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1095414,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/sunshine-grocer-court-hearing-pregnant-teen/107488416",
+      "provider": "ABC News Australia",
+      "title": "Pregnant 14yo avoids jail over fatal bashing of Sunshine grocer",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1095834,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/ryan-bayldon-lumsden-murder-trial-detective-cross-examined/107489778",
+      "provider": "ABC News Australia",
+      "title": "Ryan Bayldon-Lumsden's arresting officer accepts 'monumental failure' in investigation",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1096106,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/afl-indigenous-all-star-game-return-2028-season/107490822",
+      "provider": "ABC News Australia",
+      "title": "AFL to bring back Indigenous All-Star game",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1097012,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/dozens-of-emu-chicks-seen-following-the-one-dad/107488640",
+      "provider": "ABC News Australia",
+      "title": "'Astronomical' number of emu chicks sighted trailing an adult male in WA",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1097326,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/tim-paine-sandpaper-private-forum-cricket-australia/107490148",
+      "provider": "ABC News Australia",
+      "title": "Paine keen for sandpaper forum after public slings get no closer to truth",
+      "status": "pending",
+      "firstSeenAt": 1797020537.110286,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-11/four-common-plant-pests/107246396",
+      "provider": "ABC News Australia",
+      "title": "How to spot tiny pests that 'suck the life' out of indoor plants",
+      "status": "pending",
+      "firstSeenAt": 1797020537.1103244,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 0,
+  "section_index": 1,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
