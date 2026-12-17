@@ -151810,9 +151810,513 @@
       "status": "pending",
       "firstSeenAt": 1797490813.904076,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9d77qdlw15o",
+      "provider": "BBC",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics The Senate impeachment court convicts the 48-year-old of unexplained wealth. 3 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2863884,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwj3kkrr60l1o",
+      "provider": "BBC",
+      "title": "Avengers director tells fans to 'form your own opinions' following poor reviews Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\". 2 hrs ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1797516092.286451,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20260601-the-most-striking-images-of-2026",
+      "provider": "BBC",
+      "title": "A dazzling eclipse to a robot athlete: 15 of the most striking images of 2026 An art-historian's guide to some of the most eye-catching photographs of the year – and how they echo masterpieces of the past.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2864788,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20261215-the-ai-with-a-superpower-seeing-around-corners",
+      "provider": "BBC",
+      "title": "The AI-powered tech that could help us see around corners and through walls Artificial intelligence (AI) combined with the humble WiFi router is helping scientists track people's movements through walls, while Lidar can act like a mirror to see round corners.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2864995,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqe8770kw60go",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.28672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwvg229jekv9o",
+      "provider": "BBC",
+      "title": "Mitch McConnell portrait unveiled as veteran senator bows out of politics The 84-year-old has wielded power in the US Senate since 1985, but has battled health issues in recent years. 4 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797516092.286806,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260324-eight-of-the-worlds-best-beach-escapes",
+      "provider": "BBC",
+      "title": "Eight of the world's best beach escapes From secluded inlets on Italy's volcanic coastlines to white sand paradise in Tasmania, BBC journalists love these unique and unexpected beach holidays.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2868657,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260107-the-caribbean-island-where-locals-cant-access-the-beach",
+      "provider": "BBC",
+      "title": "The Caribbean isle where locals can't access the beach Jamaica is the quintessential Caribbean beach destination, famous for its white sand and gin-coloured waters. But less than 1% of the island's coastline is accessible to residents.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2868845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c51k99vy4dgjo",
+      "provider": "BBC",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.287045,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cme399v0xq9ro",
+      "provider": "BBC",
+      "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2870615,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6vg229zdqk1o",
+      "provider": "BBC",
+      "title": "Teacher fined for taping children's mouths in Swedish preschool class The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2871137,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5n4eeg3eej3o",
+      "provider": "BBC",
+      "title": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2871394,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmy5xxr3kl59o",
+      "provider": "BBC",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2871542,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c65y110zw4xwo",
+      "provider": "BBC",
+      "title": "England's esports team crowned champions of Europe It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2872376,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmwy599l73edo",
+      "provider": "BBC",
+      "title": "A company has been hacked and my data has been stolen - what should I do?",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2872524,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/golf/articles/cm0l33n1pwk6o",
+      "provider": "BBC",
+      "title": "McIlroy goes close to hole-in-one with putter",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2874477,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/c9m2jjklrxe6o",
+      "provider": "BBC",
+      "title": "Talksport apologises for Nicholas' suicide remark",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2874634,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/crlyee33l4x1o",
+      "provider": "BBC",
+      "title": "Belgian FA considers legal action against Fifa over Balogun",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2874782,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqpv99ky8l7vo",
+      "provider": "BBC",
+      "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity' The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.287564,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwy80ln7d23go",
+      "provider": "BBC",
+      "title": "Rare 300-year-old book donated to Oxfam in mouldy box sells for £8,000",
+      "status": "pending",
+      "firstSeenAt": 1797516092.287579,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw62py16dd4do",
+      "provider": "BBC",
+      "title": "Wilderness Festival axed for 2027 but vows to return",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2875931,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx2x8xd72nyo",
+      "provider": "BBC",
+      "title": "Robert Pattinson will be 'a rock star James Bond', director says",
+      "status": "pending",
+      "firstSeenAt": 1797516092.2876072,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6ly7lr2zzr1o",
+      "provider": "BBC",
+      "title": "Interest rates held at 4% in knife-edge vote but February rise possible The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3585658,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwkgrxjz08gmo",
+      "provider": "BBC",
+      "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3585863,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c91436106dleo",
+      "provider": "BBC",
+      "title": "Travelodge criticised for ending bookings for rough sleepers The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3586264,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6gm30dg29rlo",
+      "provider": "BBC",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "status": "pending",
+      "firstSeenAt": 1797516092.358642,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck1ewx698w3qo",
+      "provider": "BBC",
+      "title": "1 day ago UK inflation rate holds steady as cheaper fuel offsets higher food costs Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3588398,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw143dyg47m4o",
+      "provider": "BBC",
+      "title": "1 day ago Tesco plans grocery deliveries by drone If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3588607,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm174zrx7dweo",
+      "provider": "BBC",
+      "title": "2 days ago Meet the supermarket bargain hunters doing Christmas dinner for under £20 As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797516092.358893,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmd61d5d6dvxo",
+      "provider": "BBC",
+      "title": "2 days ago Tesla's self-driving system approved for whole of EU Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3589237,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6wy94d84533o",
+      "provider": "BBC",
+      "title": "2 days ago Sainsbury's hit by data breach as spate of cyber incidents continues Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797516092.358941,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c63rgez27zp9o",
+      "provider": "BBC",
+      "title": "3 days ago Investment firm AJ Bell latest to be hit by suspected cyber-attack The firm says it has \"identified a security incident\" and is contacting affected customers. 3 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3589704,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm62p4rgnndeo",
+      "provider": "BBC",
+      "title": "4 days ago Should I ask my family to pay towards Christmas dinner? Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward. 4 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797516092.3590329,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5494444,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.54953,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.549544,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5496151,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5498035,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/danish-police-seize-reindeer-search-owner",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5498173,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/eu-prosecutors-raid-vox-party-hq-inquiry-spain-madrid",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5498302,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/17/tobacco-group-imperial-brands-rejects-offer-from-us-and-japanese-rivals",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5498455,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5498745,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/17/harvey-goldsmith-concert-promoter-behind-live-aid-and-hundreds-of-major-events-dies-aged-80",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5500307,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/17/george-gordon-murder-sentence-delia-mcinerney-merseyside",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.550072,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5500848,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/17/senate-nations-regions-replace-house-of-lords-andy-burnham-10-year-plan",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.550097,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/pennsylvania-measles-deaths",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5501633,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/tom-boy-shipwreck-lake-superior",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5501778,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/first-thing-congress-looks-set-to-overturn-trumps-veto-on-more-epstein-disclosures",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5501919,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5502048,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships",
+      "provider": "The Guardian",
+      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century warships",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5502703,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story",
+      "provider": "The Guardian",
+      "title": "She had already decided to die. Then she fell in love",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5503829,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/17/college-sports-international-athletes-roster-cap-tennis",
+      "provider": "The Guardian",
+      "title": "double quotation mark My son’s tennis recruitment showed me why US college sports need a cap on international players",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5504467,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/republican-push-trump-aligned-judges",
+      "provider": "The Guardian",
+      "title": "US group of Republican lawyers is behind push to install Trump-aligned judges",
+      "status": "pending",
+      "firstSeenAt": 1797516092.5504735,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
+      "provider": "ABC News Australia",
+      "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
+      "status": "pending",
+      "firstSeenAt": 1797516093.0760546,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074",
+      "provider": "ABC News Australia",
+      "title": "Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire",
+      "status": "pending",
+      "firstSeenAt": 1797516093.076106,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+      "provider": "ABC News Australia",
+      "title": "Philippines Senate convicts vice-president over unexplained wealth",
+      "status": "pending",
+      "firstSeenAt": 1797516093.076203,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502",
+      "provider": "ABC News Australia",
+      "title": "EU fines TikTok $3 billion over harmful addictive designs",
+      "status": "pending",
+      "firstSeenAt": 1797516093.076301,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/forrest-wa-weirs-dismissed-over-fears-for-sacred-serpent/107513646",
+      "provider": "ABC News Australia",
+      "title": "Billionaire suffers renewed setback over plans to alter Pilbara river",
+      "status": "pending",
+      "firstSeenAt": 1797516093.0763638,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/kalani-brooks-assault-charge-country-football/107514326",
+      "provider": "ABC News Australia",
+      "title": "Country footy player admits coward punching opponent",
+      "status": "pending",
+      "firstSeenAt": 1797516093.0768988,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/pfas-forever-chemicals-fish-warning-townsville-queensland/107510224",
+      "provider": "ABC News Australia",
+      "title": "Seafood from popular fishing spots too contaminated to eat, doctors warn",
+      "status": "pending",
+      "firstSeenAt": 1797516093.0769274,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/whalers-way-rocket-site-on-eyre-peninsula-set-for-take-off-/107512282",
+      "provider": "ABC News Australia",
+      "title": "Controversial Whalers Way rocket site on Eyre Peninsula set for take-off",
+      "status": "pending",
+      "firstSeenAt": 1797516093.0769837,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-17/police-shoot-man-toowoomba-armed-with-knife/107513324",
+      "provider": "ABC News Australia",
+      "title": "Man dies after being shot by police during confrontation with knife",
+      "status": "pending",
+      "firstSeenAt": 1797516093.0771165,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
