@@ -152770,9 +152770,369 @@
       "status": "pending",
       "firstSeenAt": 1797533663.0833874,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqj9mmre7v1mo",
+      "provider": "BBC",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "status": "pending",
+      "firstSeenAt": 1797546975.7789016,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5dj11rl8jz9o",
+      "provider": "BBC",
+      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\" 1 hr ago Business",
+      "status": "pending",
+      "firstSeenAt": 1797546975.7789605,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck4gnnew6yd1o",
+      "provider": "BBC",
+      "title": "Judge orders release of girl, 15, arrested after fatal New York subway attack The 15-year-old girl was one of three teenagers charged in connection with the fatal beating of chef Jacky Liang aboard a New York City subway train. 43 mins ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797546975.7790504,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmz6qq8qlj59o",
+      "provider": "BBC",
+      "title": "At least 13 killed by mudslide in Peruvian Andes Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks. 2 hrs ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1797546975.7796338,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6kgvvkj4q8vo",
+      "provider": "BBC",
+      "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+      "status": "pending",
+      "firstSeenAt": 1797546975.7801425,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cxlyll07zm1qo",
+      "provider": "BBC",
+      "title": "How debutant Tribe seized the day in the Bullring In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "status": "pending",
+      "firstSeenAt": 1797546975.7806594,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/ckpdwwj6jqy3o",
+      "provider": "BBC",
+      "title": "Third seed Price knocked out of World Championship",
+      "status": "pending",
+      "firstSeenAt": 1797546975.780685,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cr894483je4eo",
+      "provider": "BBC",
+      "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+      "status": "pending",
+      "firstSeenAt": 1797546975.78073,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm70277e48j9o",
+      "provider": "BBC",
+      "title": "Andy was given HIV from infected US blood aged seven – now he has weeks to live The musician and campaigner was given infected blood at a children's hospital when he was aged seven.",
+      "status": "pending",
+      "firstSeenAt": 1797546975.857213,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvp86le1k08jo",
+      "provider": "BBC",
+      "title": "Could AI help protect us from flu and future pandemics? Scientists are working to get ahead of the next pandemic, despite not knowing what will cause it.",
+      "status": "pending",
+      "firstSeenAt": 1797546975.8572638,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.175613,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1757517,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1766567,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/17/higher-benefits-will-go-to-people-who-have-paid-into-system-under-burnhams-plan",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.176701,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/17/government-blocks-six-councils-extraordinary-council-tax-rises",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1767237,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/sara-brenner-fda-vaccines-measles-staff-meeting",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1768072,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1768308,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.176857,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/us-immigration-negative-flow-population",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1768792,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/tammy-bruce-fired-deputy-un-ambassador",
+      "provider": "The Guardian",
+      "title": "Trump fires deputy US ambassador to UN after he reportedly grew frustrated with her",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1772044,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/17/ai-generated-clark-gable-online-microdrama",
+      "provider": "The Guardian",
+      "title": "‘I think my dad would be honoured’: Clark Gable’s son defends licensing his father’s likeness for an AI-generated ‘microdrama’",
+      "status": "pending",
+      "firstSeenAt": 1797546976.1773217,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
+      "provider": "ABC News Australia",
+      "title": "Governor-general receives final report from the royal commission into antisemitism",
+      "status": "pending",
+      "firstSeenAt": 1797546976.413925,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/howard-lutnick-gives-evidence-at-nvidia-hearing-congress/107141342",
+      "provider": "ABC News Australia",
+      "title": "Republicans chastise Trump's commerce secretary over Nvidia scandal",
+      "status": "pending",
+      "firstSeenAt": 1797546976.414319,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+      "provider": "ABC News Australia",
+      "title": "Coles says 'shop early' but only for what you need, US markets soar, Aussie dollar recovers",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4144146,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/archeologist-warns-rock-carvings-impacted-industrial-emissions/107514338",
+      "provider": "ABC News Australia",
+      "title": "Archaeologist warns additional 375,000 rock images damaged by Pilbara industry",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4146297,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876",
+      "provider": "ABC News Australia",
+      "title": "Aussies back 'freak of nature' Starc against NZ despite injury scare",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4146864,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-murder-of-5-year-old-in-grafton/107515026",
+      "provider": "ABC News Australia",
+      "title": "Man and woman charged with murder of five-year-old boy",
+      "status": "pending",
+      "firstSeenAt": 1797546976.414814,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/ranger-capture-crocodile-fitzroy-island-attack-cairns/107514534",
+      "provider": "ABC News Australia",
+      "title": "Crocodile captured after Fitzroy Island attack",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4148624,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/extreme-heat-tradies-work-safety-issues/107510534",
+      "provider": "ABC News Australia",
+      "title": "Extreme heat is changing how tradies work. Are safety rules keeping up?",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4156077,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/melton-aged-care-services-stopped-federal-reform/107512776",
+      "provider": "ABC News Australia",
+      "title": "Victorian council's decision to stop aged care services labelled 'cowardly'",
+      "status": "pending",
+      "firstSeenAt": 1797546976.415703,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/eyre-peninsula-power-outage-report/107507284",
+      "provider": "ABC News Australia",
+      "title": "One month on, local MP wants answers on major power outage",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4157736,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/government-and-traditional-owners-face-off-over-island-name/107507280",
+      "provider": "ABC News Australia",
+      "title": "The battle between a colonial name and an ancient one",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4158468,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104",
+      "provider": "ABC News Australia",
+      "title": "Mariners captain says women's side 'left for dead' after club sale",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4159207,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/migrant-woman-harasser-jailed-sexual-assault-melbourne-vic/107502538",
+      "provider": "ABC News Australia",
+      "title": "Harasser jailed, compensation ordered in 'rare' result for migrant worker",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4159973,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/palm-scheme-worker-living-conditions-investigated/107282940",
+      "provider": "ABC News Australia",
+      "title": "PALM scheme worker paid $110 a week to share a garage with five others",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4160535,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/redland-takes-aim-at-ormiston-college-loophole/107508462",
+      "provider": "ABC News Australia",
+      "title": "Loophole enabled school to bulldoze koala trees unchecked, council says",
+      "status": "pending",
+      "firstSeenAt": 1797546976.416258,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/nt-child-protection-court-lodgements-surge-65-per-cent/107506246",
+      "provider": "ABC News Australia",
+      "title": "Warnings of rushed decisions, swamped courts amid NT child protection surge",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4164636,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/japan-shelves-plans-to-alter-nuclear-ban/107499178",
+      "provider": "ABC News Australia",
+      "title": "Japan drops controversial plan to alter strict nuclear weapons ban",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4165545,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/david-jones-store-closure-prompts-questions-about-magic-cave/107513548",
+      "provider": "ABC News Australia",
+      "title": "David Jones store closure prompts fears for 130-year-old Magic Cave",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4167573,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630",
+      "provider": "ABC News Australia",
+      "title": "Scammers use teen's cancer videos for fake fundraiser",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4168441,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/nt-conflict-of-interest-register-auditor-general-blocked/107507884",
+      "provider": "ABC News Australia",
+      "title": "NT government blocks auditor-general from accessing conflict register",
+      "status": "pending",
+      "firstSeenAt": 1797546976.416961,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-signing-analysis/107511742",
+      "provider": "ABC News Australia",
+      "title": "Inking of Hobart stadium contract won't be the last word on the build",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4170456,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/what-happens-if-you-did-not-get-the-atar-you-need/107500088",
+      "provider": "ABC News Australia",
+      "title": "What happens if you did not get the ATAR score you need?",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4172773,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/st-kilda-three-vehicle-collision/107514854",
+      "provider": "ABC News Australia",
+      "title": "Man dies in St Kilda three-car collision, pedestrian dies in south-west Victoria",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4173915,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/historic-church-uncertain-st-andrews-mount-gambier-spire/107500640",
+      "provider": "ABC News Australia",
+      "title": "Historic church faces uncertain future as spire crumbles",
+      "status": "pending",
+      "firstSeenAt": 1797546976.4174836,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 4,
+  "section_index": 5,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
