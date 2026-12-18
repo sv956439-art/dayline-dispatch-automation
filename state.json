@@ -153810,9 +153810,433 @@
       "status": "pending",
       "firstSeenAt": 1797578007.1701126,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvglrr7804rro",
+      "provider": "BBC",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says Train services were temporarily suspended following the strikes but the extent of the damage is unclear. 39 mins ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1797601895.035912,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw05334vvlv8o",
+      "provider": "BBC",
+      "title": "Justin Timberlake tells documentary he was abused as a toddler A TV series about the pop star and actor says the abuse took place at a Baptist day care centre. 1 hr ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0359488,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx2ee6evd8eo",
+      "provider": "BBC",
+      "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors. 6 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797601895.036001,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20261217-why-the-lord-of-the-rings-the-fellowship-of-the-ring-is-really-a-horror-masterpiece",
+      "provider": "BBC",
+      "title": "Why Lord of the Rings: The Fellowship of the Ring is really a horror masterpiece Twenty-five years ago this month, the first film in Peter Jackson's adaptation of JRR Tolkien's classic novel was released – and it was as nightmarish as it was epic.",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0360527,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261217-bbc-travels-favourite-stories-of-2026",
+      "provider": "BBC",
+      "title": "BBC Travel's favourite stories of 2026 From witnessing a once-in-a-lifetime event in Spain to meeting the \"wildest woman in America\", these are the eight stories we couldn't stop talking about this year.",
+      "status": "pending",
+      "firstSeenAt": 1797601895.036083,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck62ppp9w4evo",
+      "provider": "BBC",
+      "title": "Kanye West settles lawsuit over house music sample on Donda 2 The rapper, now known as Ye, had been accused of using a 1980s house track without permission. 3 hrs ago Newsbeat",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0364656,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq8e00j065nro",
+      "provider": "BBC",
+      "title": "Anthropic unveils hundreds of potential biological AI discoveries The tech giant is offering scientists up to $100m in grants to investigate its findings. 7 hrs ago Science & Environment",
+      "status": "pending",
+      "firstSeenAt": 1797601895.036494,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmwy001w1v41o",
+      "provider": "BBC",
+      "title": "British groom killed during wedding celebrations in Pakistan Police said the 24-year-old was trying to resolve a dispute between relatives when he was killed. 3 hrs ago Manchester",
+      "status": "pending",
+      "firstSeenAt": 1797601895.036535,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20211208-how-to-make-diy-gifts-that-children-will-love",
+      "provider": "BBC",
+      "title": "The countries where gift giving is better for the planet Christmas and other celebrations create a lot of waste, but do they have to?",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0366454,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20261217-an-ai-wristband-listened-to-my-private-conversations-for-weeks",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0368123,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck053336011zo",
+      "provider": "BBC",
+      "title": "Eight people die as floods hit Tanzania's main city Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0370202,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9gklllyxd5xo",
+      "provider": "BBC",
+      "title": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0370457,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvx2xxzd3w3ko",
+      "provider": "BBC",
+      "title": "Aer Lingus staff call off strike action over Christmas",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0370767,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm4gnnnyq5pzo",
+      "provider": "BBC",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0372326,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c64gnn74r9y3o",
+      "provider": "BBC",
+      "title": "Brazil striker Endrick wants to leave Real Madrid Striker Endrick, who has started only two game for Real Madrid this season, says: \"I hope to leave in January or late December so I can play again.\"",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0375736,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmewvvdgnk5ko",
+      "provider": "BBC",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0376184,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/formula1/articles/cxlyll4y5q9vo",
+      "provider": "BBC",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0376427,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6jeq5j21814o",
+      "provider": "BBC",
+      "title": "First woman appointed to lead island's brass band Julie Soudain takes over from Chris Le Maistre as director of The Band of the Island of Jersey.",
+      "status": "pending",
+      "firstSeenAt": 1797601895.0377774,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c65y11ly79vwo",
+      "provider": "BBC",
+      "title": "Santa swaps sleigh for Chinook on school visits",
+      "status": "pending",
+      "firstSeenAt": 1797601895.1193397,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6rrgyv8vddro",
+      "provider": "BBC",
+      "title": "Surrey Christmas travel guide - what you need to know",
+      "status": "pending",
+      "firstSeenAt": 1797601895.1193688,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqlyjjg3w4nxo",
+      "provider": "BBC",
+      "title": "Argyll and Bute confirms plans to introduce visitor levy from 2028",
+      "status": "pending",
+      "firstSeenAt": 1797601895.119394,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq8r77p5ljero",
+      "provider": "BBC",
+      "title": "Pilot died in East Lothian after plane crashed into wire fence",
+      "status": "pending",
+      "firstSeenAt": 1797601895.1194367,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2708116,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2708359,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2708585,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/alan-jones-trial-travel-verdict-indecent-assault-case-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.270946,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/museum-corrects-colonial-era-records-to-recognise-indigenous-australian-collectors",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2709873,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/mp-helen-haines-christmas-message-after-alleged-attack-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2710083,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2710757,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.271098,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2712033,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/18/cornwall-pub-jamaica-inn-daphne-du-maurier-closure-threat-customer-complaint",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.271557,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2715845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/18/unauthorised-viewing-body-william-chapman-killed-tiger-uk-wildlife-park",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2716067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.271629,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/first-thing-trump-humiliated-as-congress-overrides-epstein-files-veto-with-doj-threatening-legal-response",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.271709,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/rhode-island-hockey-shooting-carnegie-medal",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2717311,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2717533,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/video/2026/dec/18/how-russia-is-trying-to-destroy-ukraine-from-within-video",
+      "provider": "The Guardian",
+      "title": "How Russia is trying to destroy Ukraine from within – video",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2719169,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/18/john-leguizamo-the-odyssey-oscars-boycotting-you-can-see-everything",
+      "provider": "The Guardian",
+      "title": "‘I sat there looking like an old testicle’: John Leguizamo on The Odyssey, the Oscars and boycotting You Can See Everything",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2720351,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/18/los-angeles-el-nino-rain-water",
+      "provider": "The Guardian",
+      "title": "How LA turned monster El Niño storms into a 3.3bn gallon water surplus",
+      "status": "pending",
+      "firstSeenAt": 1797601895.27206,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/picture/2026/dec/18/spy-who-came-in-from-the-cold-stephen-collins-cartoon",
+      "provider": "The Guardian",
+      "title": "The spy who came in from the cold: the Stephen Collins cartoon",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2721045,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/artanddesign/2026/dec/18/christmas-brothel-munch-leonardo-five-festive-masterpieces-cards",
+      "provider": "The Guardian",
+      "title": "Christmas in a brothel: from Munch to Leonardo, five festive masterpieces too disturbing for Christmas cards",
+      "status": "pending",
+      "firstSeenAt": 1797601895.2721443,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/antisemitism-royal-commission-universities-findings/107518792",
+      "provider": "ABC News Australia",
+      "title": "Proposed university protest ban a flashpoint in royal commission findings",
+      "status": "pending",
+      "firstSeenAt": 1797601895.580672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+      "provider": "ABC News Australia",
+      "title": "Nearly 5,000 people affected by AMP Bank cyber attack",
+      "status": "pending",
+      "firstSeenAt": 1797601895.580779,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038",
+      "provider": "ABC News Australia",
+      "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
+      "status": "pending",
+      "firstSeenAt": 1797601895.5808885,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586",
+      "provider": "ABC News Australia",
+      "title": "Quick hits: Another Smudge spectacular as Latham gives him a life",
+      "status": "pending",
+      "firstSeenAt": 1797601895.5809774,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/ukraine-strikes-crimean-bridge-according-to-russian-officials/107519126",
+      "provider": "ABC News Australia",
+      "title": "Ukraine targets Crimean bridge, one week before Christmas ceasefire",
+      "status": "pending",
+      "firstSeenAt": 1797601895.5811474,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/narre-warren-further-charges-fatal-crash-pregnant-woman/107518688",
+      "provider": "ABC News Australia",
+      "title": "Teen accused of street racing over crash that killed pregnant woman",
+      "status": "pending",
+      "firstSeenAt": 1797601895.5813212,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/parklands-protesters-gather-on-steps-of-sa-parliament/107519032",
+      "provider": "ABC News Australia",
+      "title": "Parklands protesters promise to return 'with a vengeance'",
+      "status": "pending",
+      "firstSeenAt": 1797601895.5822477,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/property-group-seeks-buyer-for-david-jones-rundle-mall-store/107518724",
+      "provider": "ABC News Australia",
+      "title": "Landlord seeks to keep Rundle Mall's David Jones store open",
+      "status": "pending",
+      "firstSeenAt": 1797601895.5823352,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/jack-robinson-beats-kanoa-igarashi-after-babysitting-son/107518618",
+      "provider": "ABC News Australia",
+      "title": "Aussie surfer faces off against son's babysitter at Pipe Masters",
+      "status": "pending",
+      "firstSeenAt": 1797601895.5824118,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/ccc-review-kalgoorlie-taser-incident-finds-response-inadequate/107517724",
+      "provider": "ABC News Australia",
+      "title": "Watchdog finds WA Police response to Kalgoorlie tasering inadequate",
+      "status": "pending",
+      "firstSeenAt": 1797601895.58259,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 7,
+  "section_index": 8,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
