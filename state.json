@@ -153130,9 +153130,257 @@
       "status": "pending",
       "firstSeenAt": 1797546976.4174836,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm879zv1v791o",
+      "provider": "BBC",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking There has been an explosion in hacking in the last two months, hitting services and big brands alike. 1 hr ago Technology",
+      "status": "pending",
+      "firstSeenAt": 1797558194.8763208,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20241120-shenseeas-guide-to-jamaica",
+      "provider": "BBC",
+      "title": "A dancehall superstar's guide to Jamaica From hiking Dunn's River Falls to having bun and cheese, here are international pop artist Shenseea's picks for how to experience the best of her home nation.",
+      "status": "pending",
+      "firstSeenAt": 1797558194.876933,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c65y1nn50jdgo",
+      "provider": "BBC",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "status": "pending",
+      "firstSeenAt": 1797558194.8773086,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqd01ryg2jy1o",
+      "provider": "BBC",
+      "title": "Amazon versus Walmart – the race for faster delivery The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "status": "pending",
+      "firstSeenAt": 1797558194.8774107,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cjdx13drg319o",
+      "provider": "BBC",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "status": "pending",
+      "firstSeenAt": 1797558194.8775187,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6vg2y7zye99o",
+      "provider": "BBC",
+      "title": "Can the Avengers assemble more job opportunities in the UK's film industry? There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+      "status": "pending",
+      "firstSeenAt": 1797558194.8780406,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8vg2xdxgvdvo",
+      "provider": "BBC",
+      "title": "Katie Price pays tribute to mum Amy, 74, after her death",
+      "status": "pending",
+      "firstSeenAt": 1797558194.96672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmkg5kngejlwo",
+      "provider": "BBC",
+      "title": "Clare Balding named as new Desert Island Discs presenter",
+      "status": "pending",
+      "firstSeenAt": 1797558194.966767,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx2ww3l07jwo",
+      "provider": "BBC",
+      "title": "2 hrs ago 'Exceptional' stained-glass windows found in storage to go on display Two windows designed for Thread Street United Free Church in Paisley by Alf Webster have been given to Scotland's first museum dedicated to stained-glass. 2 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797558194.9672837,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqvg22nj7dd0o",
+      "provider": "BBC",
+      "title": "8 hrs ago 'It's not what Banksy would want' - Shop owner 'not trying to make fast buck' from artwork Masood Shafi's Power Up shop has had people visiting from all over to see Banksy's latest artwork. 8 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797558194.9673336,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2117798,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2118042,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2120697,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/us-to-ban-chinese-car-sales-2042-trump-bill-connected-vehicle-security-act",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2125187,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2125423,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/louisiana-immigration-jail-ice-pregnant-detainees",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2125893,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2126122,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
+      "provider": "The Guardian",
+      "title": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2127628,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/judge-release-teen-arrested-jacky-liang",
+      "provider": "The Guardian",
+      "title": "New York judge orders release of teen girl arrested after killing of Jacky Liang",
+      "status": "pending",
+      "firstSeenAt": 1797558195.2129467,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
+      "provider": "ABC News Australia",
+      "title": "Extra counterterrorism resources would not have prevented Bondi attack, report finds",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7232845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
+      "provider": "ABC News Australia",
+      "title": "Steve Smith takes ridiculous one-handed screamer to get early breakthrough",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7234118,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/house-of-lords-to-be-abolished-in-government-proposal/107515122",
+      "provider": "ABC News Australia",
+      "title": "King makes rare intervention in UK PM's proposal to abolish House of Lords",
+      "status": "pending",
+      "firstSeenAt": 1797558195.723667,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026",
+      "provider": "ABC News Australia",
+      "title": "Man and woman charged with alleged murder of five-year-old boy",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7239046,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/hobart-macquarie-point-stadium-construction-contract-signed/107513250",
+      "provider": "ABC News Australia",
+      "title": "Tasmania's AFL entry one step closer as stadium contract signed",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7240703,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/dune-part-three-cheat-sheet/107507450",
+      "provider": "ABC News Australia",
+      "title": "Dune has always been a warning about humans masquerading as messiahs",
+      "status": "pending",
+      "firstSeenAt": 1797558195.724106,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/gabrielle-williams-named-new-victorian-labor-leader/107515548",
+      "provider": "ABC News Australia",
+      "title": "Gabrielle Williams named new Victorian Labor leader",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7248175,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/victorian-language-schools-race-to-apply-for-vce-registration/107509964",
+      "provider": "ABC News Australia",
+      "title": "Language schools race to secure VCE registration as parents voice concerns",
+      "status": "pending",
+      "firstSeenAt": 1797558195.724842,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/canberra-drivers-get-false-licence-suspensions/107516140",
+      "provider": "ABC News Australia",
+      "title": "Canberra drivers 'panicked' as licence suspensions, fines falsely issued",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7248862,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/nt-woman-arrested-after-mother-dies-following-dv-incident/107515840",
+      "provider": "ABC News Australia",
+      "title": "Woman arrested over mother's death after alleged DV assault in remote NT",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7249305,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470",
+      "provider": "ABC News Australia",
+      "title": "NSW local council bows to backlash, abandons 70pc rate hike",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7249875,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956",
+      "provider": "ABC News Australia",
+      "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
+      "status": "pending",
+      "firstSeenAt": 1797558195.7268653,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
