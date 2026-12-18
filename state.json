@@ -153378,9 +153378,441 @@
       "status": "pending",
       "firstSeenAt": 1797558195.7268653,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqdj11emnmpno",
+      "provider": "BBC",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says The royal commission was set up after two gunmen killed 15 people at a Jewish festival last December. 2 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797578006.1920462,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm3eglnlvn8po",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.1922948,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr15ee24ll50o",
+      "provider": "BBC",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say A large part was linked to an unprecedented $6.3bn heist on the Binance exchange. 5 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1797578006.1923223,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cjdx1py4dx2go",
+      "provider": "BBC",
+      "title": "Have yourself a whimsical Christmas with these cheap and cheerful decor tips Whimsical Christmas is one of the biggest festive decor trends of 2026 - here's how you can create it. 7 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797578006.1923494,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6e9kkejj9gzo",
+      "provider": "BBC",
+      "title": "Sara Duterte says she accepts verdict ousting her as Philippines Vice President Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "status": "pending",
+      "firstSeenAt": 1797578006.192635,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckg5rrpvl33go",
+      "provider": "BBC",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "status": "pending",
+      "firstSeenAt": 1797578006.192649,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5y4jj91yrlyo",
+      "provider": "BBC",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989 The move is the third time the BOJ has lifted borrowing costs as it grapples with controlling inflation.",
+      "status": "pending",
+      "firstSeenAt": 1797578006.1926968,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5742pr9g773o",
+      "provider": "BBC",
+      "title": "Punk pioneers: The Undertones celebrate 50 years With iconic hits including Teenage Kicks and My Perfect Cousin, the Undertones helped put Derry firmly on the musical map.",
+      "status": "pending",
+      "firstSeenAt": 1797578006.1930199,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckdd189m9q6do",
+      "provider": "BBC",
+      "title": "Tales from the shelves of a 70-year literary legacy",
+      "status": "pending",
+      "firstSeenAt": 1797578006.1930335,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6208336,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/joanna-howe-adelaide-university-abortion-legal-action-fair-work-academic-freedom-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6209035,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.620915,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/angus-taylor-royal-commission-report-antisemitism-social-cohesion-bondi-attack-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6209261,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/18/victorian-liberal-mp-grooming-allegations-teenager-police-investigation-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6209366,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/18/woman-bitten-by-crocodile-attack-fitzroy-island-qld",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6209474,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6209717,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6209826,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/india-coal-mine-blast-explosion-dozens-killed-toxic-gases-rescue-mission",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6211047,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.621172,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6211827,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/18/shifts-pay-uk-chinese-warehouses",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6211932,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6212037,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6212137,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6212444,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/17/rihanna-asap-rocky-home-shooting-chatgpt",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6212687,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/18/justin-timberlake-i-was-abused-as-a-toddler-by-daycare-centre-pastor",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6212795,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says",
+      "status": "pending",
+      "firstSeenAt": 1797578006.621373,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/cuba-boosts-military-defences-us-surveillance-flights",
+      "provider": "The Guardian",
+      "title": "Cuba boosts military defences as it reports intensified US surveillance flights",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6213994,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/17/california-cliffside-crack-el-nino-ritz-carlton",
+      "provider": "The Guardian",
+      "title": "Crack in California cliffside amid record tides prompts emergency repair work",
+      "status": "pending",
+      "firstSeenAt": 1797578006.6214387,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/trump-epstein-files-transparency-bill-explained-what-happens-now",
+      "provider": "The Guardian",
+      "title": "After Congress defied Trump, what happens now with the Epstein files?",
+      "status": "pending",
+      "firstSeenAt": 1797578006.621467,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/albanese-defends-bondi-beach-terror-response-asio-funding/107517590",
+      "provider": "ABC News Australia",
+      "title": "Albanese defends intelligence funding as Coalition questions Bondi findings",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1686933,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
+      "provider": "ABC News Australia",
+      "title": "Jewish leaders say disagreement isn't 'licence to demonise Jews'",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1687522,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/europeans-reject-australia-bid-for-bennell-pegg-spaceflight/107518318",
+      "provider": "ABC News Australia",
+      "title": "Europeans reject 'final bid' to send Australian astronaut into space",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1688077,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/helen-haines-updates-supporters-on-rehabilitation/107518192",
+      "provider": "ABC News Australia",
+      "title": "Helen Haines describes her recovery as the toughest battle of her life",
+      "status": "pending",
+      "firstSeenAt": 1797578007.168828,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/new-victorian-coalition-mp-accused-of-grooming-teenager/107515956",
+      "provider": "ABC News Australia",
+      "title": "Newly elected Victorian MP accused of grooming teenager",
+      "status": "pending",
+      "firstSeenAt": 1797578007.168952,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068",
+      "provider": "ABC News Australia",
+      "title": "V'landys intervenes to end Wests Tigers boardroom stoush",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1689806,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/elizabeth-holmes-files-motion-to-vacate-fraud-conviction/107517146",
+      "provider": "ABC News Australia",
+      "title": "Elizabeth Holmes seeks to overturn Theranos fraud conviction",
+      "status": "pending",
+      "firstSeenAt": 1797578007.169044,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/keith-richards-tony-blair-iraq-war-letter-in-new-files/107516974",
+      "provider": "ABC News Australia",
+      "title": "Keith Richards's Iraq war support among newly declassified UK files",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1690724,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/mums-pleas-for-snake-bandages-after-4yo-bitten/107516880",
+      "provider": "ABC News Australia",
+      "title": "$10 bandage helped save four-year-old's life after snake bite",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1691003,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/nsw-alleged-netball-antisemtism-court-jody-scarcella/107516300",
+      "provider": "ABC News Australia",
+      "title": "Woman accused of antisemitic comment on netball court pleads not guilty",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1691334,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906",
+      "provider": "ABC News Australia",
+      "title": "Blue dye found in place of unapproved peptide in TGA testing",
+      "status": "pending",
+      "firstSeenAt": 1797578007.169177,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/sam-wood-could-face-years-jail-strangling-wife/107516604",
+      "provider": "ABC News Australia",
+      "title": "Sam Wood may face years in prison for strangling his wife",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1692128,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/simple-cleaning-tips-for-bbq-before-after-use/107428794",
+      "provider": "ABC News Australia",
+      "title": "How and how often you should clean your barbecue",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1692364,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/no-bake-mango-portuguese-serradura-recipe/107472024",
+      "provider": "ABC News Australia",
+      "title": "Make this 20-minute no-bake mango dessert for Christmas",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1692727,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/goulburn-valley-shepparton-ambulance-union-paramedic-practioners/107517150",
+      "provider": "ABC News Australia",
+      "title": "Union blasts hospital for withdrawing from paramedic training",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1696112,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/tamworth-homicide-investigation-injuries-unceratin/107517758",
+      "provider": "ABC News Australia",
+      "title": "Police treat man's death as homicide but rule out link to nearby stabbing",
+      "status": "pending",
+      "firstSeenAt": 1797578007.169632,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/teenage-boy-sentenced-cairns-rape-home-invasion/107501654",
+      "provider": "ABC News Australia",
+      "title": "Boy sentenced for raping woman during home invasion",
+      "status": "pending",
+      "firstSeenAt": 1797578007.169653,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/hundreds-of-beenleigh-court-details-leaked-in-hack/107516980",
+      "provider": "ABC News Australia",
+      "title": "Almost 200 victims' details leaked in Queensland justice department hack",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1696987,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/historical-sex-charges-brisbane-doctor/107516756",
+      "provider": "ABC News Australia",
+      "title": "Former Brisbane doctor charged with sexually assaulting 46 women",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1698048,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/tas-indigenous-activist-ruth-langford-sentenced-over-protest/107515806",
+      "provider": "ABC News Australia",
+      "title": "Indigenous anti-logging activist not punished for 'principled' protest",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1698325,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/man-accused-of-helping-dezi-freeman-denied-bail-second-time/107517308",
+      "provider": "ABC News Australia",
+      "title": "Man accused of helping Dezi Freeman again denied bail",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1698577,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/woman-finds-python-on-rooftop-garden/107515302",
+      "provider": "ABC News Australia",
+      "title": "Woman's 'shiny scales' snake surprise in city rooftop garden",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1700275,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/jack-bowd-guilty-newell-highway-fatal-crash/107299416",
+      "provider": "ABC News Australia",
+      "title": "Man found guilty over 140kph highway crash that killed four people",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1700892,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-18/homicide-squad-investigate-port-macquarie-man-balcony-fall-death/107511230",
+      "provider": "ABC News Australia",
+      "title": "Coroner refers balcony fall death to unsolved homicide squad",
+      "status": "pending",
+      "firstSeenAt": 1797578007.1701126,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 6,
+  "section_index": 7,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
