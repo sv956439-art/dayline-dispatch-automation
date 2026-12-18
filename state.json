@@ -154234,9 +154234,345 @@
       "status": "pending",
       "firstSeenAt": 1797601895.58259,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c64gnge034p7o",
+      "provider": "BBC",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling. 17 mins ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9029086,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm7022219kl4o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9032757,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmkgvvgqwwwno",
+      "provider": "BBC",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing. 4 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797618468.903381,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxlyllyzmj93o",
+      "provider": "BBC",
+      "title": "007 will return - James Bond game sequel revealed to be in the works The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\". 17 mins ago Technology",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9034333,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx277dj3nd0o",
+      "provider": "BBC",
+      "title": "The 116-year-old Christmas tree that is still used every year The Titanic was still being built when the tree was bought in 1910, and is still in the same family. 5 hrs ago NE, Orkney & Shetland",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9034653,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq0747n8ypnpo",
+      "provider": "BBC",
+      "title": "Law student charged with being member of IRA Isobel Perrie Sullivan, 25, from Abbeylands Park in Clane, County Kildare appeared at the three-judge, non-jury court to be formally charged with the offence.",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9039216,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cj75225vg269o",
+      "provider": "BBC",
+      "title": "Superb England take charge of first Test in SA England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9044511,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm70221j90ypo",
+      "provider": "BBC",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "status": "pending",
+      "firstSeenAt": 1797618468.904479,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/crz6q6xyge6yo",
+      "provider": "BBC",
+      "title": "Debutant Coates, 20, beats two-time winner Wright",
+      "status": "pending",
+      "firstSeenAt": 1797618468.904541,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck8797g01d49o",
+      "provider": "BBC",
+      "title": "Football boss to miss son's Strictly final Tommy Widdrington, father of Strictly dancer Kai, was appointed as Tamworth FC manager on Wednesday.",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9046946,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwnv444rl810o",
+      "provider": "BBC",
+      "title": "Strictly's first deaf contestant rarely goes to theatre because shows are not captioned",
+      "status": "pending",
+      "firstSeenAt": 1797618468.9047203,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cx053352qemdo",
+      "provider": "BBC",
+      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
+      "status": "pending",
+      "firstSeenAt": 1797618469.5369525,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvlyjj2kz09po",
+      "provider": "BBC",
+      "title": "Billionaire donates 60 square miles of land in charity's largest-ever donation",
+      "status": "pending",
+      "firstSeenAt": 1797618469.537008,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmn0dd0k86x8o",
+      "provider": "BBC",
+      "title": "Wildfires blamed for £500k fire service overspend",
+      "status": "pending",
+      "firstSeenAt": 1797618469.537057,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cje399959w01o",
+      "provider": "BBC",
+      "title": "Volunteer 'goat checkers' wanted in city park",
+      "status": "pending",
+      "firstSeenAt": 1797618469.5371041,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cjx2rr0dr4qpo",
+      "provider": "BBC",
+      "title": "12 hrs ago Heath's restoration to 'cut fire and flood risk' Works aim to store water in the landscape, capture carbon and increase vegetation and biodiversity. 12 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797618469.5373552,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cx7v22r4g0mdo",
+      "provider": "BBC",
+      "title": "1 day ago Delight at first peat bog beaver release Craddocks Moss is the first lowland raised bog in England where beavers have been released. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797618469.5373914,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmd9132el3j5o",
+      "provider": "BBC",
+      "title": "2 days ago The sounds sowing the seeds for future farming Scientists are turning to sound waves to help monitor the health of the environment. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797618469.5374477,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmvg269xzpppo",
+      "provider": "BBC",
+      "title": "2 days ago 2026 expected to be UK's warmest year on record, Met Office says This year is expected to beat the record average annual temperature for the second year in a row. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797618469.5374806,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4025903,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4027328,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/19/glp-1-drugs-obesity-weight-loss-wegovy-rejected",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4028633,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.402991,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.403135,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4031568,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4033945,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4034388,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/18/leeds-tram-delivery-rachel-reeves",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.403461,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/18/ranulph-fiennes-wife-power-of-attorney-suspended",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.403483,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/indiana-richard-allen-overturn-murder-conviction",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4036236,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/us-senate-farm-bill",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797618470.403645,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake",
+      "provider": "The Guardian",
+      "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4038205,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/18/dunesday-dune-avengers-doomsday-reactions",
+      "provider": "The Guardian",
+      "title": "Fans react to new Avengers and Dune films on Dunesday: ‘I made a Letterboxd account to give it the lowest score’",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4039466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
+      "provider": "The Guardian",
+      "title": "From a QR code to a counter-film: the backlash against NAZA",
+      "status": "pending",
+      "firstSeenAt": 1797618470.4040053,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/andy-burnham-denies-rift-with-king-charles/107519446",
+      "provider": "ABC News Australia",
+      "title": "UK PM Burnham denies rift with King Charles over House of Lords overhaul",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4028594,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/trump-policies-impact-united-nations/107515246",
+      "provider": "ABC News Australia",
+      "title": "'Disinterest and ignorance' could be the biggest threats to global stability",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4040341,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812",
+      "provider": "ABC News Australia",
+      "title": "Bondi upended Australian politics. A year on, the divisions endure",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4040766,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
+      "provider": "ABC News Australia",
+      "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4041827,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+      "provider": "ABC News Australia",
+      "title": "Severe heatwave brewing for southern Australia before Christmas",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4042296,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030",
+      "provider": "ABC News Australia",
+      "title": "Survivors, families hope royal commission findings steer Australia forward",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4042752,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/the-interview-shannon-bennett-pressure-cooker/107515304",
+      "provider": "ABC News Australia",
+      "title": "Chef Shannon Bennett says fine dining is an 'easy target'",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4043207,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/microsoft-global-cto-ai-risk-to-encryption/107517424",
+      "provider": "ABC News Australia",
+      "title": "Microsoft warns world is 'not ready' if AI breaks encryption safeguards",
+      "status": "pending",
+      "firstSeenAt": 1797618471.4044023,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 8,
+  "section_index": 0,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
