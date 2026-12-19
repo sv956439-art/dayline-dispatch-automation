@@ -154962,9 +154962,401 @@
       "status": "pending",
       "firstSeenAt": 1797632196.0523555,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck1l00re22gyo",
+      "provider": "BBC",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "status": "pending",
+      "firstSeenAt": 1797643289.160205,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crkgvv488pj9o",
+      "provider": "BBC",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped. 2 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1797643289.1602626,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwkgrrjdgek1o",
+      "provider": "BBC",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture. 1 hr ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797643289.160278,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr4gngq496nyo",
+      "provider": "BBC",
+      "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns' Concerns had been raised by relatives about the welfare of the 82-year-old British explorer. 5 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797643289.1605582,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmlydvp4wdw5o",
+      "provider": "BBC",
+      "title": "Married at First Sight UK cast members urge Ofcom to investigate show The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny. 53 mins ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1797643289.1605718,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cp9nxee2r0do",
+      "provider": "BBC",
+      "title": "Who is Luigi Mangione, the man who admitted to shooting a healthcare CEO?",
+      "status": "pending",
+      "firstSeenAt": 1797643289.1607697,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/credq33yx69vo",
+      "provider": "BBC",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "status": "pending",
+      "firstSeenAt": 1797643289.1607904,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cme36n37y96yo",
+      "provider": "BBC",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "status": "pending",
+      "firstSeenAt": 1797643289.160802,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmde11wk203jo",
+      "provider": "BBC",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "status": "pending",
+      "firstSeenAt": 1797643289.1611097,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/cv36gly600e8o",
+      "provider": "BBC",
+      "title": "Russell leads Bath to record away win at Newcastle",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2931974,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ck3wgwpjpypjo",
+      "provider": "BBC",
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "status": "pending",
+      "firstSeenAt": 1797643289.293246,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm4gnnn93nzgo",
+      "provider": "BBC",
+      "title": "Man Utd boss Pochettino happy with Rashford talks",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2932892,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cjkgkgwvv9yko",
+      "provider": "BBC",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2933905,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ck9870ey46d1o",
+      "provider": "BBC",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2934756,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c8vg22q2z269o",
+      "provider": "BBC",
+      "title": "Time to buy Chelsea attackers? FPL gameweek 16 dilemmas",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2935176,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm79p57xg881o",
+      "provider": "BBC",
+      "title": "'Bring on relegation' - why some Man Utd fans want the drop",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2935362,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/c5y4j4d47dg9o",
+      "provider": "BBC",
+      "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2935517,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/cwy7r7kjvlxvo",
+      "provider": "BBC",
+      "title": "Eight-try Ulster thrash Ospreys in Belfast",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2935698,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/crvg26n3p871o",
+      "provider": "BBC",
+      "title": "Why the Scottish Premiership might be Europe's most entertaining league",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2935846,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/ice-hockey/articles/c9j3kk43z1m3o",
+      "provider": "BBC",
+      "title": "Rapper's locker room visit regrettable -  Sharks",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2936041,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6z0kkke9e0xo",
+      "provider": "BBC",
+      "title": "Rays of hope and happy Wanderers - EFL weekend focus",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2936213,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c804www9gqpwo",
+      "provider": "BBC",
+      "title": "Players will be happy to join Man City - Maresca",
+      "status": "pending",
+      "firstSeenAt": 1797643289.293636,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/c6qx5x8229jdo",
+      "provider": "BBC",
+      "title": "Munster grind out win against determined Scarlets",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2936513,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/equestrian/articles/cr78289l533go",
+      "provider": "BBC",
+      "title": "Dujardin secures double triumph in London",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2936678,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm4gnn1g0vz8o",
+      "provider": "BBC",
+      "title": "Emotional Tenerife dedicate win to team-mate who died after collision",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2936854,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cjwy55pln6yko",
+      "provider": "BBC",
+      "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+      "status": "pending",
+      "firstSeenAt": 1797643289.293701,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/boxing/articles/c6n9007zy2gjo",
+      "provider": "BBC",
+      "title": "Arthur boys look to follow dad's footsteps to boxing summit",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2937205,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/articles/cmjwjejddxp4o",
+      "provider": "BBC",
+      "title": "Weekly sports quiz: Who won SPOTY team of the year?",
+      "status": "pending",
+      "firstSeenAt": 1797643289.2939777,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797643289.4473355,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797643289.4474032,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797643289.4477072,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797643289.4477172,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797643289.447727,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797643289.4477363,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/jost-kobusch-everest-climb-winter-solo-alpinist",
+      "provider": "The Guardian",
+      "title": "‘The goal is to survive’: one man’s bid to climb Everest alone in the depths of winter",
+      "status": "pending",
+      "firstSeenAt": 1797643289.4478266,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/sea-lion-backyard-california",
+      "provider": "The Guardian",
+      "title": "‘Unbothered’ sea lion ends up in back yard after crossing California highway",
+      "status": "pending",
+      "firstSeenAt": 1797643289.4478729,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+      "provider": "ABC News Australia",
+      "title": "Kmart becomes latest to reveal customer data breach via third party",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7460067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
+      "provider": "ABC News Australia",
+      "title": "Smith falls early as Head approaches another Adelaide Oval century",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7461715,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/australia-queensland-texas-data-centre-lessons/107516102",
+      "provider": "ABC News Australia",
+      "title": "What a drought-prone US state wants Australians to know about data centres",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7461886,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/megaquake-advisory-japan-after-earthquake-hits-off-hokkaido/107519620",
+      "provider": "ABC News Australia",
+      "title": "'Megaquake' advisory in Japan after magnitude-7.2 tremor off Hokkaido",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7463033,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/inquest-truck-driver-fatal-pedestrian-strike-stuart-highway-nt/107509130",
+      "provider": "ABC News Australia",
+      "title": "Police tell court of truck driver's failure to stop after fatal hit-and-run",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7463732,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/peach-and-halloumi-salad-with-summer-greens/107505900",
+      "provider": "ABC News Australia",
+      "title": "Peach and halloumi salad with summer greens",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7464828,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/coalition-states-urged-not-play-politics-antisemitism/107519742",
+      "provider": "ABC News Australia",
+      "title": "Labor MPs urge rivals not to play politics with antisemitism royal commission",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7467988,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/neglected-dog-gabby-recovers-after-rspca-finds-loving-family/107502818",
+      "provider": "ABC News Australia",
+      "title": "Saving Gabby 'the most rewarding thing' for new owner",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7468183,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/queensland-boy-13-confined-sexual-assualt-public-safety-concerns/107503976",
+      "provider": "ABC News Australia",
+      "title": "Tribunal rules 13-year-old's confinement justified over safety concerns",
+      "status": "pending",
+      "firstSeenAt": 1797643289.746838,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/us-soldier-guilty-of-wire-fraud-after-nicolas-maduro-bet/107519678",
+      "provider": "ABC News Australia",
+      "title": "US soldier who won bet on Nicolás Maduro removal found guilty of wire fraud",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7468562,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/man-with-disability-homeless-broome-wa/107516238",
+      "provider": "ABC News Australia",
+      "title": "Man with disability homeless after prison release",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7468936,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/teenager-injured-21yo-dead-fatal-motorbike-crash-herdsmans-cove/107519696",
+      "provider": "ABC News Australia",
+      "title": "Rider dies, 15yo passenger injured in motorbike and bus collision",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7472286,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660",
+      "provider": "ABC News Australia",
+      "title": "Distance stars cap breakout seasons with Aus Athletics awards",
+      "status": "pending",
+      "firstSeenAt": 1797643289.7473264,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 1,
+  "section_index": 2,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
