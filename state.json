@@ -155818,9 +155818,233 @@
       "status": "pending",
       "firstSeenAt": 1797683970.935254,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck1wrwzzd1vxo",
+      "provider": "BBC",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "status": "pending",
+      "firstSeenAt": 1797700584.1676352,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm62p2r1109wo",
+      "provider": "BBC",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences. 1 hr ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1797700584.1676767,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9m2j2kre53po",
+      "provider": "BBC",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027 The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\". 4 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797700584.16773,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6x28qqjdpdwo",
+      "provider": "BBC",
+      "title": "How Tulum's 'barefoot-luxury' tourism boom went bust Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots. 15 hrs ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1797700584.167771,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261217-bermuda-an-island-paradise-born-from-a-british-shipwreck",
+      "provider": "BBC",
+      "title": "Bermuda: 'An island paradise' born from a British shipwreck Bermuda is called the \"shipwreck capital of the world\", but few visitors know a shipwreck led to its founding. Today, travellers can see evidence of its castaway origins everywhere.",
+      "status": "pending",
+      "firstSeenAt": 1797700584.1677938,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260821-why-older-tech-is-sometimes-safer-from-hackers",
+      "provider": "BBC",
+      "title": "Cyber security experts are turning to older tech - to protect from hackers The fear of hacking has made some people turn to other forms of technology ignored by new generations of cyber criminals.",
+      "status": "pending",
+      "firstSeenAt": 1797700584.1683617,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cvy0e07rdr96o",
+      "provider": "BBC",
+      "title": "Emotional Root leads England before Ackerman ton Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "status": "pending",
+      "firstSeenAt": 1797700584.1690528,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c539gd1rwjveo",
+      "provider": "BBC",
+      "title": "When you hit pause on Grand Theft Auto 6 you hear our music",
+      "status": "pending",
+      "firstSeenAt": 1797700584.1692157,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.53695,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5369694,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5370471,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5371356,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.537322,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5373375,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5373545,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5373704,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5373852,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/california-church-leader-wire-fraud-case",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5374281,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5374436,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/ohio-mother-school-shooting",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5374587,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5374732,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/iowa-lead-bomb-analysis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797700584.537488,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+      "provider": "The Guardian",
+      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5375898,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/video/2026/dec/19/fire-engulfs-historic-ukraine-church-after-reported-russian-strike-video",
+      "provider": "The Guardian",
+      "title": "Fire engulfs historic Ukraine church after reported Russian strike – video",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5376463,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/picture/2026/dec/19/becky-barnicoat-twelve-days-of-christmas-ai-2026-cartoon",
+      "provider": "The Guardian",
+      "title": "Becky Barnicoat on AI’s Twelve Days of Christmas – cartoon",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5377545,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/15/jumbo-squid-california-el-nino",
+      "provider": "The Guardian",
+      "title": "Jumbo squid may invade California waters warmed by El Niño",
+      "status": "pending",
+      "firstSeenAt": 1797700584.5377865,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
+      "provider": "ABC News Australia",
+      "title": "Royals could visit Australia for Prince William's environmental prize",
+      "status": "pending",
+      "firstSeenAt": 1797700584.9201021,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/ukraine-strike-russian-oil-refinery/107520618",
+      "provider": "ABC News Australia",
+      "title": "Ukrainian authorities charge man over car bombing that killed four people",
+      "status": "pending",
+      "firstSeenAt": 1797700584.9203768,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 4,
+  "section_index": 5,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
