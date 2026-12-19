@@ -156298,9 +156298,233 @@
       "status": "pending",
       "firstSeenAt": 1797711438.407593,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6wy4y2m19vdo",
+      "provider": "BBC",
+      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies' Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife. 2 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797721636.106892,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c617478zl2q8o",
+      "provider": "BBC",
+      "title": "King's Christmas message to come from Highgrove for first time The King often spends time at the private residence in Gloucestershire in the days leading up to Christmas. 1 hr ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797721636.106912,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm8686eyen6vo",
+      "provider": "BBC",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days. 4 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797721636.1072445,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cr15e59v5ggdo",
+      "provider": "BBC",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "status": "pending",
+      "firstSeenAt": 1797721636.1077995,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cr5y1yz7g0k3o",
+      "provider": "BBC",
+      "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+      "status": "pending",
+      "firstSeenAt": 1797721636.1078138,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6x2999jqdnzo",
+      "provider": "BBC",
+      "title": "Strictly Come Dancing crowns its latest winner The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+      "status": "pending",
+      "firstSeenAt": 1797721636.1079082,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797721636.4019332,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797721636.402168,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797721636.4021811,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/20/the-moment-i-knew-i-insisted-we-should-just-be-friends-then-at-the-airport-i-realised-i-didnt-want-to-leave",
+      "provider": "The Guardian",
+      "title": "The moment I knew: I insisted we should just be friends. Then at the airport I realised I didn’t want to leave",
+      "status": "pending",
+      "firstSeenAt": 1797721636.4023948,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/sa-david-jones-adelaide-empty-closure/107515814",
+      "provider": "ABC News Australia",
+      "title": "Festive cheer replaced by empty shelves at some David Jones stores",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8826184,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/sunshine-coast-council-cyber-vishing-scam/107519864",
+      "provider": "ABC News Australia",
+      "title": "Queensland council hit by scammers as caller impersonates IT help staff",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8827486,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944",
+      "provider": "ABC News Australia",
+      "title": "US to sell nearly $US7 billion worth of weapons to Israel",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8828435,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976",
+      "provider": "ABC News Australia",
+      "title": "Residents preserve town's historic buildings by simply moving in",
+      "status": "pending",
+      "firstSeenAt": 1797721636.882873,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/maternity-care-public-hospitals-overnight-family-support-plea/107489434",
+      "provider": "ABC News Australia",
+      "title": "Advocates say partners staying on maternity wards overnight 'necessary, needed'",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8829257,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/love-story-christmas-lunch-charity-cam-and-susie/107443092",
+      "provider": "ABC News Australia",
+      "title": "When Christmas means spreading love and joy to those who need it most",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8833988,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/gladstone-boy-hailed-a-hero-for-saving-dad/107516904",
+      "provider": "ABC News Australia",
+      "title": "Eleven-year-old boy hailed a hero after saving dad's life",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8834236,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/darwin-catholic-church-installs-high-fence-antisocial-behaviour/107516252",
+      "provider": "ABC News Australia",
+      "title": "Fence installed around historic cathedral in Darwin over crime concerns",
+      "status": "pending",
+      "firstSeenAt": 1797721636.883446,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550",
+      "provider": "ABC News Australia",
+      "title": "Experts warn of privacy concerns with AI toys targeted at children",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8834696,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/night-patrol-amoonguna-nt-communities-children-wandering-streets/107344456",
+      "provider": "ABC News Australia",
+      "title": "Parenting, poverty, boredom behind kids roaming the streets at night",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8835263,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/brisbane-story-bridge-three-week-closure/107508978",
+      "provider": "ABC News Australia",
+      "title": "Three-week closure of Brisbane's iconic Story Bridge 'short-sighted'",
+      "status": "pending",
+      "firstSeenAt": 1797721636.883576,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/ambulance-response-times-tasmania-get-worse-paramedic-story/107507362",
+      "provider": "ABC News Australia",
+      "title": "Paramedic told to 'dump' patient at Launceston hospital",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8836055,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/houthis-and-saudis-exchange-strikes-in-yemen-conflict/107520660",
+      "provider": "ABC News Australia",
+      "title": "Houthis threaten Red Sea ports after Saudi strikes",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8836591,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/qld-fatal-house-fire-southport/107520978",
+      "provider": "ABC News Australia",
+      "title": "Man dead and woman critical after explosion in makeshift spray-paint booth",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8837695,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
+      "provider": "ABC News Australia",
+      "title": "Diver leaves wine bottles to age offshore in DIY project",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8837926,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/brown-brothers-recall-prosecco-wrongly-labelled-alcohol-free/107520930",
+      "provider": "ABC News Australia",
+      "title": "Prosecco recalled after it was wrongly labelled alcohol-free",
+      "status": "pending",
+      "firstSeenAt": 1797721636.883846,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
+      "provider": "ABC News Australia",
+      "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
+      "status": "pending",
+      "firstSeenAt": 1797721636.8838766,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/bala-baiana-slice-with-cardamom-and-smashed-burnt-toffee/107514196",
+      "provider": "ABC News Australia",
+      "title": "An easy slice version of a viral sweet treat that's perfect for gifting",
+      "status": "pending",
+      "firstSeenAt": 1797721636.884544,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 6,
+  "section_index": 7,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
