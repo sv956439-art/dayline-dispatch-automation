@@ -156042,9 +156042,265 @@
       "status": "pending",
       "firstSeenAt": 1797700584.9203768,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqy7r713k6m4o",
+      "provider": "BBC",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies. 1 hr ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8012457,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cwe85846nl2ro",
+      "provider": "BBC",
+      "title": "Brook defended after ugly dismissal in first Test Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8022306,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ckq6e6jmd102o",
+      "provider": "BBC",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "status": "pending",
+      "firstSeenAt": 1797711437.80226,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/cm5y1yvveql2o",
+      "provider": "BBC",
+      "title": "Greaves last woman standing as Chisnall beats Ashton",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8022752,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckx28q8y0e27o",
+      "provider": "BBC",
+      "title": "Is sending Christmas cards a dying tradition? Over £170m was spent on individual Christmas cards last year, says the Greeting Card Association. 2 days ago South Yorkshire",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8555064,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqp868njnpelo",
+      "provider": "BBC",
+      "title": "13 hrs ago On a cliff with Cliff: Filming 1990 Christmas hit Radio Solent's Steve Harris meets some of the extras who found themselves on top of Durdle Door. 13 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8560593,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck24eevyep26o",
+      "provider": "BBC",
+      "title": "14 hrs ago Artist brightens shop fronts with festive murals The murals \"create a festive atmosphere\" and encourage more people to shop locally at Christmas. 14 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8560884,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crkgvvv5gx2zo",
+      "provider": "BBC",
+      "title": "20 hrs ago Can NI's first Strictly finalist bring home the glitterball trophy? John Nellis is the first person from Northern Ireland to reach the final of Strictly Come Dancing. 20 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8561146,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwgklv6v2jy3o",
+      "provider": "BBC",
+      "title": "1 day ago Personal alarm use drops as new charge introduced The latest figures show more people in Oxfordshire are ending up in hospital after a fall. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8561518,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm62ppy6l42no",
+      "provider": "BBC",
+      "title": "1 day ago Tank Museum remains shut but MoD says it is safe The Tank Museum in Bovington says new leaks are appearing with each rainfall. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797711437.8561785,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797711438.1558652,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797711438.1560123,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797711438.1560833,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797711438.1560955,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/19/burnham-demands-anonymous-briefings-against-king-charles-stop-immediately",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797711438.156301,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/memphis-judge-speech-man-released-from-prison-20-years",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797711438.1563745,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/19/makeup-artist-homelessness",
+      "provider": "The Guardian",
+      "title": "I was once a celebrity makeup artist. Then I spent 224 days in New York City homeless shelters",
+      "status": "pending",
+      "firstSeenAt": 1797711438.1566024,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/the-neighbourhood-effect/107189778",
+      "provider": "ABC News Australia",
+      "title": "The developer built apartments, but the people have made a village",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4066138,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258",
+      "provider": "ABC News Australia",
+      "title": "Preparing for emergencies when a cyber attack can clear a supermarket shelf",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4066818,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
+      "provider": "ABC News Australia",
+      "title": "Antisemitic terror attack fears persist after royal commission findings",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4067175,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/us-jacky-liang-death-sparks-global-outrage-anti-asian-hate/107515782",
+      "provider": "ABC News Australia",
+      "title": "Chef's New York killing ignites anger in a community long ignored",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4067497,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/naoero-offshore-detention-payments/107517892",
+      "provider": "ABC News Australia",
+      "title": "Australia spent over $500m on Naoero detention programs in 12 months",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4068062,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/romania-blames-russia-for-black-sea-drone-strikes-on-ships/107520838",
+      "provider": "ABC News Australia",
+      "title": "Romania blames Russia for Black Sea drone strikes on ships",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4068367,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
+      "provider": "ABC News Australia",
+      "title": "The 'closing of a chapter' in Tyrrell case to leave questions unanswered",
+      "status": "pending",
+      "firstSeenAt": 1797711438.406869,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/annie-kemp-murder-marked-after-163-years/107467582",
+      "provider": "ABC News Australia",
+      "title": "Murder victim gets graveside justice 163 years after cover-up",
+      "status": "pending",
+      "firstSeenAt": 1797711438.40691,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/bens-place-food-charity-brings-hope-families-in-need/107518396",
+      "provider": "ABC News Australia",
+      "title": "Liz Bullen works seven days a week to help others but food charities need support",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4069693,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102",
+      "provider": "ABC News Australia",
+      "title": "Matthew Dellavedova's 100-win season earns him a place among the greats",
+      "status": "pending",
+      "firstSeenAt": 1797711438.407013,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/why-australia-and-asia-are-pursuing-lab-grown-meat/107480304",
+      "provider": "ABC News Australia",
+      "title": "Lab-grown duck could appear on menus but consumer appetite is uncertain",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4071386,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/qld-how-to-spend-christmas-alone/107506756",
+      "provider": "ABC News Australia",
+      "title": "Staying true to 'what you need' key when spending Christmas alone, experts say",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4072092,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
+      "provider": "ABC News Australia",
+      "title": "Couple raised millions in funding for their cosy solarpunk game",
+      "status": "pending",
+      "firstSeenAt": 1797711438.40725,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/hard-quiz-tom-gleeson-weekly-trivia/107341652",
+      "provider": "ABC News Australia",
+      "title": "I'm back! Are you ready to play, HARD?",
+      "status": "pending",
+      "firstSeenAt": 1797711438.4072816,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/how-much-work-protecting-online-data-after-breach-cybersecurity/107518338",
+      "provider": "ABC News Australia",
+      "title": "How much work is it to protect your data after a breach? A lot",
+      "status": "pending",
+      "firstSeenAt": 1797711438.407593,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
