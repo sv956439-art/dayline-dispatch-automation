@@ -155354,9 +155354,201 @@
       "status": "pending",
       "firstSeenAt": 1797643289.7473264,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwx2e25pp62vo",
+      "provider": "BBC",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case. 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797661810.7611375,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c60747znxpkro",
+      "provider": "BBC",
+      "title": "Cambridge chancellor denies misconduct towards students after university investigation The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies. 3 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797661810.7611675,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cknv4v5pg1leo",
+      "provider": "BBC",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels. 2 hrs ago World",
+      "status": "pending",
+      "firstSeenAt": 1797661810.7616003,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwj3k3xz4rjzo",
+      "provider": "BBC",
+      "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief' The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him. 2 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797661810.7616405,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c804w4evprzko",
+      "provider": "BBC",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis' The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace. 3 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1797661810.7616904,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr62ppey5peeo",
+      "provider": "BBC",
+      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
+      "status": "pending",
+      "firstSeenAt": 1797661810.762002,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9n70004py6ko",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797661810.8417108,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797661811.149586,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797661811.1496067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
+      "status": "pending",
+      "firstSeenAt": 1797661811.150219,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/oklahoma-sues-trump-administration-epstein",
+      "provider": "The Guardian",
+      "title": "Deeply conservative Oklahoma becomes first state to sue Trump administration over Epstein files",
+      "status": "pending",
+      "firstSeenAt": 1797661811.1503384,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/pm-andy-burnham-axes-uk-house-of-lords/107520072",
+      "provider": "ABC News Australia",
+      "title": "After 700 years, UK House of Lords faces the axe",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6837993,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/housing-co-op-friends-apartment-block-co-owners/107489904",
+      "provider": "ABC News Australia",
+      "title": "Six friends bought a whole apartment block to hack the system",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6838362,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932",
+      "provider": "ABC News Australia",
+      "title": "End of an era as David Jones stores begin to close",
+      "status": "pending",
+      "firstSeenAt": 1797661811.683907,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/fuel-secure-christmas-mso-lift-july/107519866",
+      "provider": "ABC News Australia",
+      "title": "Onshore fuel requirements to be lifted from next year",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6839511,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/afghan-women-businesses-defy-taliban-restrictions-take-risks/107510956",
+      "provider": "ABC News Australia",
+      "title": "Afghan women finding creative ways to earn a living",
+      "status": "pending",
+      "firstSeenAt": 1797661811.683994,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/toddler-2-dies-after-being-struck-by-pta-bus-baldivis/107519910",
+      "provider": "ABC News Australia",
+      "title": "Two-year-old dies after being struck by bus in Perth",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6842542,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248",
+      "provider": "ABC News Australia",
+      "title": "Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6842964,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/nt-books-win-major-literary-awards-in-2026-nt-authors/107372354",
+      "provider": "ABC News Australia",
+      "title": "NT books win some of 2026's major literary awards",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6843517,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/road-safety-message-for-festive-season-two-deaths-in-sa-roads/107519970",
+      "provider": "ABC News Australia",
+      "title": "Police issue Christmas road safety message after fatal crashes",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6848645,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/barton-highway-double-fatal-calls-for-upgrades/107520016",
+      "provider": "ABC News Australia",
+      "title": "Two die in Barton Highway crash a day after renewed calls for upgrades",
+      "status": "pending",
+      "firstSeenAt": 1797661811.6849194,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/david-kitchen-liberal-mp-vic-allegations-premier-response/107519704",
+      "provider": "ABC News Australia",
+      "title": "Premier defends response to allegations against new Liberal MP,  as accuser speaks",
+      "status": "pending",
+      "firstSeenAt": 1797661811.684947,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/fatal-crash-western-highway-near-stawell/107519796",
+      "provider": "ABC News Australia",
+      "title": "Two die in fiery collision on Victoria's notorious Western Highway",
+      "status": "pending",
+      "firstSeenAt": 1797661811.685055,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746",
+      "provider": "ABC News Australia",
+      "title": "Three people dead on NSW roads as police issue holiday warning",
+      "status": "pending",
+      "firstSeenAt": 1797661811.68529,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
