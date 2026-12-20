@@ -157546,9 +157546,305 @@
       "status": "pending",
       "firstSeenAt": 1797788754.3301075,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6399kvl4re1o",
+      "provider": "BBC",
+      "title": "Moyes questions desire as Everton's season continues to drift",
+      "status": "pending",
+      "firstSeenAt": 1797799645.4401267,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6jrrd7gr1d2o",
+      "provider": "BBC",
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+      "status": "pending",
+      "firstSeenAt": 1797799645.4401493,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
+      "provider": "BBC",
+      "title": "'Dunesday' helps smash US box office record with $465m weekend Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews. 42 mins ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1797799645.44048,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cx8dvz2yeprdo",
+      "provider": "BBC",
+      "title": "Ipswich sack manager O'Neil after just six months Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+      "status": "pending",
+      "firstSeenAt": 1797799645.4410658,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cmkggw12wrzpo",
+      "provider": "BBC",
+      "title": "England still 'miles off' despite SA win - Root",
+      "status": "pending",
+      "firstSeenAt": 1797799645.4410813,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797799645.6104407,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/21/labor-research-funding-cuts-indexation-freeze-phd-stipends",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797799645.6104794,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/20/fears-plan-force-retailers-sell-healthier-food-england-faces-axe",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797799645.610733,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/20/can-andy-burnhams-house-of-lords-reforms-succeed-where-others-have-failed",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797799645.6107457,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797799645.6107628,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/trump-staffer-caroline-wren-mocking-tweets",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797799645.6108184,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/mike-johnson-congress-trump-epstein-files-bill-veto",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797799645.6108313,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/21/sports-athletes-moon-landing-conspiracy-theory",
+      "provider": "The Guardian",
+      "title": "‘Mom, there’s no way’: why do some pro athletes think the US moon landing was fake?",
+      "status": "pending",
+      "firstSeenAt": 1797799645.6110523,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/disability-support-work-app-mable-financial-safety-concerns/107448526",
+      "provider": "ABC News Australia",
+      "title": "Fake invoices, sexual harassment, drug deals on 'Uber' for disability support",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0228631,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/cyber-attacks-targeting-australia-global-issue/107510270",
+      "provider": "ABC News Australia",
+      "title": "Australia is being swamped by cyber attacks, but it's far from alone",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0229447,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/burnham-plan-to-remove-house-of-lords-for-senate/107521228",
+      "provider": "ABC News Australia",
+      "title": "The many enjoyable comedic elements of Burnham's plan to axe House of Lords",
+      "status": "pending",
+      "firstSeenAt": 1797799646.022967,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/charlie-gander-murdered-police-witness-protection-review-push/107482966",
+      "provider": "ABC News Australia",
+      "title": "Revenge killing of police witness prompts family to push for review",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0230107,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150",
+      "provider": "ABC News Australia",
+      "title": "Research centre linked to Kathleen Folbigg exoneration in evidence bungle",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0230427,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/bushfire-insurance-frustration-as-resilient-rebuilds-ignored/107055060",
+      "provider": "ABC News Australia",
+      "title": "Insurance quote of $25,000 for fire-resilient home shocks couple",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0230742,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/westpac-nz-anounces-climate-risk-lending-information/107483976",
+      "provider": "ABC News Australia",
+      "title": "NZ bank's climate risk policy holds a warning for Australian home owners",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0231285,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310",
+      "provider": "ABC News Australia",
+      "title": "ASX set to gain as Wall Street rally rolls on",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0231583,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/israeli-protests-condemned-eisenkot-netanyahu/107522498",
+      "provider": "ABC News Australia",
+      "title": "New Israeli prime minister condemns violent pro-Netanyahu protests",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0231774,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/how-the-cost-of-christmas-has-changed-since-covid/107519658",
+      "provider": "ABC News Australia",
+      "title": "How the cost of Christmas has changed since COVID",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0232306,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
+      "provider": "ABC News Australia",
+      "title": "The NT EPA worried about carcinogens. Then it gave Santos extra polluting days",
+      "status": "pending",
+      "firstSeenAt": 1797799646.023271,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/victorian-parliament-resumes-with-law-and-order-focus/107521008",
+      "provider": "ABC News Australia",
+      "title": "Law and order top of the agenda as Victorian parliament resumes",
+      "status": "pending",
+      "firstSeenAt": 1797799646.023301,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522",
+      "provider": "ABC News Australia",
+      "title": "Man United to spend Christmas at the bottom of the Premier League",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0233297,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/how-to-optimise-your-summer-break/107362818",
+      "provider": "ABC News Australia",
+      "title": "How to reach 100 points of recovery this festive season",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0233703,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/2026-end-of-year-games-wrap/107516086",
+      "provider": "ABC News Australia",
+      "title": "The best video games released in 2026",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0234265,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/this-week-in-history-quiz-december-21/107514524",
+      "provider": "ABC News Australia",
+      "title": "Grab your Santa hat, it's time for the history quiz",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0234585,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/girl-wins-humanitarian-award-for-helping-crocodile-attack-victim/107476948",
+      "provider": "ABC News Australia",
+      "title": "Darwin girl wins humanitarian award for helping croc attack survivor open up",
+      "status": "pending",
+      "firstSeenAt": 1797799646.023779,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/south-australia-seeks-bait-for-little-corellas-pest-birds/107507618",
+      "provider": "ABC News Australia",
+      "title": "New poison bait being explored to cull native birds ravaging crops",
+      "status": "pending",
+      "firstSeenAt": 1797799646.023817,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594",
+      "provider": "ABC News Australia",
+      "title": "Australian athletics great Pam Kilborn-Ryan dies aged 87",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0238414,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
+      "provider": "ABC News Australia",
+      "title": "Coroner to deliver findings after mammoth William Tyrrell inquest",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0238907,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/ozfish-reef-revival-project-uses-road-cones-for-razorfish-shell/107497322",
+      "provider": "ABC News Australia",
+      "title": "Hopes traffic cones will restore 'devastated' fish habitat",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0239608,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/shoppers-farmgate-market-king-island-ship-breakdown/107521272",
+      "provider": "ABC News Australia",
+      "title": "Supermarket wobbles and ship breakdown won't stop Tasmanians getting fed",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0240273,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/iran-targeted-assassination-car-explosion/107522346",
+      "provider": "ABC News Australia",
+      "title": "Deadly car explosion in Iran labelled 'targeted assassination'",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0240896,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/rain-forecast-across-qld-for-christmas-day-cyclone/107521400",
+      "provider": "ABC News Australia",
+      "title": "Qld's Christmas Day forecast is for rain with chance of cyclone",
+      "status": "pending",
+      "firstSeenAt": 1797799646.0242593,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
