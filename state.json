@@ -157266,9 +157266,289 @@
       "status": "pending",
       "firstSeenAt": 1797772430.9381547,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq3dd9xlz8x9o",
+      "provider": "BBC",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "status": "pending",
+      "firstSeenAt": 1797788753.93259,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxnvvyqjeldzo",
+      "provider": "BBC",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says Services across the bridge have been suspended as officials inspect the structure for damage. 2 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1797788753.9326267,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261216-the-japanese-hell-where-visitors-come-to-unwind",
+      "provider": "BBC",
+      "title": "The Japanese 'hell' where visitors come to unwind In Beppu's Kannawa district, visitors once spent weeks bathing in hot springs and cooking with geothermal steam. Now, local innkeepers are adapting the tradition for modern life.",
+      "status": "pending",
+      "firstSeenAt": 1797788753.9326885,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwp99rzv8p3ro",
+      "provider": "BBC",
+      "title": "William drags Christmas tree as family laugh in festive photos The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays. 4 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797788753.9330635,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c4gj8n4k886o",
+      "provider": "BBC",
+      "title": "How to recycle tinsel, gift-wrap and toy packaging Councils in Hull, East Yorkshire and Lincolnshire have offered advice on disposing of festive waste.",
+      "status": "pending",
+      "firstSeenAt": 1797788753.9331548,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cw055jgm3dn2o",
+      "provider": "BBC",
+      "title": "England begin Fleming era with statement win in SA England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+      "status": "pending",
+      "firstSeenAt": 1797788753.933642,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/cwx22yn6jdzeo",
+      "provider": "BBC",
+      "title": "Scratch golfer Drayton reaches third round on debut",
+      "status": "pending",
+      "firstSeenAt": 1797788753.933677,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cmz773q30djlo",
+      "provider": "BBC",
+      "title": "Has Tribe created selection decision? SA-England player ratings",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0090933,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/boxing/articles/ckzddpp5g5jpo",
+      "provider": "BBC",
+      "title": "Haney targets Garcia unification bout after Paro win",
+      "status": "pending",
+      "firstSeenAt": 1797788754.009306,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/crq5v57611yzo",
+      "provider": "BBC",
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0093887,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/c6e9k9ynypgpo",
+      "provider": "BBC",
+      "title": "Funeral home worker Sevada aiming to shock Littler",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0094151,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/athletics/articles/c9vg2mmr4jg4o",
+      "provider": "BBC",
+      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0094366,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/boxing/articles/cwm2j21z0zp8o",
+      "provider": "BBC",
+      "title": "'Get me Foster' - Cacace targets unification bout",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0094569,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c9y7rr8e7dn2o",
+      "provider": "BBC",
+      "title": "Who am I? Plus today's other quizzes",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0094771,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ck3wgw7pg9p0o",
+      "provider": "BBC",
+      "title": "Watkins attracting Premier League interest - Sunday's gossip",
+      "status": "pending",
+      "firstSeenAt": 1797788754.009514,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/equestrian/articles/cxzd9d10qz27o",
+      "provider": "BBC",
+      "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+      "status": "pending",
+      "firstSeenAt": 1797788754.009538,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/cm4gng7prw11o",
+      "provider": "BBC",
+      "title": "The team established on Zoom with play-off dreams",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0096004,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c98r7r2m84n4o",
+      "provider": "BBC",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "status": "pending",
+      "firstSeenAt": 1797788754.009624,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/mixed-martial-arts/articles/c6y4j49mwzdeo",
+      "provider": "BBC",
+      "title": "Edwards submits Bouafia and calls out Van Steenis",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0096483,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmwy8qeqpyjdo",
+      "provider": "BBC",
+      "title": "The people in football with a mission to save lives",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0099788,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cqrmgy3yn7ymo",
+      "provider": "BBC",
+      "title": "The Spurs player who returned four months after brain surgery",
+      "status": "pending",
+      "firstSeenAt": 1797788754.0100327,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/21/guardian-essential-poll-how-labor-lost-its-mojo-in-2026-in-four-charts",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.104291,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1043725,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/20/kylie-minogue-christmas-no-1-new-version-xmas-miracle",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.104589,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/20/ranulph-fiennes-stepson-power-of-attorney-overhaul",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1046016,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/20/jaguar-i-pace-ev-car-owners-charging-limit-battery-fire-risk",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1046157,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/20/christmas-day-weather-temperature-met-office",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1046286,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/20/romantic-partners-life-satisfaction-study",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1046405,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1049945,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.105009,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/haley-stevens-michigan-trump-administration-role",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1050234,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/ai-cybersecurity-bug-bounty-hunters",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1050365,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/20/my-brother-needed-kidney-transplant-i-donated",
+      "provider": "The Guardian",
+      "title": "My brother needed a transplant. I had the ‘Rolls Royce of kidneys’ to donate. Would we get the happy ending we wanted?",
+      "status": "pending",
+      "firstSeenAt": 1797788754.1052735,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/ukraine-hits-crimea-bridge-again/107522344",
+      "provider": "ABC News Australia",
+      "title": "Ukraine targets key bridge linking Crimea and Russia with 200 drones",
+      "status": "pending",
+      "firstSeenAt": 1797788754.3300672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/ellyse-perry-australia-greatest-run-scorer-sri-lanka-odi/107522130",
+      "provider": "ABC News Australia",
+      "title": "Perry bats her way to greatest Australian run-scorer with unbeaten century",
+      "status": "pending",
+      "firstSeenAt": 1797788754.3301075,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 1,
+  "section_index": 2,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
