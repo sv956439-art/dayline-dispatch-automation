@@ -157842,9 +157842,153 @@
       "status": "pending",
       "firstSeenAt": 1797799646.0242593,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cj200r4ev26po",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797810968.2680817,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw98859qnl0do",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797810968.268646,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20251208-the-anti-materialist-christmas-rituals-around-the-world-that-swap-gifts-for-meaning",
+      "provider": "BBC",
+      "title": "Meaningful Christmas rituals around the world These seven global traditions show a different side to the season - one that's more communal, reflective and far less materialistic.",
+      "status": "pending",
+      "firstSeenAt": 1797810968.2688363,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c65yylgk5jn7o",
+      "provider": "BBC",
+      "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+      "status": "pending",
+      "firstSeenAt": 1797810968.269843,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw4gngl6g14xo",
+      "provider": "BBC",
+      "title": "1 day ago Bereaved mum's fight for son's data to become law Ellen Roome said her four-and-a-half-year campaign has been worthwhile if it can help other parents. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797810968.3602755,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckr5gz1zp575o",
+      "provider": "BBC",
+      "title": "1 day ago Disability campaigners call for more protection from social media abuse Ayyub Al-Asad is among disabled teenagers who say they have experienced hateful attitudes online. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797810968.3603184,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797810968.5127165,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/victoria-parliament-treaty-rally-live-updates-blog/107521738",
+      "provider": "ABC News Australia",
+      "title": "Rally against promised axing of Treaty as Victorian parliament returns",
+      "status": "pending",
+      "firstSeenAt": 1797810969.0265744,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+      "provider": "ABC News Australia",
+      "title": "Flights cancelled as QantasLink pilots strike ahead of Christmas",
+      "status": "pending",
+      "firstSeenAt": 1797810969.026618,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
+      "provider": "ABC News Australia",
+      "title": "Government takes $500 from man's bank account to pay someone else's fine",
+      "status": "pending",
+      "firstSeenAt": 1797810969.026753,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/prince-william-princess-catherine-christmas-tree-photos/107522520",
+      "provider": "ABC News Australia",
+      "title": "Prince William retrieves Christmas tree in festive family photos",
+      "status": "pending",
+      "firstSeenAt": 1797810969.0273519,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/golden-years-look-a-little-dustier-in-the-grain-harvest/107499008",
+      "provider": "ABC News Australia",
+      "title": "Retired octogenarian accountant enjoying second innings driving bobcats",
+      "status": "pending",
+      "firstSeenAt": 1797810969.02789,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494",
+      "provider": "ABC News Australia",
+      "title": "Farmer who is 'not the best swimmer' becomes first to conquer Darling River",
+      "status": "pending",
+      "firstSeenAt": 1797810969.0279143,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924",
+      "provider": "ABC News Australia",
+      "title": "Greaves's stunning comeback equals best world championship result by female",
+      "status": "pending",
+      "firstSeenAt": 1797810969.0279589,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/adelaide-highest-temperature-since-january/107522708",
+      "provider": "ABC News Australia",
+      "title": "SA braces for record temperatures, total fire bans",
+      "status": "pending",
+      "firstSeenAt": 1797810969.0280027,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/illicit-drug-seizures-spike-broome-wa-north/107506976",
+      "provider": "ABC News Australia",
+      "title": "Remote cocaine and meth seizures flow from Kimberley drugs crackdown",
+      "status": "pending",
+      "firstSeenAt": 1797810969.028047,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/man-critical-after-gympie-attack/107522618",
+      "provider": "ABC News Australia",
+      "title": "Man critically injured in axe attack north of Sunshine Coast",
+      "status": "pending",
+      "firstSeenAt": 1797810969.0283682,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722",
+      "provider": "ABC News Australia",
+      "title": "Skier gives up maiden podium after 'vile, hurtful and devastating' comments",
+      "status": "pending",
+      "firstSeenAt": 1797810969.0289679,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 3,
+  "section_index": 4,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
