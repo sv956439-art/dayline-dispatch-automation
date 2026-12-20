@@ -156522,9 +156522,225 @@
       "status": "pending",
       "firstSeenAt": 1797721636.884544,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+      "provider": "BBC",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9375067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwgklldrp8lko",
+      "provider": "BBC",
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures. 3 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1797731430.937563,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crgj3p62pw05o",
+      "provider": "BBC",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9382067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cjy5x549lenro",
+      "provider": "BBC",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9382224,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm0eve81dlxro",
+      "provider": "BBC",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9383178,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c623j3r4g120o",
+      "provider": "BBC",
+      "title": "Jack Lowden would have made a tremendous Bond, says Slow Horses author Mick Herron says the actor's career will not be hindered after the 007 role went to Robert Pattinson.",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9386065,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260407-how-to-not-embarrass-yourself-in-a-british-pub",
+      "provider": "BBC",
+      "title": "How to not embarrass yourself in a British pub A British pub may look informal but it runs on strict rules, from invisible queues to round-buying, tipping and last orders.",
+      "status": "pending",
+      "firstSeenAt": 1797731430.987932,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwx2ee0krpgyo",
+      "provider": "BBC",
+      "title": "Travel disruption expected as millions make their Christmas journeys",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9882462,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck24e4d650dzo",
+      "provider": "BBC",
+      "title": "M6 remains closed southbound after serious crash",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9882615,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckz74xev02w2o",
+      "provider": "BBC",
+      "title": "Christmas income vital to survival, visitor attractions say",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9882755,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cke89pj1ql03o",
+      "provider": "BBC",
+      "title": "Remembering Manx Airlines, a piece of Isle of Man history",
+      "status": "pending",
+      "firstSeenAt": 1797731430.9882882,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797731431.186629,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797731431.186657,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/19/king-charles-to-give-christmas-message-from-highgrove-home-for-first-time",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797731431.1869535,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090",
+      "provider": "ABC News Australia",
+      "title": "Aussies buoyed by more Carey brilliance after Neser's early strike",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7384498,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/netanyahu-calls-for-toppling-of-israel-eisenkot-government/107521010",
+      "provider": "ABC News Australia",
+      "title": "Netanyahu urges toppling of new Israeli government amid violent protests",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7384737,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/restaurant-faces-backlash-over-use-of-ai-images/107515864",
+      "provider": "ABC News Australia",
+      "title": "Restaurant apologises for upset caused by AI images of guests and staff",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7385666,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/wa-premier-roger-cook-reflects-on-2026/107515530",
+      "provider": "ABC News Australia",
+      "title": "Roger Cook eyes rare fourth Labor term despite 'toughest' year in office",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7387068,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122",
+      "provider": "ABC News Australia",
+      "title": "Aussie Molly Picklum wins back-to-back surfing world titles",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7388723,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/the-89-year-old-knitter-defying-gender-roles/107496026",
+      "provider": "ABC News Australia",
+      "title": "The 89-year-old knitter defying gender roles",
+      "status": "pending",
+      "firstSeenAt": 1797731431.738991,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/jetski-exclusion-zone-personal-watercraft-sa-government/107516322",
+      "provider": "ABC News Australia",
+      "title": "Jetski exclusion zones may be expanded to more Adelaide beaches",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7393694,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/two-people-charged-over-drouin-shooting/107317570",
+      "provider": "ABC News Australia",
+      "title": "Two people charged over shooting in Victoria's Gippsland region",
+      "status": "pending",
+      "firstSeenAt": 1797731431.739394,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934",
+      "provider": "ABC News Australia",
+      "title": "Aged care homes warn of more hospital trips as rural GP service closes",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7394838,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/turbulent-year-for-farming-in-wa/107503320",
+      "provider": "ABC News Australia",
+      "title": "'Incredible' yield for WA farmers, despite fuel and fertiliser shortages",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7396495,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018",
+      "provider": "ABC News Australia",
+      "title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7396786,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200",
+      "provider": "ABC News Australia",
+      "title": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
+      "status": "pending",
+      "firstSeenAt": 1797731431.7399526,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-20/trundle-central-school-students-transformation/107497548",
+      "provider": "ABC News Australia",
+      "title": "Students at this tiny town love coming to school",
+      "status": "pending",
+      "firstSeenAt": 1797731431.740051,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 7,
+  "section_index": 8,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
