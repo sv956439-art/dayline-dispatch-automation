@@ -157986,9 +157986,241 @@
       "status": "pending",
       "firstSeenAt": 1797810969.0289679,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw1mdmrekrjeo",
+      "provider": "BBC",
+      "title": "Stanford student charged with rape is back in class - many on campus want to know why It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault. 30 mins ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797823168.835606,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq6228l377mdo",
+      "provider": "BBC",
+      "title": "US braces for storm that could bring Christmas travel disruption Rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas. 1 hr ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797823168.835638,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmd99d7pvz74o",
+      "provider": "BBC",
+      "title": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014. 1 hr ago Australia",
+      "status": "pending",
+      "firstSeenAt": 1797823168.8356543,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9qqgn3gy10o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797823168.8360057,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6pw4grlzepvo",
+      "provider": "BBC",
+      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose. 3 hrs ago India",
+      "status": "pending",
+      "firstSeenAt": 1797823168.8360634,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw4gn17l4yyro",
+      "provider": "BBC",
+      "title": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC Energy minister Tim Hodgson told the BBC that the completing the proposed Pacific Link pipeline would that Canada is a reliable partner.",
+      "status": "pending",
+      "firstSeenAt": 1797823168.8363097,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c607441zejvjo",
+      "provider": "BBC",
+      "title": "We're optimistic about the new Spanish government Some think the new administration will be good for the economy, but others say it is too right wing.",
+      "status": "pending",
+      "firstSeenAt": 1797823168.8364177,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797823168.9612455,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/21/mick-gatto-charged-alleged-fraud-weapons-offences-victoria-police-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797823168.96132,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797823168.961332,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/21/william-tyrrell-inquest-coroner-open-finding-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797823168.9613545,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797823168.961463,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/21/christmas-pudding-rises-to-the-occasion-waitrose",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797823168.9616075,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+      "status": "pending",
+      "firstSeenAt": 1797823168.9618192,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/apprenticeship-wage-subsidy-bakers-butchers-cooks-/107523894",
+      "provider": "ABC News Australia",
+      "title": "Apprentice cooks, bakers and butchers win temporary wage subsidy reprieve",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1643062,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
+      "provider": "ABC News Australia",
+      "title": "Clayton dismissed in bizarre scenes as Black Caps hunt famous win",
+      "status": "pending",
+      "firstSeenAt": 1797823169.164342,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/matt-kuhnemann-misses-bbl-with-hamstring-soreness/107523838",
+      "provider": "ABC News Australia",
+      "title": "Spinner joins growing Australian Test injury list",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1644442,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/how-to-protect-your-money-during-cyber-attacks/107517980",
+      "provider": "ABC News Australia",
+      "title": "How to lock down your money in preparation for a cyber attack",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1644642,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/mick-gatto-charged-with-fraud-weapons-offences/107523470",
+      "provider": "ABC News Australia",
+      "title": "Underworld figure Mick Gatto charged with fraud, weapons offences",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1644845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/ryan-bayldon-lumsden-murder-trial-verdict-not-guilty/107514506",
+      "provider": "ABC News Australia",
+      "title": "Ryan Bayldon-Lumsden acquitted of stepfather's murder",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1645164,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/inside-donbas-humanitarian-missions-under-russian-attack/107499410",
+      "provider": "ABC News Australia",
+      "title": "Inside the dangerous evacuation missions to evacuate Ukraine's civilians",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1645603,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/us-intelligence-finds-russia-behind-serbia-factory-explosions/107523336",
+      "provider": "ABC News Australia",
+      "title": "Russia behind Serbia's deadly factory blasts, US intelligence finds",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1646256,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/john-mislov-pleads-guilty-to-manslaughter-of-susan-goodwin/107523836",
+      "provider": "ABC News Australia",
+      "title": "Man admits to killing woman who disappeared 24 years ago",
+      "status": "pending",
+      "firstSeenAt": 1797823169.164711,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/no-bake-desserts-you-can-make-ahead-christmas/107489654",
+      "provider": "ABC News Australia",
+      "title": "Five no-bake desserts worthy of the Christmas table",
+      "status": "pending",
+      "firstSeenAt": 1797823169.164816,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/ndis-owners-banned-after-investigation/107513748",
+      "provider": "ABC News Australia",
+      "title": "Couple banned after trying to hide their ownership of NDIS business",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1651614,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/consumer-groups-blindsided-government-scam-obligation-delay/107523528",
+      "provider": "ABC News Australia",
+      "title": "Consumer groups 'blindsided' by government decision to delay scam obligations",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1651857,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/tasracing-investigation-alleged-mistreatment-of-animals/107523436",
+      "provider": "ABC News Australia",
+      "title": "Alleged mistreatment of Tasmanian racing animals referred for investigation",
+      "status": "pending",
+      "firstSeenAt": 1797823169.165264,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/taiwanese-lychees-could-extend-harvest-season/107506658",
+      "provider": "ABC News Australia",
+      "title": "Taiwanese lychees could extend summer harvest",
+      "status": "pending",
+      "firstSeenAt": 1797823169.16551,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-21/sydney-roosters-captain-james-tedesco-contract-extension/107523636",
+      "provider": "ABC News Australia",
+      "title": "Roosters captain Tedesco signs contract extension",
+      "status": "pending",
+      "firstSeenAt": 1797823169.1655514,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 4,
+  "section_index": 5,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
