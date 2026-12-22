@@ -160114,9 +160114,497 @@
       "status": "pending",
       "firstSeenAt": 1797927933.713195,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmn003y2p407o",
+      "provider": "BBC",
+      "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump. 2 hrs ago Middle East",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9902856,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cre33wvjq8qno",
+      "provider": "BBC",
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile. 41 mins ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9903178,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck5yy3p0py7qo",
+      "provider": "BBC",
+      "title": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed. 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797955189.990387,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261217-the-african-origins-of-brazilian-culture-that-travellers-often-miss",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9904265,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20260403-the-best-tv-shows-of-2026",
+      "provider": "BBC",
+      "title": "The 26 best TV shows of 2026 From a bold period drama starring Florence Pugh to a suburban whodunnit with a twist and a horror-comedy phenomenon, we pick the year's greatest programmes to stream right now.",
+      "status": "pending",
+      "firstSeenAt": 1797955189.990459,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20261218-how-to-stop-candles-harming-your-health",
+      "provider": "BBC",
+      "title": "Candles can pollute the home. Here’s how to enjoy them safely The emissions from candles can impact our health, even affecting our ability to interpret others' emotions. These simple steps can help minimise the risks.",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9904807,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwy7780gjj2do",
+      "provider": "BBC",
+      "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry Many viewers were angered that the scene was only shown on screens branded as Disney's premium format. 3 hrs ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1797955189.990763,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c65yy50xly3lo",
+      "provider": "BBC",
+      "title": "Man fined €150 for early alarm clock in Austria Residents have now raised their voices in defence of the offender - arguing that the penalty was disproportionate. 5 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9907856,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq5yy0rmyyddo",
+      "provider": "BBC",
+      "title": "Singapore jails man who punched passenger for reclining seat on flight Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright. 7 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9908495,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw0k6zjv51v8o",
+      "provider": "BBC",
+      "title": "The growing appeal of a handmade Christmas This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9908996,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwlym7jzjx0ro",
+      "provider": "BBC",
+      "title": "Laundry, shopping or hit the town - how New York parents are using a night of free childcare",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9912019,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm5yy961lk41o",
+      "provider": "BBC",
+      "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9912682,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm0rr81n0pn4o",
+      "provider": "BBC",
+      "title": "Iran blames US for deadly drone strike in Iraq",
+      "status": "pending",
+      "firstSeenAt": 1797955189.991287,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxvgg3pz8zl2o",
+      "provider": "BBC",
+      "title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9913058,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
+      "provider": "BBC",
+      "title": "Major Xbox outage stops some gamers from logging in and playing games Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+      "status": "pending",
+      "firstSeenAt": 1797955189.991421,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6zxxg4n80wvo",
+      "provider": "BBC",
+      "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+      "status": "pending",
+      "firstSeenAt": 1797955189.99144,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmdxxr2yzkj9o",
+      "provider": "BBC",
+      "title": "Watkins has 'no interest' in Premier League return Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "status": "pending",
+      "firstSeenAt": 1797955189.991672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/c6wyy9n9ppveo",
+      "provider": "BBC",
+      "title": "With Smith set to return, what are England's options?",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9916914,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cx30gggeg1p0o",
+      "provider": "BBC",
+      "title": "The teenager capped by three countries and tipped to replace Kane",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9917245,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck5yy3g28epgo",
+      "provider": "BBC",
+      "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9918277,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck3rrlp5r7r5o",
+      "provider": "BBC",
+      "title": "Roundabout saga inspires author's new novel",
+      "status": "pending",
+      "firstSeenAt": 1797955189.991845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crlyy52jqxydo",
+      "provider": "BBC",
+      "title": "Actor 'giddy' at seeing himself in Adrian Mole",
+      "status": "pending",
+      "firstSeenAt": 1797955189.9918613,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq9vvpgzyl84o",
+      "provider": "BBC",
+      "title": "Six members of Maradona's medical team guilty of contributing to his death",
+      "status": "pending",
+      "firstSeenAt": 1797955190.0561814,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqpvv2mp9evvo",
+      "provider": "BBC",
+      "title": "UK PM Burnham says men and boys need to call out abuse after Joanne Young case",
+      "status": "pending",
+      "firstSeenAt": 1797955190.0562162,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8n500k4694wo",
+      "provider": "BBC",
+      "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action. 9 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1797955190.0563898,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmeqq5wqy1jxo",
+      "provider": "BBC",
+      "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager The boy will be sentenced next year after being found guilty of Lilly Jones' murder. 10 hrs ago Wales",
+      "status": "pending",
+      "firstSeenAt": 1797955190.0566044,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm9ddyl099qpo",
+      "provider": "BBC",
+      "title": "India bans foreigners from joining anti-government protests The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest. 8 hrs ago India",
+      "status": "pending",
+      "firstSeenAt": 1797955190.0566638,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw200mzxd5y2o",
+      "provider": "BBC",
+      "title": "7 Man convicted of threatening Andrew Mountbatten-Windsor",
+      "status": "pending",
+      "firstSeenAt": 1797955190.0568368,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/mixed-martial-arts/articles/c6zxv1z9zekno",
+      "provider": "BBC",
+      "title": "The UFC fighter who also works as a paramedic UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic. 8 hrs ago MMA",
+      "status": "pending",
+      "firstSeenAt": 1797955190.0569673,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2392201,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2392397,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2393246,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/22/chinese-spies-the-intercept-us-national-security-hewa-network",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2393413,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/23/safety-for-politicians-parliament-helen-haines-alleged-attack-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2394373,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/23/one-in-10-recently-bought-properties-selling-at-a-loss-as-housing-downturn-squeezes-new-owners",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2394578,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2394736,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/22/luis-rubiales-loses-appeal-against-sexual-assault-conviction-for-kissing-jennifer-hermoso",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2395256,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/huge-mosaic-world-first-university-aristotle-taught-alexander-the-great-greece",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2395418,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/320-days-in-bunker-ukraine-frontline",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2395768,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2395926,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2396438,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/football/2026/dec/22/jude-bellingham-freedom-of-dudley-ceremony",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.23984,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/22/man-guilty-threatening-andrew-mountbatten-windsor-alex-jenkinson",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2398565,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.239887,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/22/cultural-vandalism-anger-reform-plan-shut-hartlepool-museum-gallery",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2399213,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/santacon-stefan-pildes-tax-guilty-plea",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.239983,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/22/lance-henriksen-tributes-james-cameron-ben-stiller",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2400033,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2400198,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/us-man-cancer-money-suicide",
+      "provider": "The Guardian",
+      "title": "US man who raised money off cancer diagnosis had no such illness, postmortem report finds",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2402456,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/white-supremacists-fight-club-court",
+      "provider": "The Guardian",
+      "title": "How US white supremacists are getting around court supervision to attend fight clubs",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2402802,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "provider": "The Guardian",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2403152,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/22/chiefs-patriots-monday-night-football-tommy-devito-patrick-mahomes",
+      "provider": "The Guardian",
+      "title": "Tommy DeVito outplays Mahomes as Patriots stun Chiefs on last-minute TD",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2403338,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/us-immigration-courts-federal-prosecutions",
+      "provider": "The Guardian",
+      "title": "Trump says ‘nobody is coming in’ from Mexico. In fact, immigration courts on the border are overwhelmed",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2403514,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/22/the-christmas-i-broke-the-rules-we-announced-our-engagement-then-realised-wed-made-a-terrible-dinner-mistake",
+      "provider": "The Guardian",
+      "title": "The Christmas I broke the rules: we announced our engagement – then realised we’d made a terrible dinner mistake",
+      "status": "pending",
+      "firstSeenAt": 1797955190.2403831,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/tas-bushfire-threat-for-launceston-outskirts/107530172",
+      "provider": "ABC News Australia",
+      "title": "Bushfire threat to Launceston suburbs on Tasmania's hottest day since 2020",
+      "status": "pending",
+      "firstSeenAt": 1797955190.622424,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+      "provider": "ABC News Australia",
+      "title": "More sellers walk away without a profit amid Australia's housing downturn",
+      "status": "pending",
+      "firstSeenAt": 1797955190.622505,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/sixth-man-jailed-in-joanne-young-rape-trial/106984402",
+      "provider": "ABC News Australia",
+      "title": "Sixth man jailed over sexual abuse of British woman Joanne Young",
+      "status": "pending",
+      "firstSeenAt": 1797955190.6226397,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000",
+      "provider": "ABC News Australia",
+      "title": "Greenwich not giving up after tribunal quashes Latham vilification decision",
+      "status": "pending",
+      "firstSeenAt": 1797955190.6228404,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/serbia-blast-russian-involvement/107530198",
+      "provider": "ABC News Australia",
+      "title": "Serbia blast death toll climbs to 20, as Russia continues to deny involvement",
+      "status": "pending",
+      "firstSeenAt": 1797955190.6228817,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/bbl-record-breaking-century-renegades-sixers-fraser-mcgurk/107530158",
+      "provider": "ABC News Australia",
+      "title": "Renegades's Fraser-McGurk hits 32-ball century to break BBL record",
+      "status": "pending",
+      "firstSeenAt": 1797955190.6229534,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/diego-maradona-medical-team-guilty-homicide-negligent/107530082",
+      "provider": "ABC News Australia",
+      "title": "Diego Maradona's medical team convicted over footballing great's death",
+      "status": "pending",
+      "firstSeenAt": 1797955190.623588,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 0,
+  "section_index": 1,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
