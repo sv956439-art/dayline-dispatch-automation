@@ -159666,9 +159666,457 @@
       "status": "pending",
       "firstSeenAt": 1797904674.3686483,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9vg2rj3erdmo",
+      "provider": "BBC",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions Rights groups say Iran has intensified its use of torture against detainees since the January crackdown. 2 hrs ago Middle East",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2674947,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6y88941pj2vo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2678046,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckd71r7lqdjxo",
+      "provider": "BBC",
+      "title": "Why I'm choosing to spend Christmas alone From hosting the whole family to a day by themselves, here's why people are choosing a solo Christmas. 8 hrs ago Health",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2679033,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crlyy43184q7o",
+      "provider": "BBC",
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2681658,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx2254qlqpvo",
+      "provider": "BBC",
+      "title": "Iran wakes up to third national shutdown in a month It comes as Iran suffers one of its most severe gas shortages in recent memory.",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2682195,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6kggmmjzrkdo",
+      "provider": "BBC",
+      "title": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2682352,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq62282nr221o",
+      "provider": "BBC",
+      "title": "UN Security Council backs caretaker secretary general after deadlock to pick new leader",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2682495,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/ckg55843j572o",
+      "provider": "BBC",
+      "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+      "status": "pending",
+      "firstSeenAt": 1797927933.2686834,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvrllr1k9xrro",
+      "provider": "BBC",
+      "title": "Highlands is UK's most seismically active region with 41 earthquakes in 2026",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3228445,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm2ddgylpxwgo",
+      "provider": "BBC",
+      "title": "World War Two bombs hamper efforts to restore fire-hit moor",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3229718,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cke88dm2m6zzo",
+      "provider": "BBC",
+      "title": "Tree spider survived underwater in an air bubble",
+      "status": "pending",
+      "firstSeenAt": 1797927933.322988,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5742pz2ve11o",
+      "provider": "BBC",
+      "title": "Idle turbine 'should be earning council thousands'",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3230042,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw4ggx83v9l2o",
+      "provider": "BBC",
+      "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+      "status": "pending",
+      "firstSeenAt": 1797927933.32302,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx28822q3zpo",
+      "provider": "BBC",
+      "title": "22 hrs ago Sunrise vigil remembers trees felled by developers A protest has taken place after trees and hedgerows were cut down to make room for a cycle path. 22 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3231883,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6ly7yg24ddwo",
+      "provider": "BBC",
+      "title": "1 day ago Beavers return to Castle Howard estate The mother and three kits have been transported from Scotland. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3232067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmdx1126q3qwo",
+      "provider": "BBC",
+      "title": "1 day ago Wildlife warning over outdoor Christmas lights Emma Hudson says static Christmas lights won't alarm wildlife as much as flashing lights. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3232272,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cj5y111dk3gdo",
+      "provider": "BBC",
+      "title": "1 day ago Call for help to protect wild birds this Christmas Bird experts ask walkers to look for signs the bird flu virus is spreading in the wild. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3232446,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw3003n40p3go",
+      "provider": "BBC",
+      "title": "2 days ago Rare bird seen on island may have channel-hopped An American bittern spotted in Jersey may have been the same bird seen in France for the first time. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.323263,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq7022xwgy63o",
+      "provider": "BBC",
+      "title": "2 days ago Rare and deadly 'butcher bird' causes a stir on nature reserve The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3232822,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm1dvd9wgxkpo",
+      "provider": "BBC",
+      "title": "2 days ago Rescue team reaches 100 callouts for third year Patterdale Mountain Rescue team leader Matt Cox urges people to prepare before hiking in the fells. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3232992,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx2x83pj1g1o",
+      "provider": "BBC",
+      "title": "2 days ago Diver 'blown away' by underwater photography award A Devon diver has won The Shark's Trust Mermaid Purse's award in its annual underwater competition. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797927933.3233168,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4378657,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4381413,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/22/one-nation-16m-war-chest-federal-election-report-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.43817,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/22/nsw-chris-minns-youth-crime-bail-laws-justice-reforms-inquiry-political-media-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4381855,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4382172,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/matar-a-un-oso-cachou-bear-spain-sparks-row",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4382315,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4383082,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/human-rights-experts-oman-deportation-guantanamo-yemenis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4383256,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4385047,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4385192,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4385364,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/22/uk-stock-market-exodus-analysts-takeovers",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4385507,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/22/natural-england-abolished-200-nature-reserves",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797927933.4385645,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/cold-front-ends-heatwave-weather-forecast-cooler-temperatures/107526772",
+      "provider": "ABC News Australia",
+      "title": "Three capital cities peak near 40C but rain could dampen Christmas Day in parts of Australia",
+      "status": "pending",
+      "firstSeenAt": 1797927933.710823,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/leave-now-emergency-warning-issued-dereel-corindhap-fires/107528310",
+      "provider": "ABC News Australia",
+      "title": "Authorities fear property losses likely as fires near Ballarat spread",
+      "status": "pending",
+      "firstSeenAt": 1797927933.710869,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/bushfire-flares-on-flinders-island-during-hot-weather/107484124",
+      "provider": "ABC News Australia",
+      "title": "Bushfire flares again on Flinders Island, tourists pulled from Three Capes Track",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7108958,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/driver-dash-cam-caught-pata-bushfire/107528038",
+      "provider": "ABC News Australia",
+      "title": "Driver has brush with bushfire, cool change arrives in SA",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7109215,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/shoebridge-defends-social-media-post-jewish-security-funding/107527478",
+      "provider": "ABC News Australia",
+      "title": "Greens leader defends 'malicious and wrong' social media post",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7109466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/criminals-cyber-attacks-stockpile-supermarkets-albanese/107528032",
+      "provider": "ABC News Australia",
+      "title": "Australians urged to buy only what they need after wave of cyber attacks",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7109847,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/eisenkot-trump-meeting-explainer/107525590",
+      "provider": "ABC News Australia",
+      "title": "Last-minute meeting for Israel's new leader and Donald Trump",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7110214,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/angus-taylor-shakes-up-shadow-cabinet-with-ai-portfolio/107528466",
+      "provider": "ABC News Australia",
+      "title": "'Protecting Australians from threats': Shadow cabinet shake-up under Taylor",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7110744,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/light-plane-missing-darling-downs/107529056",
+      "provider": "ABC News Australia",
+      "title": "Search underway for missing light plane west of Brisbane",
+      "status": "pending",
+      "firstSeenAt": 1797927933.711107,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/australia-pat-cummins-boxing-day-test-new-zealand-melbourne/107528464",
+      "provider": "ABC News Australia",
+      "title": "Cummins confident he will be 'good to go' in Boxing Day Test",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7111444,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/victoria-st-albans-stabbing-angela-cima/107529760",
+      "provider": "ABC News Australia",
+      "title": "Man charged with murder over Melbourne shopping strip stabbing",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7112622,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/mp-kristie-johnston-new-attempt-kill-hobart-stadium-project/107528530",
+      "provider": "ABC News Australia",
+      "title": "Independent MP pushes bill to kill off Hobart stadium",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7112987,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/landslip-hit-land-in-new-lambton-to-be-bought-back-and-fixed/107524092",
+      "provider": "ABC News Australia",
+      "title": "Long wait for landslip relief pays off with $50m package announced",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7113702,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/perspective-on-embracing-my-body-this-summer/107343006",
+      "provider": "ABC News Australia",
+      "title": "This is what recovering from an ED in summer looks like",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7115207,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/baked-and-no-baked-gifts-wrap/107480628",
+      "provider": "ABC News Australia",
+      "title": "Need a last-minute gift? Try these baked and no-bake goodies",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7115693,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/how-victoria-coped-with-the-solstice-heatwave/107527722",
+      "provider": "ABC News Australia",
+      "title": "Cool change won't hit Melbourne until after midnight",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7119908,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/teens-sentenced-manslaughter-shellharbour-train-station/107523980",
+      "provider": "ABC News Australia",
+      "title": "Teens sentenced over fatal ambush of intellectually disabled man",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7120476,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-03-17/ivf-mix-up-discovered-decades-later-australia/106362864",
+      "provider": "ABC News Australia",
+      "title": "'You look familiar': When Sasha found a photo of her sister online, she felt 'sick'",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7120972,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/sa-man-sentenced-to-life-in-prison-for-killing-mother/107527028",
+      "provider": "ABC News Australia",
+      "title": "Man jailed for life for murdering mother in 'vicious' pickaxe attack",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7123098,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/teen-who-left-tradie-unconscious-convulsing-avoids-detention/107528514",
+      "provider": "ABC News Australia",
+      "title": "14yo boy who left man convulsing in Hungry Jacks attack spared detention",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7124708,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/nt-public-servants-targeted-by-ndis-fraud-taskforce/107523958",
+      "provider": "ABC News Australia",
+      "title": "NDIS fraud taskforce 'weeding out' NT public servants",
+      "status": "pending",
+      "firstSeenAt": 1797927933.7126694,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-22/erindale-road-bushland-fight-amid-perth-housing-crisis/107524298",
+      "provider": "ABC News Australia",
+      "title": "Battle to protect bushland from bulldozers amid housing crisis",
+      "status": "pending",
+      "firstSeenAt": 1797927933.713195,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 8,
+  "section_index": 0,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
