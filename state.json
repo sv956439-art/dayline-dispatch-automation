@@ -162426,9 +162426,473 @@
       "status": "pending",
       "firstSeenAt": 1798038310.1855724,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw200m0pekdro",
+      "provider": "BBC",
+      "title": "Finland says unmanned object shot down after crossing eastern border with Russia Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia. 4 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798058116.5703163,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqpvv2wezz1po",
+      "provider": "BBC",
+      "title": "Charli XCX denies 'hurtful' claims she ripped off another artist Sky Ferreira has accused the Brat singer of not crediting her properly on the Wuthering Heights album. 4 hrs ago Newsbeat",
+      "status": "pending",
+      "firstSeenAt": 1798058116.5703435,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx22ln4xq17o",
+      "provider": "BBC",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years. 39 mins ago Australia",
+      "status": "pending",
+      "firstSeenAt": 1798058116.5703645,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c64ggdnn21peo",
+      "provider": "BBC",
+      "title": "Five of Clint Eastwood's essential films and how to watch them Eastwood was responsible for a number of classic Hollywood movies as both an actor and director. 3 hrs ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1798058116.5703838,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw1mm9vyv0yzo",
+      "provider": "BBC",
+      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists. 4 hrs ago Africa",
+      "status": "pending",
+      "firstSeenAt": 1798058116.5704029,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm5yy3yleev6o",
+      "provider": "BBC",
+      "title": "BBC appeals to UN against Iran after being called 'military target' The broadcaster says journalists working for its Persian service and their families face escalating threats.",
+      "status": "pending",
+      "firstSeenAt": 1798058116.570671,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm2kkdkg7we2o",
+      "provider": "BBC",
+      "title": "Triple lock bill referred to supreme court by Irish president",
+      "status": "pending",
+      "firstSeenAt": 1798058116.5706873,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6x2w93xw0lro",
+      "provider": "BBC",
+      "title": "Who is in Ballon d'Or contention at halfway point? We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+      "status": "pending",
+      "firstSeenAt": 1798058116.570998,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9y7rzv45r5eo",
+      "provider": "BBC",
+      "title": "Ukrainian performers star in Refugee Nativity",
+      "status": "pending",
+      "firstSeenAt": 1798058116.5711708,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cly2nxk1dxgo",
+      "provider": "BBC",
+      "title": "In pictures: Clint Eastwood's life on screen and off See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "status": "pending",
+      "firstSeenAt": 1798058116.6523316,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cx5yy8ep0plpo",
+      "provider": "BBC",
+      "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April. 1 day ago Newsbeat",
+      "status": "pending",
+      "firstSeenAt": 1798058116.6524239,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwjdd5m4n917o",
+      "provider": "BBC",
+      "title": "3 hrs ago Model maker creates 600 items for miniature pub Abi Trotman worked 10-hour days on the model for BBC's The Marvellous Miniature Workshop. 3 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798058116.6530488,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvrllr7y74ndo",
+      "provider": "BBC",
+      "title": "1 day ago The firm making aprons for David Beckham and Bond David Beckham, Pierce Brosnan, Tom Kerridge and Mary Berry, have all been pictured wearing them 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798058116.6531482,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c64ggqk4122wo",
+      "provider": "BBC",
+      "title": "1 day ago Banksy artwork covered by wooden box next to a portable toilet The wooden box with a rectangular window has received mixed reaction from locals in Newport. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798058116.6531942,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr5yy8z7pg4yo",
+      "provider": "BBC",
+      "title": "2 days ago MP criticises decision to delay museum's reopening Barrow's Labour MP says the council should have better maintained the currently closed Dock Museum. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798058116.6532273,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw233l91e93po",
+      "provider": "BBC",
+      "title": "2 days ago The stained-glass artist keeping the craft alive Mark Weston says he wishes he could teach his craft in Bromsgrove for free. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798058116.6532738,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9707894,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/six-arrests-american-deaths-panama",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9708824,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.971168,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/greece-pm-wiretapping-scandal-grigoris-dimitriadis-court-order-detention",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9711993,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.971215,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.971263,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/23/nigel-farage-tax-authorities-hmrc-investigation-speculation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9714541,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/23/al-carns-thieves-steal-military-medals-burglary-dorset",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9714692,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/23/former-labour-aide-sentenced-for-expenses",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9714856,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/23/mps-second-jobs-freelance-work-earnings-8m",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9715006,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9715157,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9715588,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/23/us-winter-storms-christmas",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9715743,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/23/new-york-subway-bleach-attacks-arrest",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.971589,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9716089,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/23/fertility-clinics-private-equity",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9716234,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-10-best-movies",
+      "provider": "The Guardian",
+      "title": "Clint Eastwood’s 10 best movies, from Dirty Harry to Unforgiven",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9718814,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+      "provider": "The Guardian",
+      "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+      "status": "pending",
+      "firstSeenAt": 1798058116.9719303,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
+      "provider": "ABC News Australia",
+      "title": "Renters' data a potential goldmine for hackers as cybersecurity breaches grow",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4151292,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052",
+      "provider": "ABC News Australia",
+      "title": "Wet and windy Christmas for Sydney as Perth turns up the heat",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4152343,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/russia-ukraine-war-maps-show-putins-advances-going-backwards/107429058",
+      "provider": "ABC News Australia",
+      "title": "Ukraine changed its war tactics and battlefield data shows it's working",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4153178,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/china-rewrite-the-rules-on-taiwan-for-reunification-strategy/107523702",
+      "provider": "ABC News Australia",
+      "title": "A leaked G20 note shows China's true position on Taiwan",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4153452,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/flinders-island-fire-escape-containment-summer/107532318",
+      "provider": "ABC News Australia",
+      "title": "The bushfire that refuses to be extinguished just came back to life",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4153867,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/israel-restrictions-prevent-gaza-amputees-from-prosthetic-limbs/107528086",
+      "provider": "ABC News Australia",
+      "title": "Sidra left Gaza for a prosthetic arm. Then its batteries were taken away",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4154274,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272",
+      "provider": "ABC News Australia",
+      "title": "As youth detention surges, hundreds spending Christmas behind bars",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4154606,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/search-for-overdue-boat-off-tasmania-east-coast/107533156",
+      "provider": "ABC News Australia",
+      "title": "Police search for five people off Tasmania's east coast",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4155116,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/christmas-prawns-popular-despite-cost-of-living/107526984",
+      "provider": "ABC News Australia",
+      "title": "Consumers rank seafood ahead of presents and crackers this Christmas",
+      "status": "pending",
+      "firstSeenAt": 1798058117.415537,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/victoria-dereel-bushfire-south-ballarat-home-saved/107532402",
+      "provider": "ABC News Australia",
+      "title": "Praise for firefighters who saved Victorian home as three others destroyed",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4155753,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/stacey-jackson-on-palm-beach-xi-for-sydney-hobart-yacht-race/107534004",
+      "provider": "ABC News Australia",
+      "title": "Star sailor Jackson returns to Sydney to Hobart hunting more success",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4156084,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/qld-christmas-eve-murders/107464180",
+      "provider": "ABC News Australia",
+      "title": "How a policeman's affair sparked a century-old Brisbane murder mystery",
+      "status": "pending",
+      "firstSeenAt": 1798058117.41565,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/what-movies-to-watch-in-cinemas-in-december/107527172",
+      "provider": "ABC News Australia",
+      "title": "Which films to watch, and which to avoid, in December",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4157028,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/how-long-can-party-food-stay-out-unrefridgerated/107402792",
+      "provider": "ABC News Australia",
+      "title": "The two-hour and four-hour rule on leaving food out at a party",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4157736,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/abc-classic-christmas-carols-quiz/107473756",
+      "provider": "ABC News Australia",
+      "title": "Who wrote Silent Night and where was Good King Wenceslas from?",
+      "status": "pending",
+      "firstSeenAt": 1798058117.415811,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
+      "provider": "ABC News Australia",
+      "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
+      "status": "pending",
+      "firstSeenAt": 1798058117.416183,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/raymond-smith-knocked-out-of-pdc-world-darts-championship/107534012",
+      "provider": "ABC News Australia",
+      "title": "Aussie who stunned former darts champ knocked out of world titles",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4162183,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/tasmania-prize-papers-project-convict-letters/107500832",
+      "provider": "ABC News Australia",
+      "title": "Letters from Australia's first convicts reunite families with their past",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4162505,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-08-02/dementia-alzheimers-disease-nansie-adelaide-miller-vascular-care/106975054",
+      "provider": "ABC News Australia",
+      "title": "'What's happened to me?': Bearing witness as my nan faced dementia",
+      "status": "pending",
+      "firstSeenAt": 1798058117.41635,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-06-13/visualising-elon-musk-trillion-dollar-wealth/106780212",
+      "provider": "ABC News Australia",
+      "title": "Elon Musk now has an unfathomable amount of money. It looks a bit like this",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4164038,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-02-04/austin-appelbee-13yo-boy-swims-to-shore-to-save-family-australia/106301468",
+      "provider": "ABC News Australia",
+      "title": "How a teenager who failed swimming lessons pulled off miracle ocean rescue",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4164414,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/tas-illicit-tobacco-store-closures/107533376",
+      "provider": "ABC News Australia",
+      "title": "Stores given 90-day forced shutdown over illicit tobacco sales",
+      "status": "pending",
+      "firstSeenAt": 1798058117.416601,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+      "provider": "ABC News Australia",
+      "title": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
+      "status": "pending",
+      "firstSeenAt": 1798058117.416641,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-24/teenage-kart-racer-australian-william-calleja-in-europe/107455500",
+      "provider": "ABC News Australia",
+      "title": "'Horrible' champagne a price worth paying, says rising Aussie kart racer",
+      "status": "pending",
+      "firstSeenAt": 1798058117.4168394,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
