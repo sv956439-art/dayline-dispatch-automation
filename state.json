@@ -161258,9 +161258,393 @@
       "status": "pending",
       "firstSeenAt": 1797974135.279981,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6vgglnmgjymo",
+      "provider": "BBC",
+      "title": "Police hunt seventh suspect in Joanne Young case Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation. 6 hrs ago Wiltshire",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9974957,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq1kk74exxmdo",
+      "provider": "BBC",
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now? The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy 48 mins ago",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9975498,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6vggln8l99do",
+      "provider": "BBC",
+      "title": "Why are tensions high between the US and Cuba right now? A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high. 4 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9980574,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm700wj5n2n1o",
+      "provider": "BBC",
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19 The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career. 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1797989145.998153,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqrkkd74gl1yo",
+      "provider": "BBC",
+      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him. 3 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9982028,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cx622r8r0mqqo",
+      "provider": "BBC",
+      "title": "Tensions mount on India-Bangladesh border as Sheikh Hasina vows return The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9986267,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm93rrk0yd0ko",
+      "provider": "BBC",
+      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9986515,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw0740mk59ydo",
+      "provider": "BBC",
+      "title": "Why TV prices are beating inflation When most things are getting more expensive, televisions have become better value. Why is that?",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9987338,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/cje33z5642pno",
+      "provider": "BBC",
+      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "status": "pending",
+      "firstSeenAt": 1797989145.9991808,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckg558lj0m70o",
+      "provider": "BBC",
+      "title": "UK government borrows less than expected in November Official data show the government borrowed £8.7bn last month, while economic growth has been revised down. 15 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1797989146.093454,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmdxxrky7xpeo",
+      "provider": "BBC",
+      "title": "Festive 1p supermarket veg sale causes farmer fury Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "status": "pending",
+      "firstSeenAt": 1797989146.0940974,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqlymmdy7djko",
+      "provider": "BBC",
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "status": "pending",
+      "firstSeenAt": 1797989146.0941865,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c35y19vlx8vpo",
+      "provider": "BBC",
+      "title": "2 days ago Keep the labels and sell it straight away - how to make money from unwanted Christmas presents From keeping labels intact to avoiding online scammers, experts share their tips. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1797989146.0945036,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.252113,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2522523,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2525182,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2526484,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2528083,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2530925,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2532363,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2532797,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/new-york-city-amazon-uber-instacart-drivers",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2533026,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2533245,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/22/trump-public-land-management",
+      "provider": "The Guardian",
+      "title": "Widespread alarm over US plan to ‘erase’ part of public lands management",
+      "status": "pending",
+      "firstSeenAt": 1797989146.2535615,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/bruce-lehrmann-discontinues-federal-court-case-against-the-nacc/107530452",
+      "provider": "ABC News Australia",
+      "title": "Bruce Lehrmann discontinues Federal Court case against the NACC",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5367022,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/man-dies-after-newman-taser-stolen-car-incident/107531282",
+      "provider": "ABC News Australia",
+      "title": "Man dies after allegedly turning police taser on officer during arrest",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5368876,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/alexander-the-great-aristotle-ancient-greek-mosaic-discovery/107530780",
+      "provider": "ABC News Australia",
+      "title": "Spectacular pebble mosaic unearthed at ancient Macedonian royal complex",
+      "status": "pending",
+      "firstSeenAt": 1797989146.536927,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/first-ukrainian-ballistic-missile-used-to-strike-russian-target/107530634",
+      "provider": "ABC News Australia",
+      "title": "Zelenskyy claims first Ukrainian-made missile used to strike Russia",
+      "status": "pending",
+      "firstSeenAt": 1797989146.537027,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826",
+      "provider": "ABC News Australia",
+      "title": "Weather hampers search for plane that disappeared from flight tracker",
+      "status": "pending",
+      "firstSeenAt": 1797989146.537136,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/two-men-arrested-over-deadly-canley-heights-shooting/107531284",
+      "provider": "ABC News Australia",
+      "title": "Two men arrested over deadly Sydney pub shooting",
+      "status": "pending",
+      "firstSeenAt": 1797989146.537192,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/meet-the-givers-who-love-helping-others/107526816",
+      "provider": "ABC News Australia",
+      "title": "Meet the 'givers' who share how helping others helps them",
+      "status": "pending",
+      "firstSeenAt": 1797989146.537387,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264",
+      "provider": "ABC News Australia",
+      "title": "The 'beauty comes out' as an all-abilities orchestra debuts new work",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5374672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/district-nurse-change-erica-rawson-victoria-community/107189992",
+      "provider": "ABC News Australia",
+      "title": "Tensions rise over nursing change in isolated community",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5378587,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/new-israeli-pm-gadi-eisenkot-meets-donald-trump-in-florida/107526522",
+      "provider": "ABC News Australia",
+      "title": "Trump says 'no immediate plan' for Iran after meeting Israel's new PM",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5380917,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/queensland-police-shoot-man-armed-with-machete/107531330",
+      "provider": "ABC News Australia",
+      "title": "Queensland police shoot man armed with machete",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5381608,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/qld-ipswich-drug-bust-operation/107531102",
+      "provider": "ABC News Australia",
+      "title": "Police find 120kg of cannabis hidden in mattresses in Qld drug bust",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5382414,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/jess-wilson-battle-to-pass-laws-before-christmas/107531018",
+      "provider": "ABC News Australia",
+      "title": "Liberals accuse One Nation of siding with Greens, Labor in Vic parliament",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5384886,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/trump-library-foundation-to-buy-red-cross-hq/107530636",
+      "provider": "ABC News Australia",
+      "title": "Trump library foundation to buy Red Cross HQ for White House expansion",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5385435,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478",
+      "provider": "ABC News Australia",
+      "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5388515,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/tas-emergency-fire-in-launceston-damages-waverly-mill/107530484",
+      "provider": "ABC News Australia",
+      "title": "Launceston historic mill damaged in bushfire emergency",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5389175,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/detection-dogs-to-help-slow-spread-of-shot-hole-borer/107497610",
+      "provider": "ABC News Australia",
+      "title": "Australian detection dog sniffs out tiny tree-killing pest in world first",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5390487,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/woodside-ships-first-gas-from-scarborough-project/107356588",
+      "provider": "ABC News Australia",
+      "title": "Woodside ships first gas from Scarborough project",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5391371,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/wa-economy-bracing-for-global-storms/107526108",
+      "provider": "ABC News Australia",
+      "title": "Western Australians aren't sharing the government's economic optimism",
+      "status": "pending",
+      "firstSeenAt": 1797989146.539193,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/queensland-reclaims-mango-crown-producing-more-fruit-than-nt/107529068",
+      "provider": "ABC News Australia",
+      "title": "Queensland reclaims mango crown from NT for first time in decade",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5393684,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/earthquake-south-gippsland/107530626",
+      "provider": "ABC News Australia",
+      "title": "South Gippsland boy excited to finally feel earthquake after months of tremors",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5394258,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
+      "provider": "ABC News Australia",
+      "title": "Spanish court upholds Rubiales conviction for non-consensual World Cup kiss",
+      "status": "pending",
+      "firstSeenAt": 1797989146.539481,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076",
+      "provider": "ABC News Australia",
+      "title": "NBA set for expansion with new Las Vegas team",
+      "status": "pending",
+      "firstSeenAt": 1797989146.5404146,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716",
+      "provider": "ABC News Australia",
+      "title": "Durant 'heartbroken' after Nike split, reports LeBron James could be next",
+      "status": "pending",
+      "firstSeenAt": 1797989146.54052,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
