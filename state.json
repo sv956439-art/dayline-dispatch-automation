@@ -161642,9 +161642,409 @@
       "status": "pending",
       "firstSeenAt": 1797989146.54052,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cj3vvk1e9wd4o",
+      "provider": "BBC",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\". 1 hr ago World",
+      "status": "pending",
+      "firstSeenAt": 1798011033.7584767,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqgkk722013zo",
+      "provider": "BBC",
+      "title": "Russian air strikes kill at least 10 in Ukraine on eve of Christmas ceasefire In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges. 8 mins ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798011033.7585108,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw8rrdmrgkzxo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.7589967,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxj004drvqj2o",
+      "provider": "BBC",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday. 4 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1798011033.7590985,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crgjj4wn9vv9o",
+      "provider": "BBC",
+      "title": "Australian MPs to get duress alarms, increased security after Helen Haines attack Politicians have been raising concerns about security, saying the febrile political climate has them living in fear. 6 hrs ago Australia",
+      "status": "pending",
+      "firstSeenAt": 1798011033.7591274,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw7727lxj6v6o",
+      "provider": "BBC",
+      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
+      "status": "pending",
+      "firstSeenAt": 1798011033.7595837,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmvggd7dd0w6o",
+      "provider": "BBC",
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "status": "pending",
+      "firstSeenAt": 1798011033.7600996,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmeww1742pv7o",
+      "provider": "BBC",
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96 Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
+      "status": "pending",
+      "firstSeenAt": 1798011033.760291,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqrkg3pj5157o",
+      "provider": "BBC",
+      "title": "Lily Collins hints Emily in Paris could return after final series",
+      "status": "pending",
+      "firstSeenAt": 1798011033.760317,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cle0xl2xxx7o",
+      "provider": "BBC",
+      "title": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+      "status": "pending",
+      "firstSeenAt": 1798011033.760341,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3rrrldkvx00o",
+      "provider": "BBC",
+      "title": "46 mins ago AI slop at Christmas markets is ruining my livelihood A graphic designer says the rise of signs and branding created by AI is a threat to her livelihood. 46 mins ago",
+      "status": "pending",
+      "firstSeenAt": 1798011033.847385,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckq664yz9d35o",
+      "provider": "BBC",
+      "title": "20 hrs ago Cow hoof trimmer with millions of global online viewers hit by hackers Graeme Parker - known as the Hoof GP - has seen years of work replaced with American football videos. 20 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798011033.8474426,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cj755nyvwxz2o",
+      "provider": "BBC",
+      "title": "1 day ago Fire crews warn over e-scooter battery safety People in West Yorkshire are urged to be aware of the risks before buying e-scooters and e-bikes. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798011033.8474746,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmpqrqz1jvrjo",
+      "provider": "BBC",
+      "title": "2 days ago Nipple tattooist frustrated by Facebook censorship Lauren Delarge helps women who lose nipples due to cancer but has difficulty sharing photos of her work. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798011033.847507,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9gkky18l54ro",
+      "provider": "BBC",
+      "title": "2 days ago University developing 'defenders of the future' Computing courses have been revamped to teach students how to tackle emerging AI threats. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798011033.8475428,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckjree148l5vo",
+      "provider": "BBC",
+      "title": "2 days ago Inside an Amazon hub a week before Christmas We visit the company's Dorset distribution hub in Poole to see how it is preparing for the big day. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798011033.8475752,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9667685,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9670691,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.967228,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/23/jess-wilson-protest-laws-invasion-day-rally-as-greens-labor-one-nation-join-forces-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9672568,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9677815,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/23/survivors-of-englands-forced-adoption-scandal-launch-charity-to-ensure-it-is-not-forgotten",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9678051,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9679303,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9679534,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "status": "pending",
+      "firstSeenAt": 1798011033.968163,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/cuba-mood-us-pressure",
+      "provider": "The Guardian",
+      "title": "‘Look at the blank stares’: life for Cubans in US crosshairs becomes a desperate struggle",
+      "status": "pending",
+      "firstSeenAt": 1798011033.968221,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "provider": "The Guardian",
+      "title": "Dozens of miners trapped in Bolivia after flash floods linked to El Niño",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9683068,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/what-happened-next-the-anne-hathaway-baby-bump-conspiracy-theory",
+      "provider": "The Guardian",
+      "title": "What happened next: the Anne Hathaway baby bump conspiracy theory",
+      "status": "pending",
+      "firstSeenAt": 1798011033.9683928,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/dirty-harry-good-bad-the-ugly-star-clint-eastwood-dies/106877980",
+      "provider": "ABC News Australia",
+      "title": "Clint Eastwood, Dirty Harry star and Oscar-winning director, dies aged 96",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2083359,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/clint-eastwood-had-few-lines-in-movies-but-was-widely-quoted/105699526",
+      "provider": "ABC News Australia",
+      "title": "Remembering some of Clint Eastwood's most famous movie quotes",
+      "status": "pending",
+      "firstSeenAt": 1798011034.208448,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820",
+      "provider": "ABC News Australia",
+      "title": "Coles trumpets sales boost as losses mount for Woolworths",
+      "status": "pending",
+      "firstSeenAt": 1798011034.208489,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
+      "provider": "ABC News Australia",
+      "title": "ASIC goes offline over Christmas to avoid risk of cyber attack",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2085488,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/homes-lost-in-fires-south-of-ballarat-in-victoria/107530092",
+      "provider": "ABC News Australia",
+      "title": "'Half the town's black': Heartbreak for Victorians in grassfire's path",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2086103,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/three-caps-track-evacuation-over-bushfire/107532562",
+      "provider": "ABC News Australia",
+      "title": "Helicopter, boats called in to evacuate Three Capes bushwalkers",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2087061,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252",
+      "provider": "ABC News Australia",
+      "title": "What you need to know about MERS virus detected in China",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2087455,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/cricket-matt-renshaw-in-doubt-boxing-day-test-running-struggles/107532902",
+      "provider": "ABC News Australia",
+      "title": "Renshaw in doubt for Boxing Day after battling through running session",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2087853,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/qld-human-remains-found-moore-park-beach/107532906",
+      "provider": "ABC News Australia",
+      "title": "Police investigating after suspected human remains found on Qld riverbank",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2088466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/why-passkeys-are-used-to-protect-online-accounts/107531014",
+      "provider": "ABC News Australia",
+      "title": "Why experts recommend using passkeys to shield yourself against cyber attacks",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2089598,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/cyber-attacks-chinese-developed-online-tool-artex/107528438",
+      "provider": "ABC News Australia",
+      "title": "Cyber attacks have put Chinese-developed ARTEX in the spotlight",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2090929,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/wa-government-to-buy-back-regional-freight-rail-network/107531954",
+      "provider": "ABC News Australia",
+      "title": "WA to buy back multi-billion-dollar freight rail network from private hands",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2091858,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/janika-simon-russell-strong-liver-transplant-reunion/107531528",
+      "provider": "ABC News Australia",
+      "title": "Man flown to Australia as baby for transplant reconnects with lifesaving surgeon",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2094045,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/no-passenger-rail-for-mount-barker-says-transport-minister/107532034",
+      "provider": "ABC News Australia",
+      "title": "Passenger rail for Mount Barker 'pie in the sky', says transport minister",
+      "status": "pending",
+      "firstSeenAt": 1798011034.209921,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/critically-endangered-swift-parrots-stolen-tasmania/107532668",
+      "provider": "ABC News Australia",
+      "title": "Theft of endangered parrots devastates daughter of sanctuary founder",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2099648,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/john-peros-appeal-dismissed-queensland/107532208",
+      "provider": "ABC News Australia",
+      "title": "Court dismisses defamation appeal from former partner of murdered Shandee Blackburn",
+      "status": "pending",
+      "firstSeenAt": 1798011034.210102,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-06-21/scott-miller-prison-saved-my-life-drugs-olympics-comeback/106818410",
+      "provider": "ABC News Australia",
+      "title": "Scott Miller thinks Australia probably hates him. He's desperate to reverse the damage",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2101831,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/adelaide-motogp-works-paused-after-security-guard-died/107530896",
+      "provider": "ABC News Australia",
+      "title": "Adelaide MotoGP works paused after security guard's death in parklands",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2105727,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/nsw-government-rejects-moratorium-waste-energy-projects/107531608",
+      "provider": "ABC News Australia",
+      "title": "Backlash sparked as NSW rejects calls for moratorium on waste incinerators",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2106862,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/sa-power-outage-absolute-last-resort-catastrophic-fire-condition/107530822",
+      "provider": "ABC News Australia",
+      "title": "No warning before forced power outages on high fire risk day, publican says",
+      "status": "pending",
+      "firstSeenAt": 1798011034.210746,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/surfing-picklum-indisputable-after-latest-world-title/107531918",
+      "provider": "ABC News Australia",
+      "title": "Picklum says spot at surfing's pinnacle 'indisputable' after latest title",
+      "status": "pending",
+      "firstSeenAt": 1798011034.211024,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920",
+      "provider": "ABC News Australia",
+      "title": "Queensland Origin forward signs with Cowboys after release from Dolphins",
+      "status": "pending",
+      "firstSeenAt": 1798011034.2119243,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 3,
+  "section_index": 4,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
