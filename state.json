@@ -165194,9 +165194,233 @@
       "status": "pending",
       "firstSeenAt": 1798202319.0171196,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9x22ny8pjpno",
+      "provider": "BBC",
+      "title": "China warns of global economic chaos over US chip law Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\". 5 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4486992,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9m2201g30l7o",
+      "provider": "BBC",
+      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home. 3 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4487245,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck055pjm7gyno",
+      "provider": "BBC",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far. 1 hr ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4487574,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6dj1vp210eeo",
+      "provider": "BBC",
+      "title": "Harry Potter fans and critics give their verdicts on new TV show After years of waiting, the first two episodes of the new Harry Potter TV show are finally here. 1 hr ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4487767,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crp331wp7gnlo",
+      "provider": "BBC",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless. 3 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4487956,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3ewwx2r91eko",
+      "provider": "BBC",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg Police say Mpisane, a fitness influencer and reality TV star, had been stabbed. 2 hrs ago Africa",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4490724,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqn4ekpk9kk1o",
+      "provider": "BBC",
+      "title": "Strictly Come Dancing crowns its Christmas champions The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4499326,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqy778zkn448o",
+      "provider": "BBC",
+      "title": "Wham's Last Christmas makes history as the 75th UK Christmas number one",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4499495,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm98xx71ex6ko",
+      "provider": "BBC",
+      "title": "I struggle to eat since having cancer - Christmas is daunting Between symptoms and exhaustion, people with cancer can struggle with Christmas food and festivities.",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4992585,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr1ew4y994ylo",
+      "provider": "BBC",
+      "title": "How much damage can a Christmas break actually do to your diet and fitness? Sugar and fat are in while fibre is out - dietitians and personal trainers explain what these few weeks of overindulging means for our bodies.",
+      "status": "pending",
+      "firstSeenAt": 1798225127.4992793,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8112967,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8113909,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8114057,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8116548,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8116689,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8117,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/money/2026/dec/25/uk-nordic-model-longer-parental-leave-neil-kinnock",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8117146,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8117676,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8117816,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/25/the-party-that-went-wrong-i-ate-some-cake-then-some-more-suddenly-i-was-catatonic",
+      "provider": "The Guardian",
+      "title": "The party that went wrong: I ate some cake. Then some more. Suddenly I was catatonic",
+      "status": "pending",
+      "firstSeenAt": 1798225127.8120422,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/ongerup-evacuated-as-fire-burns-through-wa-farmland/107537204",
+      "provider": "ABC News Australia",
+      "title": "Outback WA town evacuated as bushfire rips through farmland",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1844518,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/jesse-eisenberg-interview-the-debut-julianne-moore/107529176",
+      "provider": "ABC News Australia",
+      "title": "Jesse Eisenberg recognises the irony in writing a movie about an overlooked woman",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1851795,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/exit-generation-housing-crisis-overseas-cost-of-living/107324726",
+      "provider": "ABC News Australia",
+      "title": "Australia's housing crisis pushes would-be home owners overseas",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1852162,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+      "provider": "ABC News Australia",
+      "title": "Rare rainforest restored thanks to half a century of pulling weeds",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1852562,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/the-top-50-movies-of-2026/107517280",
+      "provider": "ABC News Australia",
+      "title": "I watched dozens of new movies in 2026. Here are the best and the worst",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1852856,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/books-to-read-this-summer-dee-salmin-lisa-millar/107511860",
+      "provider": "ABC News Australia",
+      "title": "ABC book lovers reveal what they're reading this summer",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1853096,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/abc-5050-quiz/107475982",
+      "provider": "ABC News Australia",
+      "title": "ABC 50/50 quiz: Regrettable 90s #1s, Trivial Pursuit and Boxing Day at the 'G",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1853387,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200",
+      "provider": "ABC News Australia",
+      "title": "Russian attack kills two, threatening fragile truce with Ukraine",
+      "status": "pending",
+      "firstSeenAt": 1798225128.1858203,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 4,
+  "section_index": 5,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
