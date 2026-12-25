@@ -164410,9 +164410,353 @@
       "status": "pending",
       "firstSeenAt": 1798142673.7459748,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmd77n2q87qno",
+      "provider": "BBC",
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack. 3 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3486674,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6n88g99jy72o",
+      "provider": "BBC",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut. 49 mins ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3486996,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6999rjzyrnlo",
+      "provider": "BBC",
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump. 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3487158,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6pqr0xz1zzeo",
+      "provider": "BBC",
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup. 1 hr ago Football",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3490615,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260324-the-best-countries-for-women-travelling-solo-in-2026",
+      "provider": "BBC",
+      "title": "The best countries for solo female travellers From Costa Rica's social surf towns to Norway's remote Arctic landscapes, new data and traveller insights reveal where solo female travellers feel most secure.",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3491464,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20241205-irish-chef-richard-corrigans-classic-christmas-menu",
+      "provider": "BBC",
+      "title": "Chef Richard Corrigan's classic Christmas menu The legendary chef explains how to make the perfect roastie, why turkey still triumphs over beef and the unusual ingredient in his Christmas pudding.",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3492181,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260108-how-ai-solved-the-mystery-of-a-missing-mountaineer",
+      "provider": "BBC",
+      "title": "A red pixel in the snow: How AI found a lost climber",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3492432,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260330-slowjamastan-the-worlds-newest-nation-youve-never-heard-of",
+      "provider": "BBC",
+      "title": "Slowjamastan: The new 'nation' hiding in the US",
+      "status": "pending",
+      "firstSeenAt": 1798157047.349257,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260417-fatherhood-how-the-male-brain-and-body-prepare-for-childcare",
+      "provider": "BBC",
+      "title": "Dad brain: How fatherhood remakes men's minds",
+      "status": "pending",
+      "firstSeenAt": 1798157047.349271,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx22n1ekdz3o",
+      "provider": "BBC",
+      "title": "DR Congo floods kill at least 115 in Kinshasa Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3493466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/boxing/articles/cmdxxvdy1l2vo",
+      "provider": "BBC",
+      "title": "Briton Cameron outpoints Mayer in enthralling title rematch Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
+      "status": "pending",
+      "firstSeenAt": 1798157047.3496249,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
+      "provider": "BBC",
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4181063,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cme33101z2pzo",
+      "provider": "BBC",
+      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4182062,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/cvx2x3x2pkyro",
+      "provider": "BBC",
+      "title": "Is Barrett the biggest signing in Prem history?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4182765,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/mixed-martial-arts/articles/cw8ddm600evno",
+      "provider": "BBC",
+      "title": "Ex-UFC fighter Poirier says he has brain damage",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4182975,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6y00r7e4pkdo",
+      "provider": "BBC",
+      "title": "Quiz: Can you guess our EFL festive footballers XI?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.418318,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c4g4v4mm9r8o",
+      "provider": "BBC",
+      "title": "Will you beat our mega football nicknames quiz?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4183443,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c80jgdvdpnvo",
+      "provider": "BBC",
+      "title": "Name every team who has played in the Premier League",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4183705,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/crlyy454l2dlo",
+      "provider": "BBC",
+      "title": "Who am I? Plus today's other quizzes",
+      "status": "pending",
+      "firstSeenAt": 1798157047.418391,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/articles/cgjn65n2977o",
+      "provider": "BBC",
+      "title": "Can you name every Sports Personality of the Year winner?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4184108,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/crkgv7qleyg1o",
+      "provider": "BBC",
+      "title": "'In the dark ages' - or is rugby finally letting stars shine?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4185662,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmwyyxrj9g3wo",
+      "provider": "BBC",
+      "title": "Liverpool favour Fajardo as new technical director",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4185872,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/articles/cmdeen04w042o",
+      "provider": "BBC",
+      "title": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4186325,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/crlyygdxql3do",
+      "provider": "BBC",
+      "title": "Norwich name Tomasson head coach in Clement's absence",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4186525,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/boxing/articles/ck62254g6wyzo",
+      "provider": "BBC",
+      "title": "'The BeyoncÃ© of Somalia' - Ali on world titles and being targeted by al-Shabab",
+      "status": "pending",
+      "firstSeenAt": 1798157047.418675,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cq39g92mypero",
+      "provider": "BBC",
+      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4186945,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cycling/articles/cwj335jrg6zko",
+      "provider": "BBC",
+      "title": "Will Tour's super grand depart spark new golden era in UK?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4187179,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/cqvggxk33k30o",
+      "provider": "BBC",
+      "title": "Saracens sign England and Lions prop Sinckler",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4187412,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cwm22zzy3yj8o",
+      "provider": "BBC",
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "status": "pending",
+      "firstSeenAt": 1798157047.4187806,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798157047.5332708,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798157047.5335584,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798157047.5335708,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798157047.5336375,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798157047.5336604,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+      "provider": "The Guardian",
+      "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
+      "status": "pending",
+      "firstSeenAt": 1798157047.5338445,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/australian-recounts-pakistan-reko-diq-balochistan-terror-attack/107536508",
+      "provider": "ABC News Australia",
+      "title": "Australian survivor of Pakistan terror attack forced to hide in bathroom for hours",
+      "status": "pending",
+      "firstSeenAt": 1798157047.895477,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
+      "provider": "ABC News Australia",
+      "title": "Will the rain hold off for Christmas lunch?",
+      "status": "pending",
+      "firstSeenAt": 1798157047.8955576,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/young-people-embrace-alcohol-free-celebrations/107425030",
+      "provider": "ABC News Australia",
+      "title": "Why young Australians are drinking less",
+      "status": "pending",
+      "firstSeenAt": 1798157047.89559,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
+      "provider": "ABC News Australia",
+      "title": "Cummins and Hazlewood return for Boxing Day Test",
+      "status": "pending",
+      "firstSeenAt": 1798157047.8957467,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/vic-parliament-sitting-jess-wilson-crime-tax-reforms/107535466",
+      "provider": "ABC News Australia",
+      "title": "The Coalition wanted to pass six bills before Christmas. It managed three",
+      "status": "pending",
+      "firstSeenAt": 1798157047.8958068,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/tasmania-working-on-christmas-day/107535872",
+      "provider": "ABC News Australia",
+      "title": "Why these Tasmanians are heading to work on Christmas Day",
+      "status": "pending",
+      "firstSeenAt": 1798157047.8958945,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/study-finds-earth-s-history-preserved-in-sand/107523468",
+      "provider": "ABC News Australia",
+      "title": "How a sand grain's travel history tells a story about Earth's evolution",
+      "status": "pending",
+      "firstSeenAt": 1798157047.8964124,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/kinshasa-congo-flooding/107536422",
+      "provider": "ABC News Australia",
+      "title": "At least 115 people killed in Congo during days of flooding",
+      "status": "pending",
+      "firstSeenAt": 1798157047.8965502,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 1,
+  "section_index": 2,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
