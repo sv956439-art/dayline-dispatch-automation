@@ -165418,9 +165418,225 @@
       "status": "pending",
       "firstSeenAt": 1798225128.1858203,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqlyyvv34eydo",
+      "provider": "BBC",
+      "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+      "status": "pending",
+      "firstSeenAt": 1798240709.421248,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm4ggpd407ljo",
+      "provider": "BBC",
+      "title": "Bruce Willis' wife calls for US dementia registry Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line. 2 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798240709.4212997,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqj33m7vg8exo",
+      "provider": "BBC",
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "status": "pending",
+      "firstSeenAt": 1798240709.4218888,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6y80vk0ye28o",
+      "provider": "BBC",
+      "title": "15 hrs ago What do you do with an artist's stuff when they die? Sorting a late parent's possessions is hard, but what about when every scrap could be valuable? 15 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798240709.475712,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm8xxpr7edxwo",
+      "provider": "BBC",
+      "title": "16 hrs ago Harry Potter magic passes from one generation to the next A Shropshire wizard-themed cafe brings generations of Harry Potter fans together. 16 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798240709.4757547,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqgm0r8mn0v4o",
+      "provider": "BBC",
+      "title": "16 hrs ago George Michael lives on, a decade on from his death The Oxfordshire village of Goring remembers its most famous resident a decade on from his passing. 16 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798240709.475771,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm4gn5x4z909o",
+      "provider": "BBC",
+      "title": "2 days ago Merry Christmas (Please move down the carriage) Take a glance at London Underground posters from Christmases past - as they combine artistic flair with instruction and festivity. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798240709.4758186,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3177gj5471ro",
+      "provider": "BBC",
+      "title": "2 days ago The snow art Christmas scenes that have taken over part of Glasgow Lisa Good has created snow art for the windows of more than two dozen shops and homes in the Shawlands area. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798240709.4758353,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798240709.594819,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798240709.5951216,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798240709.5951343,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+      "provider": "ABC News Australia",
+      "title": "Australia looks to respond against New Zealand as Boxing Day Test begins",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0166059,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538",
+      "provider": "ABC News Australia",
+      "title": "The Sydney Hobart Yacht Race explained",
+      "status": "pending",
+      "firstSeenAt": 1798240710.016778,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
+      "provider": "ABC News Australia",
+      "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
+      "status": "pending",
+      "firstSeenAt": 1798240710.016839,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+      "provider": "ABC News Australia",
+      "title": "Early shoppers trickle into Boxing Day sales after tough retail year",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0169313,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/new-sydney-made-device-to-change-how-landmines-cleared-globally/107524484",
+      "provider": "ABC News Australia",
+      "title": "Australian technology set to change detection of deadly leftovers from war",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0169632,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
+      "provider": "ABC News Australia",
+      "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0170274,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/sa-mali-eoy-analysis/107535128",
+      "provider": "ABC News Australia",
+      "title": "The year that showed Peter Malinauskas is no longer invincible",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0170581,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784",
+      "provider": "ABC News Australia",
+      "title": "King warns of 'great harm' of new technology",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0170896,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/boomers-adam-caporn-first-aussie-nba-coach-washington-wizards/107530350",
+      "provider": "ABC News Australia",
+      "title": "Why Australia's first NBA coach has mixed feelings about getting the gig",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0171216,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/act-most-popular-baby-names-in-2026/107524756",
+      "provider": "ABC News Australia",
+      "title": "ACT's most popular girl's name appeared for the first time this year",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0175552,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/brisbane-story-bridge-closure-alternatives-tolls/107523736",
+      "provider": "ABC News Australia",
+      "title": "What to know about the three-week closure of Brisbane's Story Bridge",
+      "status": "pending",
+      "firstSeenAt": 1798240710.017581,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
+      "provider": "ABC News Australia",
+      "title": "Late slip on advertising stickers costs Kings on Christmas Day",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0175948,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-02-28/denmark-female-conscription-in-face-of-russia-us-threats/106339920",
+      "provider": "ABC News Australia",
+      "title": "'Sense of betrayal': The peaceful Nordic country preparing for war",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0176325,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378",
+      "provider": "ABC News Australia",
+      "title": "Drag queen's circus skills and Australian roots shine on global stage",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0177498,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+      "provider": "ABC News Australia",
+      "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+      "status": "pending",
+      "firstSeenAt": 1798240710.017835,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/quick-and-easy-nasi-goreng-using-leftover-ham/107517848",
+      "provider": "ABC News Australia",
+      "title": "This tasty spin on an Indonesian classic uses leftover ham",
+      "status": "pending",
+      "firstSeenAt": 1798240710.0188518,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
