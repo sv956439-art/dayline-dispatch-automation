@@ -164754,9 +164754,209 @@
       "status": "pending",
       "firstSeenAt": 1798157047.8965502,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6eww2r589vzo",
+      "provider": "BBC",
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "status": "pending",
+      "firstSeenAt": 1798177425.0491123,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6rrg41ljqe8o",
+      "provider": "BBC",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor. 6 hrs ago BBC InDepth",
+      "status": "pending",
+      "firstSeenAt": 1798177425.0491495,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crz66j8wze87o",
+      "provider": "BBC",
+      "title": "Royal Family to attend traditional Christmas service at Sandringham The royals will greet crowds as they gather to attend the annual service at the Norfolk estate. 4 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1798177425.0491688,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crq88298l0nlo",
+      "provider": "BBC",
+      "title": "The Nairobi roundabout home to 50 churches The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
+      "status": "pending",
+      "firstSeenAt": 1798177425.0497837,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw8081929k1mo",
+      "provider": "BBC",
+      "title": "Theatres to champion local stories after hit show Owen Lyons Calvert hopes the East Anglian Touring Consortium can produce shows at a West End level.",
+      "status": "pending",
+      "firstSeenAt": 1798177425.0501752,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8kgkklql49go",
+      "provider": "BBC",
+      "title": "The men who dress up to chase after a little bird",
+      "status": "pending",
+      "firstSeenAt": 1798177425.050191,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crwy4kdd317qo",
+      "provider": "BBC",
+      "title": "When Harry Potter filming cast a spell on our shops",
+      "status": "pending",
+      "firstSeenAt": 1798177425.0502045,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crpddvjpyx50o",
+      "provider": "BBC",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "status": "pending",
+      "firstSeenAt": 1798177425.1075573,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6p33w0xkvw1o",
+      "provider": "BBC",
+      "title": "Pet owners given more information on vet costs as reforms kick in Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+      "status": "pending",
+      "firstSeenAt": 1798177425.107576,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798177425.2177958,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798177425.2178748,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798177425.2179003,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798177425.218096,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798177425.218173,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/25/ukraine-war-briefing-russia-has-received-no-other-truce-requests-putin-says-as-first-ceasefire-appears-to-hold",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Christmas ceasefire a ‘breath of fresh air’ say soldiers on the frontline",
+      "status": "pending",
+      "firstSeenAt": 1798177425.2183735,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2026/dec/24/jake-paul-cedric-doumbe-knockout-boxing-dubai-retirement",
+      "provider": "The Guardian",
+      "title": "Jake Paul’s boxing career at a crossroads after brutal knockout by Cédric Doumbé",
+      "status": "pending",
+      "firstSeenAt": 1798177425.2184546,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-obituary",
+      "provider": "The Guardian",
+      "title": "Clint Eastwood obituary",
+      "status": "pending",
+      "firstSeenAt": 1798177425.2185066,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/two-more-bodies-found-after-bicheno-boating-accident/107536568",
+      "provider": "ABC News Australia",
+      "title": "Five dead in Tasmanian boat accident as two more bodies found",
+      "status": "pending",
+      "firstSeenAt": 1798177425.7132592,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/vic-christmas-fatal-drowning-cowes-phillip-island/107536948",
+      "provider": "ABC News Australia",
+      "title": "Man drowns at Phillip Island in Christmas Day tragedy",
+      "status": "pending",
+      "firstSeenAt": 1798177425.71336,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620",
+      "provider": "ABC News Australia",
+      "title": "The US is tightening its grip on AI chips. Here's what it means",
+      "status": "pending",
+      "firstSeenAt": 1798177425.7133934,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/pope-leo-christmas-bethlehem-palestine-ukraine/107536606",
+      "provider": "ABC News Australia",
+      "title": "Pope hopes 'peace of Christmas' will spread around the world",
+      "status": "pending",
+      "firstSeenAt": 1798177425.7135816,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/jake-paul-cedric-doumbe/107536616",
+      "provider": "ABC News Australia",
+      "title": "Doumbe hands Jake Paul another devastating knockout loss",
+      "status": "pending",
+      "firstSeenAt": 1798177425.7136464,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/man-arrested-after-allegedly-ramming-two-police-vehicles-video/107536618",
+      "provider": "ABC News Australia",
+      "title": "Dramatic footage shows ute ramming police vehicles in escape bid near Darwin",
+      "status": "pending",
+      "firstSeenAt": 1798177425.7136786,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-25/christmas-quiz-tournament/107535316",
+      "provider": "ABC News Australia",
+      "title": "Who will reign supreme in our Christmas quiz tournament?",
+      "status": "pending",
+      "firstSeenAt": 1798177425.7137809,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-08-08/elk-river-cave-explorers-buchan-victoria-odyssey/106696438",
+      "provider": "ABC News Australia",
+      "title": "'Once-in-a-lifetime' discovery found in cave hidden beneath paddock",
+      "status": "pending",
+      "firstSeenAt": 1798177425.7141993,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
