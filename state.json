@@ -165826,9 +165826,369 @@
       "status": "pending",
       "firstSeenAt": 1798254390.7336874,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm700e9dg8xwo",
+      "provider": "BBC",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations. 1 hr ago Africa",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2863173,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwy88y54lv9jo",
+      "provider": "BBC",
+      "title": "Japan's defence minister admits communication failures over soldier's death The case of a young soldier allegedly beaten to death during a training session has shocked Japan. 5 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1798278299.286348,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6x22n1gle1do",
+      "provider": "BBC",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026 Here are some of the memes, personalities and moments that defined the Indian internet this year. 7 hrs ago India",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2864137,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/basketball/articles/c98rrj3zy816o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2866924,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+      "provider": "BBC",
+      "title": "Al Jazeera network banned from operating in Pakistan The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom. 3 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2867374,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm4gg503g18yo",
+      "provider": "BBC",
+      "title": "Why Donnarumma is struggling - and what Man City should do Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2875373,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cx8ddj6vj82no",
+      "provider": "BBC",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2875576,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/formula1/articles/cm5y11jj84zyo",
+      "provider": "BBC",
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2875915,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckq664668yp8o",
+      "provider": "BBC",
+      "title": "The film club giving a new lease of life to forgotten footage Found Film Club began as a passion project of collecting decades-old home movies.",
+      "status": "pending",
+      "firstSeenAt": 1798278299.287698,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwm2jjzd2yyjo",
+      "provider": "BBC",
+      "title": "From call centre to composing music for Minecraft",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2877154,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmn55z5x3zgqo",
+      "provider": "BBC",
+      "title": "Literature festival to celebrate 10th anniversary",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2877324,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckg5565jz38po",
+      "provider": "BBC",
+      "title": "New pictures of Cliff Richard filming classic video",
+      "status": "pending",
+      "firstSeenAt": 1798278299.2877493,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5dj113zmxz3o",
+      "provider": "BBC",
+      "title": "The South West locations on screen this Christmas",
+      "status": "pending",
+      "firstSeenAt": 1798278299.3624887,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6791532,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/26/hurricane-melissa-guardian-charity-appeal-caribbean",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6792576,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6792743,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6792917,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6794562,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.679556,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6795728,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.679589,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6798542,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6798706,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/26/fewer-shoppers-expected-on-uk-high-streets-for-boxing-day-sales-as-households-squeezed",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6798885,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/26/labour-mps-fear-ministers-running-out-of-time-to-ban-trail-hunting",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6799042,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/wildfires-britain-new-normal",
+      "provider": "The Guardian",
+      "title": "One day in burning Britain: inside the wildfire crisis that took hold this summer",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6802166,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/ukraine-war-briefing-finland-reports-new-suspected-airspace-russian-violation",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Finland reports new suspected Russian violation of its airspace",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6802528,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/26/blind-date-becca-ben",
+      "provider": "The Guardian",
+      "title": "Blind date: ‘I accidentally pulled a face when he mentioned a mutual acquaintance’",
+      "status": "pending",
+      "firstSeenAt": 1798278299.680354,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/26/marriage-20-years-divorce-advice-reasons-why",
+      "provider": "The Guardian",
+      "title": "double quotation mark Forget the seven-year itch: 20 years is the real danger zone for a marriage. But this advice could help",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6803892,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/picture/2026/dec/26/christmas-with-the-in-laws-edith-pritchett-cartoon",
+      "provider": "The Guardian",
+      "title": "Embracing Christmas with the in-laws: the Edith Pritchett cartoon",
+      "status": "pending",
+      "firstSeenAt": 1798278299.68041,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/mar/22/hidden-mental-health-crisis-gen-x-women",
+      "provider": "The Guardian",
+      "title": "‘You lose yourself’: inside the mental health crisis hitting gen X women",
+      "status": "pending",
+      "firstSeenAt": 1798278299.6804886,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/australia-new-zealand-boxing-day-test-day-one-analysis/107537834",
+      "provider": "ABC News Australia",
+      "title": "Boxing Day rain saves Australia from another probing batting exam",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5196834,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
+      "provider": "ABC News Australia",
+      "title": "Quick hits: The no ball that never was and an MCG slip 'n' slide",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5197525,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/darwin-stokes-hill-wharf-car-search-and-rescue-operation/107538216",
+      "provider": "ABC News Australia",
+      "title": "Search and rescue operation underway as car goes off Darwin wharf",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5198107,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/card-skimming-code-affected-electrolux-sites-since-september/107537944",
+      "provider": "ABC News Australia",
+      "title": "Electrolux says credit card-skimming code affected websites since September",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5198565,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-westcoaster-yacht-race/107538050",
+      "provider": "ABC News Australia",
+      "title": "Melbourne to Hobart yacht race course re-routed",
+      "status": "pending",
+      "firstSeenAt": 1798278300.519953,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/tributes-flow-for-victims-of-tasmania-boating-tragedy/107537790",
+      "provider": "ABC News Australia",
+      "title": "Tributes for victims of Tasmania's worst recreational boating tragedy in decades",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5199804,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/pope-leo-warns-world-wake-up-global-wars-ai-christmas-message/107538106",
+      "provider": "ABC News Australia",
+      "title": "Pope Leo urges world to 'wake up' in Christmas message",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5200367,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
+      "provider": "ABC News Australia",
+      "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5200803,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/finland-says-object-shot-down-likely-russian-cruise-missile/107537940",
+      "provider": "ABC News Australia",
+      "title": "Object shot down likely a Russian cruise missile, Finland says",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5201232,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/summer-travel-fuel-prices-domestic-international-travel/107523146",
+      "provider": "ABC News Australia",
+      "title": "Hitting the road or grabbing a flight this summer break? Here's what to expect",
+      "status": "pending",
+      "firstSeenAt": 1798278300.520207,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/gunnamatta-beach-victoria-drowning-shehbaz-singh-fundraiser/107537990",
+      "provider": "ABC News Australia",
+      "title": "Shehbaz Singh identified as Gunnamatta Beach drowning victim",
+      "status": "pending",
+      "firstSeenAt": 1798278300.520262,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/south-australia-police-respond-mile-end-incident-adelaide-west/107537854",
+      "provider": "ABC News Australia",
+      "title": "SA Police investigate death in custody in Adelaide's west",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5203028,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/pet-sitters-for-dogs-with-special-needs-in-demand/107479290",
+      "provider": "ABC News Australia",
+      "title": "Pet sitters for dogs with special needs are in demand",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5203385,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
+      "provider": "ABC News Australia",
+      "title": "Telstra services being restored after mobile user issue",
+      "status": "pending",
+      "firstSeenAt": 1798278300.5203803,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 7,
+  "section_index": 8,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
