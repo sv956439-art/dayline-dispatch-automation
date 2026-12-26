@@ -166186,9 +166186,265 @@
       "status": "pending",
       "firstSeenAt": 1798278300.5203803,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmq55l7xl5qpo",
+      "provider": "BBC",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched. 2 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9002187,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmy5530nvexxo",
+      "provider": "BBC",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil A number of others were rescued from the facility in the southern Santa Catarina state, officials say. 4 hrs ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1798300504.900249,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260316-the-epic-walrus-vs-polar-bear-fight-in-the-arctic",
+      "provider": "BBC",
+      "title": "The moment one polar bear took on a walrus herd",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9007528,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqwyyx8m19x0o",
+      "provider": "BBC",
+      "title": "Man dies following shooting in Republic of Ireland A man his 50s was arrested at the scene.",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9008322,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/american-football/articles/cjlyy29z0vexo",
+      "provider": "BBC",
+      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+      "status": "pending",
+      "firstSeenAt": 1798300504.90111,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261218-how-to-make-the-most-of-your-trip-to-japan",
+      "provider": "BBC",
+      "title": "How to make the most of your trip to Japan Few travellers make it past the Golden Route. An insider shows you how to best experience the country's off-the-beaten track offerings and immerse yourself in local culture.",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9012365,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6700je5842xo",
+      "provider": "BBC",
+      "title": "Holme Fen to get new look after 'wake up call' fire",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9654365,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx220zk78n8o",
+      "provider": "BBC",
+      "title": "Campaigners hopeful amid solar farm uncertainty",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9654515,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm5yyglg57epo",
+      "provider": "BBC",
+      "title": "9 hrs ago Boy proud to become young face of mountain safety Leo, 12, is raising thousands for rescue teams as he aims to complete 10 Wainwright rounds. 9 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9655826,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c65y17qj1j99o",
+      "provider": "BBC",
+      "title": "9 hrs ago Why are so many cockerels being dumped? Volunteers have reported a rise in cockerel dumping across the North East in 2026. 9 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9655995,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm0qjx3ylj4eo",
+      "provider": "BBC",
+      "title": "1 day ago How the West's new animal arrivals are settling in Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9656131,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c96228krg7leo",
+      "provider": "BBC",
+      "title": "2 days ago I'm spending Christmas Day on Christmas Island with 100 million crabs A Scotland-based scientist is spending her Christmas Day working on Christmas Island. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798300504.9656272,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3404152,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3404868,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3405564,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3406851,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/pakistan-shuts-al-jazeeras-islamabad-bureau-after-taking-issue-with-separatist-attack-coverage",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3408122,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3408847,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3408964,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/26/police-investigate-nine-new-allegations-against-rapist-and-murderer-simon-levy",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3409078,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.340919,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3409433,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/26/texas-muslims-islamphobia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.340974,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3409843,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3409946,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3410046,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/26/black-preppers",
+      "provider": "The Guardian",
+      "title": "The Black people preparing for the end of the world",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3411367,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/26/she-said-your-eyes-just-took-my-breath-away-the-women-groomed-by-their-female-therapists",
+      "provider": "The Guardian",
+      "title": "‘She said, your eyes just took my breath away’: the women ‘groomed’ by their female therapists",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3411522,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/picture/2026/dec/26/christopher-harry-prepping-guidance-uk-government-home-cartoon",
+      "provider": "The Guardian",
+      "title": "Christopher Harry on the practicalities of prepping – cartoon",
+      "status": "pending",
+      "firstSeenAt": 1798300505.3411663,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278",
+      "provider": "ABC News Australia",
+      "title": "Sixers fielder left bloodied in 'nasty' BBL match collision",
+      "status": "pending",
+      "firstSeenAt": 1798300505.896678,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/russia-airstrikes-deadly-end-christmas-ceasefire-ukraine-kyiv/107538256",
+      "provider": "ABC News Australia",
+      "title": "Russian airstrikes in Ukraine mark deadly end to Christmas ceasefire",
+      "status": "pending",
+      "firstSeenAt": 1798300505.8968968,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/conflict-in-congo-disrupts-ebola-treament-as-death-toll-rises/107538296",
+      "provider": "ABC News Australia",
+      "title": "Congo's deadliest Ebola outbreak surpasses 7,000 deaths",
+      "status": "pending",
+      "firstSeenAt": 1798300505.8969505,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 8,
+  "section_index": 0,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
