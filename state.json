@@ -166650,9 +166650,361 @@
       "status": "pending",
       "firstSeenAt": 1798314464.5237145,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw5yy4l24873o",
+      "provider": "BBC",
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month. 1 hr ago Middle East",
+      "status": "pending",
+      "firstSeenAt": 1798326340.775486,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmn44xd9ndxzo",
+      "provider": "BBC",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour. 2 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798326340.7755425,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260130-seven-foods-you-should-be-eating-more-of-right-now",
+      "provider": "BBC",
+      "title": "Seven foods you should be eating more of Some common ingredients can have powerfully positive effects on our health. Here are seven worth adding more of to your diet.",
+      "status": "pending",
+      "firstSeenAt": 1798326340.7763455,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260515-the-1950s-blunder-which-causes-mass-hay-fever-in-japan",
+      "provider": "BBC",
+      "title": "How an ecological blunder led to a national health crisis in Japan A decision made 70 years ago to reforest vast swathes of Japan with just two kinds of tree has come back to haunt the country.",
+      "status": "pending",
+      "firstSeenAt": 1798326340.7763734,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260611-the-sites-fighting-to-be-removed-from-unesco",
+      "provider": "BBC",
+      "title": "The places fighting to be taken off the World Heritage List It recognises places of \"outstanding universal value\" and can catapult lesser-known sites to global fame. So why are some places pleading to be removed from the list?",
+      "status": "pending",
+      "firstSeenAt": 1798326340.7764213,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260420-cancer-how-aspirin-may-be-a-powerful-new-weapon-against-tumours",
+      "provider": "BBC",
+      "title": "Aspirin can reduce the risk of cancer - and we're starting to understand why",
+      "status": "pending",
+      "firstSeenAt": 1798326340.7764478,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260121-the-mysterious-mushroom-that-makes-you-see-tiny-people",
+      "provider": "BBC",
+      "title": "The mushroom that makes people see tiny humans",
+      "status": "pending",
+      "firstSeenAt": 1798326340.7764728,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20260701-the-original-tv-little-house-on-the-prairie-was-a-true-american-horror-story",
+      "provider": "BBC",
+      "title": "The original TV Little House on the Prairie was a true American horror story",
+      "status": "pending",
+      "firstSeenAt": 1798326340.776499,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cxj00r620qvjo",
+      "provider": "BBC",
+      "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+      "status": "pending",
+      "firstSeenAt": 1798326340.7771714,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
+      "provider": "BBC",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8805878,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cw8rrj268mdpo",
+      "provider": "BBC",
+      "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8807988,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c5m22errnkdxo",
+      "provider": "BBC",
+      "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8808439,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmvggpk43q1vo",
+      "provider": "BBC",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "status": "pending",
+      "firstSeenAt": 1798326340.880889,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6700elxl58wo",
+      "provider": "BBC",
+      "title": "Will Rangers motor on after contrasting Boxing Day in title race?",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8811975,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cx244n8z0m82o",
+      "provider": "BBC",
+      "title": "Boundary pegs removed after injury to Root",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8812423,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6800v9kz447o",
+      "provider": "BBC",
+      "title": "Pochettino wants Man Utd players to ignore transfer rumours",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8812783,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/horse-racing/articles/c94ggjdzrngvo",
+      "provider": "BBC",
+      "title": "Lulamba becomes joint-youngest King George winner",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8813884,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm7448219y40o",
+      "provider": "BBC",
+      "title": "Who am I? Plus today's other quizzes",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8814237,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cmx22k71ngggo",
+      "provider": "BBC",
+      "title": "BBC Sport's big cricket quiz of the year",
+      "status": "pending",
+      "firstSeenAt": 1798326340.881482,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ckx22vxv7l0xo",
+      "provider": "BBC",
+      "title": "Garnacho wants to leave Villa in January - Emery",
+      "status": "pending",
+      "firstSeenAt": 1798326340.881608,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/athletics/articles/cq988lg4rx1lo",
+      "provider": "BBC",
+      "title": "South African sprinter Munyai dies aged 28",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8816502,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/rugby-union/articles/cwzr5d5gy838o",
+      "provider": "BBC",
+      "title": "Six-try Bristol beat Newcastle to go top of Prem",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8817227,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cvwyy4k056plo",
+      "provider": "BBC",
+      "title": "Chohan taken to hospital after collision with team-mate",
+      "status": "pending",
+      "firstSeenAt": 1798326340.8817647,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798326341.0324514,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/26/ice-custody-three-people-die-four-days",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798326341.0328522,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+      "provider": "ABC News Australia",
+      "title": "Aussies looking to steady ship on day two at MCG",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3912117,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
+      "provider": "ABC News Australia",
+      "title": "Sports power couple Mary Fowler and Nathan Cleary announce engagement",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3913593,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624",
+      "provider": "ABC News Australia",
+      "title": "Defending line honours champ leads Sydney Hobart fleet",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3915424,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/the-mongoose-benefits-australias-film-industry/107503206",
+      "provider": "ABC News Australia",
+      "title": "Liam Neeson's recent film raises question of cost versus profit for Australia",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3915987,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
+      "provider": "ABC News Australia",
+      "title": "Bunnings facial recognition rollout on track despite data breaches",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3917248,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesda/107538640",
+      "provider": "ABC News Australia",
+      "title": "Locals, visitors urged to leave Wimmera before catastrophic fire day",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3917804,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712",
+      "provider": "ABC News Australia",
+      "title": "Tropical low expected to reach category one off Far North Queensland",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3918557,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/el-ni%C3%B1o-is-an-unreliable-predictor-when-it-comes-to-sa-weather/107521252",
+      "provider": "ABC News Australia",
+      "title": "El Niño is an unreliable weather predictor when it comes to SA weather",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3919132,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
+      "provider": "ABC News Australia",
+      "title": "Shark drone surveillance technology 'refined' as swimmers urged to stay safe",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3919694,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/tree-change-flower-farm-mirboo-south-gippsland/107488308",
+      "provider": "ABC News Australia",
+      "title": "Upcycling to slow down at tree changer's South Gippsland farm",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3920295,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/love-story-yvonne-was-pregnant-when-she-lost-her-fiance-philip/107526488",
+      "provider": "ABC News Australia",
+      "title": "My fiancé's plane vanished when I was pregnant. I never stopped loving him",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3926613,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/calwell-primary-and-high-schools-damaged/107538742",
+      "provider": "ABC News Australia",
+      "title": "Boxing Day break-ins leave two Canberra schools extensively damaged",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3926861,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/tas-daniel-j-townsend-creativity-disability-idpwd/107516020",
+      "provider": "ABC News Australia",
+      "title": "A poetry workshop changed a lifetime of self-perception for Daniel J Townsend",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3927412,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-02-21/balmoral-home-town-boys-rape-divides-football-farming-town/106145646",
+      "provider": "ABC News Australia",
+      "title": "When a young woman is raped by two friends, her small town turns against her",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3928728,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-05-17/ai-psychosis-is-rising-chatbot-delusion-alternate-reality-harm/106683436",
+      "provider": "ABC News Australia",
+      "title": "AI psychosis is on the rise and experts are sounding the alarm",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3929622,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-05-10/how-everyone-is-making-money-and-what-it-means-for-their-tax/106639592",
+      "provider": "ABC News Australia",
+      "title": "Top-earning Australians make money very differently from typical workers",
+      "status": "pending",
+      "firstSeenAt": 1798326341.393018,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/qld-e-bike-e-scooter-battery-fires-charging-safety-warning/107534094",
+      "provider": "ABC News Australia",
+      "title": "Fire experts warn of dangers lurking in popular Christmas gifts",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3931344,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/hobart-stadium-contract-details-heavily-redacted/107537838",
+      "provider": "ABC News Australia",
+      "title": "Hobart stadium contract posted online, but 1,000 pages blacked out",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3931901,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656",
+      "provider": "ABC News Australia",
+      "title": "English import takes screamer to help Stars in Boxing Day BBL upset",
+      "status": "pending",
+      "firstSeenAt": 1798326341.3934789,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 1,
+  "section_index": 2,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
