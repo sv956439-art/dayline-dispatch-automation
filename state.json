@@ -165634,9 +165634,201 @@
       "status": "pending",
       "firstSeenAt": 1798240710.0188518,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw0k66dg5dn3o",
+      "provider": "BBC",
+      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers? 3 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2994034,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq4ggljrrd01o",
+      "provider": "BBC",
+      "title": "Squeezable, stretchable… and hard to get hold of - the year of the squishy Squishies have become one of the biggest toy crazes of the year - driven by children, the craze has also taken hold of the adults around them. 3 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2994275,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm5ynw5gn9wgo",
+      "provider": "BBC",
+      "title": "The ice swimmer who lost her tolerance to cold... and then found it again Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum. 3 hrs ago Highlands & Islands",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2994475,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260609-what-its-like-to-live-in-the-worlds-safest-countries-for-2026",
+      "provider": "BBC",
+      "title": "What life is like in the world's safest countries for 2026",
+      "status": "pending",
+      "firstSeenAt": 1798254390.299575,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20260205-how-wuthering-heights-became-this-years-most-divisive-film",
+      "provider": "BBC",
+      "title": "Why Wuthering Heights is 2026's most divisive film",
+      "status": "pending",
+      "firstSeenAt": 1798254390.299607,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20241219-how-frank-capras-over-sentimental-film-became-a-christmas-classic",
+      "provider": "BBC",
+      "title": "How It's a Wonderful Life became a Christmas classic Released in 1946, Frank Capra's film was derided as an 'over-sentimental' Christmas yarn, but its bold exploration of mental health issues still resonates today.",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2996516,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260424-chernobyl-wildlife-forty-years-on",
+      "provider": "BBC",
+      "title": "Chernobyl’s wildlife: Surviving in a poisoned land It's 40 years since the Chernobyl disaster. This is what it has meant for wildlife living around the devastated nuclear power plant.",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2996693,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20260302-the-masterclass-in-yearning-thats-gone-viral",
+      "provider": "BBC",
+      "title": "The tragic romance hidden in a 19th-Century painting",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2996988,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "provider": "BBC",
+      "title": "German voice actors who fear being dubbed out of existence by AI Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2998142,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6grrygj2ndwo",
+      "provider": "BBC",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "status": "pending",
+      "firstSeenAt": 1798254390.2998297,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmgll2pn877eo",
+      "provider": "BBC",
+      "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+      "status": "pending",
+      "firstSeenAt": 1798254390.299845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798254390.466287,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/firefighters-praised-for-saving-ongerup-from-bushfire/107537690",
+      "provider": "ABC News Australia",
+      "title": "Firefighters praised for saving town on Christmas Day",
+      "status": "pending",
+      "firstSeenAt": 1798254390.731311,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
+      "provider": "ABC News Australia",
+      "title": "Sydney Hobart begins as supermaxis battle out of the harbour",
+      "status": "pending",
+      "firstSeenAt": 1798254390.731387,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/nt-groote-eylandt-cane-toad-detection-dogs-protect-biosecurity/107497172",
+      "provider": "ABC News Australia",
+      "title": "'They've got one target': Dogs sniffing out toxic toads in tropical north",
+      "status": "pending",
+      "firstSeenAt": 1798254390.7315567,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+      "provider": "ABC News Australia",
+      "title": "LeBron James faces son on Christmas Day in NBA first",
+      "status": "pending",
+      "firstSeenAt": 1798254390.7316954,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/kyiv-missile-strikes-ukraine-christmas-ceasefire/107537706",
+      "provider": "ABC News Australia",
+      "title": "Missile strikes reported in Kyiv moments after Christmas ceasefire",
+      "status": "pending",
+      "firstSeenAt": 1798254390.731777,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/what-audio-porn-is-offering-women/107404916",
+      "provider": "ABC News Australia",
+      "title": "Women turning to alterative porn and breaking the taboo",
+      "status": "pending",
+      "firstSeenAt": 1798254390.7319055,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/man-charged-hitting-alice-springs-police-officer-with-car/107537770",
+      "provider": "ABC News Australia",
+      "title": "39yo allegedly struck police officer with car in Alice Springs",
+      "status": "pending",
+      "firstSeenAt": 1798254390.7323937,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-05-22/ghost-communities-of-robinvale-where-people-dont-exist-in-census/106572538",
+      "provider": "ABC News Australia",
+      "title": "'It's not a secret': Inside the town where people don't exist",
+      "status": "pending",
+      "firstSeenAt": 1798254390.7324672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-05-03/fuel-diesel-hume-highway-trucking-transport/106612576",
+      "provider": "ABC News Australia",
+      "title": "It just cost $2,553 to fill up 'Whiskers' — and Australians might bear the cost",
+      "status": "pending",
+      "firstSeenAt": 1798254390.732552,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/sam-isaacs-ss-georgette-wreck-margaret-river-wa/107491538",
+      "provider": "ABC News Australia",
+      "title": "Relatives say 150-year-old story of famous WA shipwreck should be re-examined",
+      "status": "pending",
+      "firstSeenAt": 1798254390.732635,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/manning-park-trail-runners-criticised-over-environmental-impact/107533564",
+      "provider": "ABC News Australia",
+      "title": "Runners hit back at proposed trail plan that would 'decimate' their community",
+      "status": "pending",
+      "firstSeenAt": 1798254390.7328212,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694",
+      "provider": "ABC News Australia",
+      "title": "NFL player says family receiving death threats after 'dirty' Christmas act",
+      "status": "pending",
+      "firstSeenAt": 1798254390.7336874,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 6,
+  "section_index": 7,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
