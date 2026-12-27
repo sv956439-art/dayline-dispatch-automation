@@ -167002,9 +167002,185 @@
       "status": "pending",
       "firstSeenAt": 1798326341.3934789,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c50mmvep8xwzo",
+      "provider": "BBC",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway. 2 hrs ago Middle East",
+      "status": "pending",
+      "firstSeenAt": 1798338471.126166,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck987736p3v4o",
+      "provider": "BBC",
+      "title": "Korean food is having a global moment - but is struggling at home The unique culinary traditions that have long defined Korean food are becoming harder to keep alive. 3 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1798338471.1262085,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c98rrdk7p86yo",
+      "provider": "BBC",
+      "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+      "status": "pending",
+      "firstSeenAt": 1798338471.1267989,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmd773pyq2pyo",
+      "provider": "BBC",
+      "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+      "status": "pending",
+      "firstSeenAt": 1798338471.1268146,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/articles/cv366e94dpn1o",
+      "provider": "BBC",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "status": "pending",
+      "firstSeenAt": 1798338471.1270816,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvy00939y8ydo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798338471.2236798,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798338471.3217604,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798338471.3217766,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798338471.3219097,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798338471.3221273,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/26/cuba-trump-attack-us-lawmakers",
+      "provider": "The Guardian",
+      "title": "US lawmakers sound alarm as Trump hints attack on Cuba could be imminent",
+      "status": "pending",
+      "firstSeenAt": 1798338471.3222911,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/us-military-aircraft-cuba-florida/107538838",
+      "provider": "ABC News Australia",
+      "title": "US military repositions key aircraft near Cuba",
+      "status": "pending",
+      "firstSeenAt": 1798338471.669074,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/electrolux-malicious-code-18000-customers/107538966",
+      "provider": "ABC News Australia",
+      "title": "18,000 customers potentially impacted by Electrolux credit card-skimming code",
+      "status": "pending",
+      "firstSeenAt": 1798338471.66915,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/israel-strikes-south-of-beirut-targeting-hezbollah-chief/107538874",
+      "provider": "ABC News Australia",
+      "title": "Israel strikes Lebanon while protesters clash with police in Tel Aviv",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6692107,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/qps-officer-dies-medical-episode-chasing-suspect/107538814",
+      "provider": "ABC News Australia",
+      "title": "Officer dies after suffering medical episode during chase",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6692739,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesday/107538640",
+      "provider": "ABC News Australia",
+      "title": "Locals, visitors urged to leave Wimmera before catastrophic fire day",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6693292,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/video-game-journalism-crowd-funded-magazine-online-publications/107503936",
+      "provider": "ABC News Australia",
+      "title": "The niche publications taking back control of video game journalism",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6694038,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
+      "provider": "ABC News Australia",
+      "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6694496,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/saving-banyan-trees-in-darwin-after-cyclones/107532238",
+      "provider": "ABC News Australia",
+      "title": "What Darwin's deeply rooted love for its banyan trees can teach us about survival",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6699436,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/female-rangers-fighting-feral-pigs-kimberley-wa/107533290",
+      "provider": "ABC News Australia",
+      "title": "Female rangers' unrivalled knowledge playing key role in feral pig fight",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6699965,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652",
+      "provider": "ABC News Australia",
+      "title": "Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6704586,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/cobb-and-co-restorer-outback-wheelwright/107458176",
+      "provider": "ABC News Australia",
+      "title": "Cobb & Co restorer finds connection, mateship and something to do in retirement",
+      "status": "pending",
+      "firstSeenAt": 1798338471.6705124,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
