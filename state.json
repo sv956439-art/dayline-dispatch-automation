@@ -167458,9 +167458,201 @@
       "status": "pending",
       "firstSeenAt": 1798362641.8946278,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261217-do-scots-really-wear-nothing-under-their-kilts",
+      "provider": "BBC",
+      "title": "Do Scots really wear nothing under their kilts? From Victorian high fashion to military folklore, the tradition of wearing nothing beneath a kilt has a surprisingly complicated history.",
+      "status": "pending",
+      "firstSeenAt": 1798387496.593021,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3y0085rxvlko",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.593235,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5n44x07mrx8o",
+      "provider": "BBC",
+      "title": "Rare The Hobbit book found in Oxfam sells for £5,200 The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London. 6 hrs ago London",
+      "status": "pending",
+      "firstSeenAt": 1798387496.5932665,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmrllk3glgp1o",
+      "provider": "BBC",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October. 4 hrs ago Middle East",
+      "status": "pending",
+      "firstSeenAt": 1798387496.59331,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260114-the-surprising-benefits-of-standing-on-one-leg",
+      "provider": "BBC",
+      "title": "The surprising benefits of standing on one leg Spending a few minutes each day balancing on a single limb can make you stronger, boost your memory and keep your brain healthier.",
+      "status": "pending",
+      "firstSeenAt": 1798387496.5934517,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq788x74yjz2o",
+      "provider": "BBC",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+      "status": "pending",
+      "firstSeenAt": 1798387496.5935721,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cm4ggxdxr5rpo",
+      "provider": "BBC",
+      "title": "Atkinson keeps England alive in gripping Test Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+      "status": "pending",
+      "firstSeenAt": 1798387496.5938137,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw4ggrg34n02o",
+      "provider": "BBC",
+      "title": "Island represents wartime Normandy in film Guernsey filmmaker Brandon Ashplant uses the island as the backdrop in his film I'll Get By.",
+      "status": "pending",
+      "firstSeenAt": 1798387496.5939066,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/28/dark-clouds-australian-economy-questions-2027-outlook",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7698972,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7699633,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7699742,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.770095,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/27/rail-passengers-avoid-travel-northern-england-scotland",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7701635,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7701738,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7701848,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7701972,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/27/cold-end-2026-expected-uk-weather-snow-possible",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7702076,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7702372,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+      "provider": "The Guardian",
+      "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+      "status": "pending",
+      "firstSeenAt": 1798387496.770423,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/27/measles-outbreak-vaccination-rates",
+      "provider": "The Guardian",
+      "title": "Experts warn of ‘massive surge’ in measles cases in 2027 as vaccination rates decline",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7704363,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/27/the-resolution-i-kept-i-found-the-secret-to-reading-more-books",
+      "provider": "The Guardian",
+      "title": "The resolution I kept: I found the secret to reading more books",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7704668,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/27/this-is-how-we-do-it-he-is-my-plaything",
+      "provider": "The Guardian",
+      "title": "This is how we do it: ‘He is my plaything – but I’d never spank him for forgetting a household chore’",
+      "status": "pending",
+      "firstSeenAt": 1798387496.7704868,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+      "provider": "ABC News Australia",
+      "title": "Lebanon condemns Israel's 'dangerous escalation' of attacks",
+      "status": "pending",
+      "firstSeenAt": 1798387497.173069,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-27/beyond-the-valley-music-festival-cancels-extreme-weather-vic/107539488",
+      "provider": "ABC News Australia",
+      "title": "Beyond The Valley cancels first two days due to extreme weather",
+      "status": "pending",
+      "firstSeenAt": 1798387497.1731238,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 4,
+  "section_index": 5,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
