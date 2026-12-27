@@ -167650,9 +167650,377 @@
       "status": "pending",
       "firstSeenAt": 1798387497.1731238,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw2447qzr0vro",
+      "provider": "BBC",
+      "title": "Polls close in Serbia's election for new president weeks after Vučić ousted The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured. 32 mins ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798403657.1960006,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cwyvv44ddpyqo",
+      "provider": "BBC",
+      "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+      "status": "pending",
+      "firstSeenAt": 1798403657.1962352,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cwm221j3nvvjo",
+      "provider": "BBC",
+      "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+      "status": "pending",
+      "firstSeenAt": 1798403657.196264,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3x22jev7rpqo",
+      "provider": "BBC",
+      "title": "US northeast braces for another powerful winter storm Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+      "status": "pending",
+      "firstSeenAt": 1798403657.19713,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c60rrq5gnxpro",
+      "provider": "BBC",
+      "title": "Historic Paris BHV department store closes after 170 years The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "status": "pending",
+      "firstSeenAt": 1798403657.1972451,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/ckz66p30z2gpo",
+      "provider": "BBC",
+      "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+      "status": "pending",
+      "firstSeenAt": 1798403657.1977656,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9qqjxyng4qo",
+      "provider": "BBC",
+      "title": "2 hrs ago New mural celebrating Rugby unveiled at station The new mural has pride of place at Railway Terrace in Rugby, Warwickshire. 2 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798403657.2884276,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6y97zqr90vro",
+      "provider": "BBC",
+      "title": "11 hrs ago Why the life of a trailblazing architect is back in the spotlight Gertrude Bray built hundreds of homes across Leeds during the mid-20th Century. 11 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798403657.2884593,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckjww0730dnvo",
+      "provider": "BBC",
+      "title": "1 day ago Matthew Rhys gives his New York Christmas a Welsh twist with Dylan Thomas The actor says he reads Dylan Thomas' A Child's Christmas in Wales to his children in New York. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798403657.2885654,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6qjjrdg0qpwo",
+      "provider": "BBC",
+      "title": "2 days ago From backstabbing to books - Rachel Duffy a year on from Traitors win The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\". 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798403657.288595,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm36g9gg9e5zo",
+      "provider": "BBC",
+      "title": "2 days ago How Yorkshire changed television forever After television's emergence in the 1920s, Yorkshire played a key role in getting TV to the masses. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798403657.288683,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqzjj9nr0eldo",
+      "provider": "BBC",
+      "title": "2 days ago The lost Wren church hiding in a Lincolnshire town An idea to rebuild a London church in Louth was never realised, but the plan's legacy lives on. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798403657.2887099,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c35y18l2y800o",
+      "provider": "BBC",
+      "title": "2 days ago Murder mystery novels lead to hotel trade boost Visitors come to Margate and The Walpole Bay Hotel to see locations used in the novels. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798403657.288737,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4302175,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4303646,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4308856,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/27/man-charged-racially-aggravated-criminal-damage-east-london-mosque-stratford",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4311526,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/27/adam-salah-charged-murder-archie-cruxton-greenwich-south-east-london",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4311752,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/27/david-v-goliath-mother-fights-for-safer-buildings-after-sons-fatal-balcony-fall",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.431197,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.431338,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4313607,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/27/gunshots-american-dream-mall-police",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4313858,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/27/gretchen-whitmer-michigan-governor-kidnap-plot",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4314086,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+      "provider": "The Guardian",
+      "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
+      "status": "pending",
+      "firstSeenAt": 1798403657.431676,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/picture/2026/dec/27/ella-baron-donald-trump-cuba-cartoon",
+      "provider": "The Guardian",
+      "title": "Ella Baron on Donald Trump and Cuba – cartoon",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4317033,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/gavin-newsom-california-politics-democrats",
+      "provider": "The Guardian",
+      "title": "Gavin Newsom brought liberal California politics to a national stage. Is he the Democrats’ next hope?",
+      "status": "pending",
+      "firstSeenAt": 1798403657.4317286,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/car-salesman-unknowingly-linked-to-demerit-points-scam/107397856",
+      "provider": "ABC News Australia",
+      "title": "Unravelling the demerit points scam promoted by a non-existent British lawyer",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9005296,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/turkiye-the-rising-world-power-on-the-global-stage/107498094",
+      "provider": "ABC News Australia",
+      "title": "How Türkiye became too powerful to ignore",
+      "status": "pending",
+      "firstSeenAt": 1798403657.900616,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724",
+      "provider": "ABC News Australia",
+      "title": "PM avoids Trump blow-up while keeping China steady over 12 tumultuous months",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9006763,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/foreign-minister-penny-wong-australia-us-china-global-rules/107539158",
+      "provider": "ABC News Australia",
+      "title": "Australia will not 'curl up' as US, China challenge rules, Wong says",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9007158,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
+      "provider": "ABC News Australia",
+      "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9009733,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/ships-life-from-fu-long-to-solana-star-to-brazil-cannabis-cans/107238494",
+      "provider": "ABC News Australia",
+      "title": "Mischievous ship's extraordinary odyssey from drug runner to TV star",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9010303,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/coastal-residents-taking-marine-debris-into-own-hands/107479496",
+      "provider": "ABC News Australia",
+      "title": "Plastic rubbish floats from Indonesia to Victorian coastline",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9011595,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/gold-coast-police-officer-smashes-second-pull-up-world-record/107534518",
+      "provider": "ABC News Australia",
+      "title": "Gold Coast police officer smashes second pull-up world record",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9012299,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/seal-deaths-at-tasmanian-salmon-farms/107534390",
+      "provider": "ABC News Australia",
+      "title": "Seals die from sedation injury and netting at salmon farms",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9012866,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/this-week-in-history-quiz-december-28/107533632",
+      "provider": "ABC News Australia",
+      "title": "Can you get 10/10 in our last history quiz for 2026?",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9014351,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/how-to-tackle-your-post-christmas-debt-hangover/107531006",
+      "provider": "ABC News Australia",
+      "title": "Get your finances back on track in 5 days, starting with Christmas debt",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9015095,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/behemoth-hamnet-to-disclosure-day-the-best-soundtracks-of-2026/107529588",
+      "provider": "ABC News Australia",
+      "title": "From Behemoth! to Primetime, our favourite soundtracks of 2026",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9015462,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+      "provider": "ABC News Australia",
+      "title": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9020276,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/beehives-across-canberra-ravaged-by-varroa-mite/107503134",
+      "provider": "ABC News Australia",
+      "title": "Beehives across Canberra ravaged by varroa mite",
+      "status": "pending",
+      "firstSeenAt": 1798403657.902111,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/insecure-funding-could-close-myrc-youth-hub-marrickville-sydney/107538120",
+      "provider": "ABC News Australia",
+      "title": "Long-running Sydney youth hub forced to make 'heartbreaking' decision",
+      "status": "pending",
+      "firstSeenAt": 1798403657.902156,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/scrubs-help-patients-communicate-symptoms-medical-needs/107511204",
+      "provider": "ABC News Australia",
+      "title": "Symbol on scrubs help patients communicate symptoms and needs",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9021997,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-09-21/byd-hacked-by-cybersecurity-expert-vehicle-sabotage-surveillance/107139482",
+      "provider": "ABC News Australia",
+      "title": "Australians love these cars. Experts have 'real security concerns'",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9022918,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-08-15/sean-dorney-waiting-for-aged-care-support-at-home-four-corners/107010964",
+      "provider": "ABC News Australia",
+      "title": "Sean Dorney was a roaming ABC reporter. Now, just getting out of bed is a struggle",
+      "status": "pending",
+      "firstSeenAt": 1798403657.902369,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-05-10/burnout-symptoms-depression-anxiety-job-work-who-is-responsible/106658950",
+      "provider": "ABC News Australia",
+      "title": "One woman calls it 'potato brain'. She's among half of the workforce with burnout",
+      "status": "pending",
+      "firstSeenAt": 1798403657.9024255,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/missing-kayaker-found-kangaroo-lake/107539808",
+      "provider": "ABC News Australia",
+      "title": "Body of missing kayaker found in lake in Victoria's north",
+      "status": "pending",
+      "firstSeenAt": 1798403657.903127,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
