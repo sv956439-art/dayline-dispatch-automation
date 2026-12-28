@@ -168554,9 +168554,545 @@
       "status": "pending",
       "firstSeenAt": 1798438581.0280755,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckz66p2x3lzeo",
+      "provider": "BBC",
+      "title": "Why has the US struck Cuba and what do we know so far? Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0141673,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm1wweylqrpvo",
+      "provider": "BBC",
+      "title": "UK 'concerned' after US military strike on Cuba US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
+      "status": "pending",
+      "firstSeenAt": 1798476370.014203,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm755z9y31plo",
+      "provider": "BBC",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0143142,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cv5yyewknr3go",
+      "provider": "BBC",
+      "title": "Japan executes man who stabbed 19 people in a care home Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings. 9 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0143728,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20261223-2026s-most-moving-films-books-shows-and-songs",
+      "provider": "BBC",
+      "title": "The 16 most moving films, books, shows and songs of 2026 Hankies at the ready! Some works of art are so emotional that they can reduce you to a blubbering wreck. BBC journalists have chosen the culture that hit them hardest this year.",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0144165,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20261223-how-to-protect-yourself-from-toxic-people",
+      "provider": "BBC",
+      "title": "You aren’t imagining it – toxic friends and family really do make you age faster Each toxic person in your life could be adding 5.7 months to your biological age. Here’s what you can do to protect yourself",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0144353,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/american-football/articles/cmlyyexgynqpo",
+      "provider": "BBC",
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16 The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues. 10 hrs ago American Football",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0146806,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/athletics/articles/cr868d6wg9w3o",
+      "provider": "BBC",
+      "title": "The athlete who made history 11 seconds too late Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books. 6 hrs ago Athletics",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0147498,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqr7gyk4y7r9o",
+      "provider": "BBC",
+      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight? How much attention did you pay to what happened in the world between January and March 2026?",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0148466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crwyywj9gn5lo",
+      "provider": "BBC",
+      "title": "Sudan accuses Ethiopia of backing paramilitary RSF fighters in civil war",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0150964,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cqx22p5z2161o",
+      "provider": "BBC",
+      "title": "Brilliant Bedingham leaves England needing history England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0154238,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/crwyywd0p0d7o",
+      "provider": "BBC",
+      "title": "Anderson through but Self's dream run ends",
+      "status": "pending",
+      "firstSeenAt": 1798476370.01544,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/formula1/articles/cqd00j2734pxo",
+      "provider": "BBC",
+      "title": "Horner in the running to be Ferrari team boss",
+      "status": "pending",
+      "firstSeenAt": 1798476370.015456,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6700jl72718o",
+      "provider": "BBC",
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "status": "pending",
+      "firstSeenAt": 1798476370.015472,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw077n7p53mjo",
+      "provider": "BBC",
+      "title": "Christmas panto plays lead part in theatre funds Theatres in Devon and Cornwall say Christmas pantomimes give a big boost to the industry.",
+      "status": "pending",
+      "firstSeenAt": 1798476370.015561,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6x225wj51zgo",
+      "provider": "BBC",
+      "title": "Theatre pioneer, 102, reflects on lasting legacy",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0155768,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6pqrr135802o",
+      "provider": "BBC",
+      "title": "'Risen from the ashes': The Manx language revival",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0155923,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cvwy00ey4p4do",
+      "provider": "BBC",
+      "title": "Fears new 107-mile power line will have 'devastating effect' on community",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0666041,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqvggln92d9ro",
+      "provider": "BBC",
+      "title": "Nature work helped mitigate wildfire damage - report",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0666234,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3gre8kgex8zo",
+      "provider": "BBC",
+      "title": "1 day ago The 'human beavers' building dams to stop flooding Volunteers build leaky dams as a natural measure to prevent flooding and help wildlife. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0667903,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq62p2ryk2pko",
+      "provider": "BBC",
+      "title": "1 day ago New Manx scheme could pay landowners to help nature Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0668092,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8n5056d7nkzo",
+      "provider": "BBC",
+      "title": "1 day ago Beavers and their baby create new wetland habitat It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0668273,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwlyyn0jermzo",
+      "provider": "BBC",
+      "title": "1 day ago Rise in rare bird sightings part of climate change Egrets, waxwings and spoonbills have been seen in the North East this year. 1 day ago",
+      "status": "pending",
+      "firstSeenAt": 1798476370.0668457,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6kggn45e27xo",
+      "provider": "BBC",
+      "title": "2 days ago Noisy seals spark coastal search A lifeboat searches the coastline and coastguards abseil down cliffs after \"shouting\" is heard. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798476370.066863,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.17881,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1789,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.178915,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/us-limited-attack-baffles-cubans",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1789289,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/trump-justification-cuba-strike-danger-us-analysis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.178944,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1789587,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1789942,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1790893,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1791039,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/food/2026/dec/28/bakers-bemoan-impossible-cake-designs-inspired-by-ai",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.179118,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1792636,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.179277,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.179292,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.17936,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1793737,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/28/help-under-16s-social-media-ban-with-family-activities",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1794505,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1794648,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/education/2026/dec/28/project-to-shape-teaching-of-black-history-in-uk-to-open-in-liverpools-former-albert-dock-traffic-office",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1794794,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.179496,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1795108,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1795533,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1795676,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/music/2026/dec/28/bing-crosby-us-no-1-album-ultimate-christmas-chart-record",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1795812,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1795952,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798476370.179609,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration",
+      "provider": "The Guardian",
+      "title": "US launches ‘precision strike’ against Cuba, Trump says",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1796699,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "provider": "The Guardian",
+      "title": "Why has the US attacked Cuba, and what might happen next?",
+      "status": "pending",
+      "firstSeenAt": 1798476370.17969,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond",
+      "provider": "The Guardian",
+      "title": "Trump doubles down on aggressive foreign policy with strikes that dare Cuba to respond",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1797452,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/28/donald-trump-cuba-us-president-venezuela-takeover",
+      "provider": "The Guardian",
+      "title": "double quotation mark Now Trump’s gangsters have come for Cuba. But this new shakedown is far riskier than he thinks",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1797931,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/boy-scouts-sexual-abuse-payout-richard-windmann",
+      "provider": "The Guardian",
+      "title": "‘I don’t have dreams any more’: victim of Boy Scouts sexual abuse receives payout 50 years later",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1798449,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/28/photographs-defined-2026-stories-behind-them",
+      "provider": "The Guardian",
+      "title": "The photographs that defined 2026 – and the stories behind them",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1798754,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+      "provider": "The Guardian",
+      "title": "The best films of 2026 … you might not have seen",
+      "status": "pending",
+      "firstSeenAt": 1798476370.1798918,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/donald-trump-warns-more-cuba-strikes-could-come/107541960",
+      "provider": "ABC News Australia",
+      "title": "Trump says Cuba faces 'overwhelming attack' if it retaliates against strike",
+      "status": "pending",
+      "firstSeenAt": 1798476370.5260956,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/us-launches-precision-strikes-on-cuba-in-32-bomb-operation/107541536",
+      "provider": "ABC News Australia",
+      "title": "US launches 'precision strikes' on Cuba in 32-bomb operation",
+      "status": "pending",
+      "firstSeenAt": 1798476370.5261538,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/two-people-dead-after-jetski-incident-altona-beach-melbourne/107541472",
+      "provider": "ABC News Australia",
+      "title": "Two dead, two injured after jet ski hits swimmers at Melbourne beach",
+      "status": "pending",
+      "firstSeenAt": 1798476370.526179,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/man-missing-in-murray-river/107541674",
+      "provider": "ABC News Australia",
+      "title": "Man missing after boat capsizes in Murray River, New South Wales",
+      "status": "pending",
+      "firstSeenAt": 1798476370.5262172,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452",
+      "provider": "ABC News Australia",
+      "title": "Australia's fast bowlers go searching for trademark magic, but come up empty",
+      "status": "pending",
+      "firstSeenAt": 1798476370.5262551,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822",
+      "provider": "ABC News Australia",
+      "title": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
+      "status": "pending",
+      "firstSeenAt": 1798476370.526305,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/ousted-pm-hasina-plans-to-return-to-bangladesh/107540330",
+      "provider": "ABC News Australia",
+      "title": "Ousted Bangladesh PM says she was turned back from border crossing",
+      "status": "pending",
+      "firstSeenAt": 1798476370.526455,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/airnorth-cancels-nt-flights-amid-engineers-industrial-action/107540870",
+      "provider": "ABC News Australia",
+      "title": "Airnorth cancels multiple flights as engineers take protected action",
+      "status": "pending",
+      "firstSeenAt": 1798476370.526719,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/tasmanians-protest-florfenicol-use-in-state-waters/107540170",
+      "provider": "ABC News Australia",
+      "title": "Protesters rally against Tasmanian salmon farms using antibiotics",
+      "status": "pending",
+      "firstSeenAt": 1798476370.5275166,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/death-in-custody-cctv-not-yet-seen-by-police-chief/107540310",
+      "provider": "ABC News Australia",
+      "title": "Death in custody CCTV footage not yet seen by SA Police chief",
+      "status": "pending",
+      "firstSeenAt": 1798476370.527599,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/tourism-slump-puts-camel-farm-animal-refuge-at-risk/107534282",
+      "provider": "ABC News Australia",
+      "title": "Camel farm and animal refuge at risk of closure amid tourism slump",
+      "status": "pending",
+      "firstSeenAt": 1798476370.5276918,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 8,
+  "section_index": 0,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
