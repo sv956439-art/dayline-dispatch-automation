@@ -168282,9 +168282,281 @@
       "status": "pending",
       "firstSeenAt": 1798416701.7579644,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6wyy9080x2mo",
+      "provider": "BBC",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang. 3 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1798438580.4571161,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3n0019vj08do",
+      "provider": "BBC",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says. 5 hrs ago Africa",
+      "status": "pending",
+      "firstSeenAt": 1798438580.4571593,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cj93rx4wy4dro",
+      "provider": "BBC",
+      "title": "Indian courts have more than 50 million pending cases - can AI help? Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice? 6 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798438580.4571745,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/cvj665rwz70wo",
+      "provider": "BBC",
+      "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton. 6 hrs ago Darts",
+      "status": "pending",
+      "firstSeenAt": 1798438580.4574492,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cj5y1z6kzzxro",
+      "provider": "BBC",
+      "title": "You don't need a receipt - your rights to return Christmas presents Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year. 5 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1798438580.4574661,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9gkkypnxnyzo",
+      "provider": "BBC",
+      "title": "Quiz of the Year 2026, Part 4: How long did Katie Zacharia last as White House press secretary? How much attention did you pay to what happened in the world over the last three months of 2026.",
+      "status": "pending",
+      "firstSeenAt": 1798438580.457745,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cjx2rrpgpxgro",
+      "provider": "BBC",
+      "title": "Surprise sisters and epic adventures - five remarkable stories we heard this year",
+      "status": "pending",
+      "firstSeenAt": 1798438580.5111403,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c51kkeg7ld23o",
+      "provider": "BBC",
+      "title": "Future of airship factory and 1,200 jobs uncertain",
+      "status": "pending",
+      "firstSeenAt": 1798438580.511156,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798438580.627375,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798438580.6276073,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/media/2026/dec/28/abc-ombudsman-findings-victorian-election-coverage",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798438580.6276364,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798438580.6276498,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/28/extreme-weather-uk-wildlife-2026-national-trust",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798438580.6279175,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798438580.6279306,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/jacinda-ardern-sydney-beaches-over-melbourne-new-zealand",
+      "provider": "The Guardian",
+      "title": "Jacinda Ardern chose Sydney over Melbourne because it’s closer to New Zealand and has great beaches",
+      "status": "pending",
+      "firstSeenAt": 1798438580.6281154,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/ukraine-war-briefing-strike-russia-ukrainian-made-missiles",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Zelenskyy hails strike on Russia using only Ukrainian-made missiles",
+      "status": "pending",
+      "firstSeenAt": 1798438580.6281323,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
+      "provider": "ABC News Australia",
+      "title": "The card or cash dilemma in the cyber attack world",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0265086,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
+      "provider": "ABC News Australia",
+      "title": "Two supermaxis battle it out for Line Honours finish in Hobart",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0265985,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/david-jones-closes-stores-for-the-last-time/107540098",
+      "provider": "ABC News Australia",
+      "title": "David Jones shoppers snap up bargains as several stores open for the last time",
+      "status": "pending",
+      "firstSeenAt": 1798438581.026621,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/us-cuba-manoeuvres-prompt-politicians-speak-out-against-invasion/107540014",
+      "provider": "ABC News Australia",
+      "title": "Cuban president vows 'no surrender' as potential US invasion looms",
+      "status": "pending",
+      "firstSeenAt": 1798438581.026656,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/experts-left-unsurprised-by-bunnings-cyber-attack-update/107540342",
+      "provider": "ABC News Australia",
+      "title": "Scale of Bunnings cyber attack will take a long time to understand, expert warns",
+      "status": "pending",
+      "firstSeenAt": 1798438581.026689,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/singapore-charges-megaspeed-cloud-firm-nvidia-chip-smuggling/107540558",
+      "provider": "ABC News Australia",
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0267208,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/sa-bushfire-risk-catastrophic-conditions-south-east-riverland/107540556",
+      "provider": "ABC News Australia",
+      "title": "Catastrophic fire conditions in SA a 'different beast', CFS warns",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0268116,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/darwin-port-landbridge-legal-fight-washington-dc-albanese/107540248",
+      "provider": "ABC News Australia",
+      "title": "Chinese company’s legal fight over Darwin port heads to Washington DC",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0268703,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/quick-and-easy-meals-to-clear-out-the-fridge/107484658",
+      "provider": "ABC News Australia",
+      "title": "Four flexible meals that will help clear out your fridge",
+      "status": "pending",
+      "firstSeenAt": 1798438581.027101,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/man-arrested-police-body-elderly-man-death-cooma/107541156",
+      "provider": "ABC News Australia",
+      "title": "Man arrested after police discover 92yo's body in Cooma",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0274456,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/victoria-sailors-falls-tree-death/107541010",
+      "provider": "ABC News Australia",
+      "title": "Victorian mother killed by tree falling on home",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0274713,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/man-drowns-at-perth-trigg-beach-over-christmas-weekend/107540916",
+      "provider": "ABC News Australia",
+      "title": "Man drowns at Trigg Beach over Christmas weekend",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0275123,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-01-11/life-for-women-and-girls-under-taliban-rule/106115402",
+      "provider": "ABC News Australia",
+      "title": "The ABC was allowed in to Afghanistan. This is what we saw",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0275648,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-04-06/westall-ufo-mystery-witnesses-want-answers/106126614",
+      "provider": "ABC News Australia",
+      "title": "UFOs over the oval: The sighting school kids were told not to talk about",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0276136,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/nans-early-learning-canberra-daycare-suspicious-fire/107540418",
+      "provider": "ABC News Australia",
+      "title": "Canberra childcare centre 'heartbroken' after fire razes building",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0276768,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/not-the-bee-s-knees-diamonds-embrace-underdogs-tag/107540222",
+      "provider": "ABC News Australia",
+      "title": "'Not the bee's knees': Diamonds embrace underdogs tag",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0277784,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476",
+      "provider": "ABC News Australia",
+      "title": "Beau Greaves first woman to reach last 16 at world darts titles",
+      "status": "pending",
+      "firstSeenAt": 1798438581.027811,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-28/two-rescued-jetski-failed-near-the-vernon-islands-marine-rescue/107540112",
+      "provider": "ABC News Australia",
+      "title": "Couple airlifted from sinking jetski after tangled rope causes damage",
+      "status": "pending",
+      "firstSeenAt": 1798438581.0280755,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 7,
+  "section_index": 8,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
