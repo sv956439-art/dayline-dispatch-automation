@@ -169090,9 +169090,569 @@
       "status": "pending",
       "firstSeenAt": 1798476370.5276918,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6d99q3lgje4o",
+      "provider": "BBC",
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe? Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4362447,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3lyyerrvewqo",
+      "provider": "BBC",
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4362998,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwe99ne5gngdo",
+      "provider": "BBC",
+      "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4365897,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckn88ye6e4v5o",
+      "provider": "BBC",
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react to US attack The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.436617,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckeddn7gq3d1o",
+      "provider": "BBC",
+      "title": "Macron and UN say US strikes on Cuba violated international law Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4366431,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6vggm2gk4edo",
+      "provider": "BBC",
+      "title": "Cuba hopes international pressure will prevent further US attacks Cuba is seeking to capitalise on growing international condemnation of the US strikes.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4366896,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9m223jg817po",
+      "provider": "BBC",
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4367356,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c68jj8vmkvpko",
+      "provider": "BBC",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka. 46 mins ago India",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4367678,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c81dvdnxgwelo",
+      "provider": "BBC",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner. 6 hrs ago Australia",
+      "status": "pending",
+      "firstSeenAt": 1798505321.436796,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckwy99w40rrjo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4372292,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c8kggyk2q14do",
+      "provider": "BBC",
+      "title": "1,000 goals would top winning Ballon d'Or - Ronaldo Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or. 7 hrs ago Football",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4373229,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmgee7701wnqo",
+      "provider": "BBC",
+      "title": "How playing bridge led me to burgers with Bill Gates Barnet Shenkin, who won three US national titles, met his wife through the card game and travelled to 50 countries. 15 hrs ago Glasgow & West Scotland",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4373758,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260401-women-were-never-meant-to-give-birth-on-their-backs",
+      "provider": "BBC",
+      "title": "Women were never meant to give birth on their backs - so why do they? It's usually more dangerous for women to give birth lying down, but the practice began because of a Frenchman who decided it was more convenient... for men.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4376261,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260325-an-unstoppable-mushroom-is-tearing-through-north-american-forests",
+      "provider": "BBC",
+      "title": "The rogue mushroom tearing through US forests",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4377105,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260210-tiktok-is-tracking-you-even-if-you-dont-use-the-app-heres-how-to-stop-it",
+      "provider": "BBC",
+      "title": "Not on TikTok? They're tracking you anyway",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4377558,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/c61kkmd94lmmo",
+      "provider": "BBC",
+      "title": "Stokesian Sonny shows he can handle the heat As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.4383874,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6jrr8v1y9e5o",
+      "provider": "BBC",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "status": "pending",
+      "firstSeenAt": 1798505321.438434,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6eww1rv2evzo",
+      "provider": "BBC",
+      "title": "They told me I'd be dead in three months - a year later, I'll be watching my play in Belfast Gary Mitchell was diagnosed with stage four renal cancer in 2025 and did not expect to see this Christmas.",
+      "status": "pending",
+      "firstSeenAt": 1798505321.438588,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c63ee1yv4gy0o",
+      "provider": "BBC",
+      "title": "British couple in Iran sign open letter appealing for help The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail. 6 hrs ago Sussex",
+      "status": "pending",
+      "firstSeenAt": 1798505321.5285468,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7782805,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7783427,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7785513,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7785776,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7786198,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/29/queensland-union-pressures-labor-leadership-team-steven-miles",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7786412,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7790685,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.779091,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/28/poundstretcher-nears-administration-thousands-of-jobs-at-risk",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7791128,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7792318,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/atmospheric-rivers-california-weather-storms",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7792714,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798505321.779292,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/from-blockade-to-bombing-how-the-us-returned-to-combat-in-cuba",
+      "provider": "The Guardian",
+      "title": "Flashbacks to 1962: Havana raid stirs memories of Cuban missile crisis",
+      "status": "pending",
+      "firstSeenAt": 1798505321.779478,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack",
+      "provider": "The Guardian",
+      "title": "Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7795055,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/28/nancy-guthrie-disappearance-family-speaks",
+      "provider": "The Guardian",
+      "title": "Nancy Guthrie’s daughter and son-in-law speak on missing case for first time: ‘There’s no end in sight’",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7795844,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/28/trump-cuba-war",
+      "provider": "The Guardian",
+      "title": "double quotation mark Trump’s war on Cuba is impulsive, ill-conceived and disastrous",
+      "status": "pending",
+      "firstSeenAt": 1798505321.7797232,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/follow-live-us-strikes-on-cuba/107541794",
+      "provider": "ABC News Australia",
+      "title": "Marco Rubio to be compelled to testify before US Senate over strikes on Cuba",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2221723,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/why-has-trump-attacked-cuba-with-us-military-fighter-jets/107542258",
+      "provider": "ABC News Australia",
+      "title": "Why has the US attacked Cuba now?",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2223568,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/cuba-us-tense-relations-go-back-a-century/107530540",
+      "provider": "ABC News Australia",
+      "title": "The moments that defined the US's volatile relationship with Cuba",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2224293,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/victoria-south-australia-extreme-heat-bushfire-danger/107541346",
+      "provider": "ABC News Australia",
+      "title": "Victoria and South Australia brace for catastrophic fire danger",
+      "status": "pending",
+      "firstSeenAt": 1798505322.222466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428",
+      "provider": "ABC News Australia",
+      "title": "Jarman Impey named as AFL player missing in Murray River boating accident",
+      "status": "pending",
+      "firstSeenAt": 1798505322.222502,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
+      "provider": "ABC News Australia",
+      "title": "Aussies come out swinging but lose Weatherald after explosive cameo",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2226079,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/uk-races-to-defend-from-increasing-cyber-attack-threat/107532358",
+      "provider": "ABC News Australia",
+      "title": "Britain is facing a cyber attack on critical systems. Is Australia prepared?",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2228067,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/public-figures-celebrities-who-died-2026/107389428",
+      "provider": "ABC News Australia",
+      "title": "Remembering the public figures and celebrities who died in 2026",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2228608,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/support-services-roadblocks-faced-by-domestic-violence-victim/107339696",
+      "provider": "ABC News Australia",
+      "title": "Lucy left a 'high conflict' partner. Then the service roadblocks emerged",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2229545,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/tropical-low-drenches-north-qld-heatwave-grips-rest-of-state/107540550",
+      "provider": "ABC News Australia",
+      "title": "Heatwave warning for Queensland as more rain on way for far north",
+      "status": "pending",
+      "firstSeenAt": 1798505322.223008,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/wittenoom-memorial-fight-60-years-on-from-mine-closure/107448472",
+      "provider": "ABC News Australia",
+      "title": "Fight for memorial to honour victims of Australia's worst industrial disaster",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2230616,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
+      "provider": "ABC News Australia",
+      "title": "Fastest Sydney Hobart yachts cross the finish line after 'long race'",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2231145,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/how-to-slash-your-bills-and-curb-your-cost-of-living-in-2027/107531178",
+      "provider": "ABC News Australia",
+      "title": "How to slash your bills and curb your cost of living",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2231672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/why-scrolling-is-making-us-question-our-relationships/107364844",
+      "provider": "ABC News Australia",
+      "title": "A better benchmark for your relationship than what you see online",
+      "status": "pending",
+      "firstSeenAt": 1798505322.223221,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/snow-patrol-kylie-minogue-gary-lightbody-interview-these-alarms/107511044",
+      "provider": "ABC News Australia",
+      "title": "Snow Patrol had a problem only Kylie Minogue could solve",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2232943,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/quiz-visual-arts-trivia-questions/107523570",
+      "provider": "ABC News Australia",
+      "title": "Quiz: How well do you know Australian arts?",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2233634,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/south-australia-warned-of-possible-power-cuts-due-to-bushfires/107541242",
+      "provider": "ABC News Australia",
+      "title": "Power cut warning as South Australia braces for catastrophic fire day",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2235868,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/heatwave-and-fire-warnings-tasmania/107540022",
+      "provider": "ABC News Australia",
+      "title": "Dry lightning, severe heatwave could bring 'erratic fire conditions' to Tasmania",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2236223,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/nine-arrested-following-ram-raids-berrimah-yarrawonga-six-youths/107542408",
+      "provider": "ABC News Australia",
+      "title": "Crossbow arrow 'narrowly missed' police officer after overnight ram raids",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2238212,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-07-18/data-reveals-trend-towards-couple-similarity-is-changing/106855928",
+      "provider": "ABC News Australia",
+      "title": "Millions of couples share this remarkable trait. Researchers still don't know why",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2239778,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-02-14/patients-endometriosis-surgery-by-simon-gordon-unnecessary-/106330214",
+      "provider": "ABC News Australia",
+      "title": "Courtney thought her doctor 'knew best'. Then she asked to see her medical records",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2240522,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-07-27/luke-bateman-survived-gambling-addiction/106896866",
+      "provider": "ABC News Australia",
+      "title": "He earned $400K a year, but the NRL's Luke Bateman couldn't afford groceries",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2241075,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/man-arrested-after-man-dies-from-gunshot-wound-in-mt-surround/107542146",
+      "provider": "ABC News Australia",
+      "title": "Murder charges as man dies from gunshot wound to chest in north Queensland",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2242,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/vic-bushfire-survivors-decision-evacuate-catastrophic-fires/107540492",
+      "provider": "ABC News Australia",
+      "title": "Bushfire survivors reflect on the decision to go or stay",
+      "status": "pending",
+      "firstSeenAt": 1798505322.224246,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/what-are-catastrophic-fire-danger-conditions/107541258",
+      "provider": "ABC News Australia",
+      "title": "Why conditions are so dangerous across half of Victoria today",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2243345,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/qld-weevils-bred-to-attack-water-hyacinth/107506376",
+      "provider": "ABC News Australia",
+      "title": "The South American bug keeping Queensland waterways weed-free",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2243714,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
+      "provider": "ABC News Australia",
+      "title": "Students to be taught most subjects in 'lost' Indigenous language",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2244298,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/charla-lodge-aged-care-residents-moved-before-christmas-sa/107527122",
+      "provider": "ABC News Australia",
+      "title": "Aged care residents relocated just before Christmas despite $8m grant",
+      "status": "pending",
+      "firstSeenAt": 1798505322.224574,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/socceroos-coach-tony-popovic-kevin-muscat/107542058",
+      "provider": "ABC News Australia",
+      "title": "Socceroos door may still be open for Muscat following Popovic exit",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2246277,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/feral-pigs-buffalo-arnhem-land-climate-change-rangers-research/107513482",
+      "provider": "ABC News Australia",
+      "title": "Rangers act on feral pigs, buffalo transforming Arnhem Land flood plains",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2246811,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/scientists-protect-tiny-rare-mountain-top-nursery-frogs/107474574",
+      "provider": "ABC News Australia",
+      "title": "Scientists rush to protect endangered frogs isolated on mountains",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2248344,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/man-charged-after-body-found-in-freezer-cooma/107542032",
+      "provider": "ABC News Australia",
+      "title": "Man charged after body found in freezer",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2249186,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/remote-nt-school-closes-early-after-teacher-leaves-community/107494188",
+      "provider": "ABC News Australia",
+      "title": "Remote school withdraws only teacher before end of term, forcing early closure",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2249653,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/william-upchurch-turns-old-swags-into-awardwinning-artworks/107425396",
+      "provider": "ABC News Australia",
+      "title": "Artist turns battered old swags into award-winning portraits",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2250175,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122",
+      "provider": "ABC News Australia",
+      "title": "Heat beat Strikers in last-ball BBL thriller at Gabba",
+      "status": "pending",
+      "firstSeenAt": 1798505322.2258604,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 0,
+  "section_index": 1,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
