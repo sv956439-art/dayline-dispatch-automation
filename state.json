@@ -170026,9 +170026,417 @@
       "status": "pending",
       "firstSeenAt": 1798530230.5704682,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckg55yr1yv29o",
+      "provider": "BBC",
+      "title": "US strike on Havana in maps and images Satellite images showed at least one building had been almost entirely destroyed. 2 hrs ago World",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5728936,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwj33e3vxmglo",
+      "provider": "BBC",
+      "title": "'Huge disappointment' or 'very hopeful': How Americans feel about Cuba strikes While some Americans have welcomed the military action, others worry about the potential for involvement in another conflict. 54 mins ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5729346,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqvggpd4z5dvo",
+      "provider": "BBC",
+      "title": "Harry Potter series reaches 46.8m global viewers, Skydance says The TV show has broken HBO's previous record, held by Game of Thrones spin-off House of the Dragon, by nearly 20 million viewers. 4 hrs ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5729616,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c63ee4ne5k4wo",
+      "provider": "BBC",
+      "title": "One dead and five injured after California Sikh temple shooting Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted. 1 hr ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5730045,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmzxx7wv07e7o",
+      "provider": "BBC",
+      "title": "How the rivalry between the US and Cuba began The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5730624,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20261223-how-to-achieve-your-life-goals-with-minimal-self-control",
+      "provider": "BBC",
+      "title": "How to achieve your life goals in 2027, with minimal self-control The results of our Motivation Quiz reveal the most important factor for reaching your targets is to align them with what motivates you.",
+      "status": "pending",
+      "firstSeenAt": 1798559876.573119,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/culture/article/20261222-40-books-to-look-forward-to-in-2027",
+      "provider": "BBC",
+      "title": "40 of the best books to look forward to in 2027 From BookTok front-runners to literary must-reads by Percival Everett and Amy Liptrot, plus exciting debuts and moving memoirs – these are the books to look out for.",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5731463,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw200dg3jmzyo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5734236,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261221-the-nordic-city-that-teaches-people-how-to-disagree",
+      "provider": "BBC",
+      "title": "The Nordic city that teaches us how to disagree As the Nobel Peace Prize marks its 125th anniversary, Oslo offers visitors a lesson in trust, dialogue and living with disagreement. 1 day ago Travel",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5735066,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260130-is-it-really-possible-to-bank-sleep-for-later",
+      "provider": "BBC",
+      "title": "Is it really possible to 'bank' sleep? From helping you to focus more to improving sports performance, some scientists believe 'depositing' sleep for later use can bring a range of benefits.",
+      "status": "pending",
+      "firstSeenAt": 1798559876.573784,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq7778nxlre4o",
+      "provider": "BBC",
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5739837,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cwvgge0d2jvpo",
+      "provider": "BBC",
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5743973,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cq2dd4551l01o",
+      "provider": "BBC",
+      "title": "England crumble to huge defeat in second Test",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5744202,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c3lyyd8g4v44o",
+      "provider": "BBC",
+      "title": "Pogba urges legends to stop 'killing' Man Utd in media",
+      "status": "pending",
+      "firstSeenAt": 1798559876.5744596,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8zxx7wv7p9do",
+      "provider": "BBC",
+      "title": "Panto is vital to opera house's future, says chief The venue's chief executive says such stage shows are vital to the theatre's long-term survival.",
+      "status": "pending",
+      "firstSeenAt": 1798559876.574582,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm3wg23glz7do",
+      "provider": "BBC",
+      "title": "How life changed for the people behind some of 2026's biggest online trends",
+      "status": "pending",
+      "firstSeenAt": 1798559876.574603,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cq999y8ezkxxo",
+      "provider": "BBC",
+      "title": "Discount retailer Poundstretcher on brink of administration The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+      "status": "pending",
+      "firstSeenAt": 1798559876.6513731,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8176756,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8177207,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.81774,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.81776,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8177798,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.817973,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8180487,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.818416,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.818436,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8184545,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8184736,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/29/google-cyberattack-ai-gemini-models",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8185434,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.818562,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8185804,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798559876.818599,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/29/vatican-photos-papal-puppy-max-pope-leo",
+      "provider": "The Guardian",
+      "title": "Vatican publishes photos of new papal puppy Max",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8186877,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/29/owls-latest-social-media-scandal",
+      "provider": "The Guardian",
+      "title": "How owls became the latest social media scandal: ‘They make people lose their reason’",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8188305,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/29/making-powerful-people-angry",
+      "provider": "The Guardian",
+      "title": "double quotation mark Making powerful people angry",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8188665,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+      "provider": "The Guardian",
+      "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8189013,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/29/skinny-cigarettes-women",
+      "provider": "The Guardian",
+      "title": "‘Ozempic cigarettes’: women are picking up skinny cigs - for the look",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8189464,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+      "provider": "The Guardian",
+      "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8189683,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/29/american-consumers-squeezed",
+      "provider": "The Guardian",
+      "title": "‘Attacked from all sides’: inside the pricing tactics that betray American consumers",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8189895,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/29/80-generation-hope-had-it-all-wealth-health-polly-toynbee",
+      "provider": "The Guardian",
+      "title": "double quotation mark As I turn 80, I despair of my generation. But I have real hope for the next",
+      "status": "pending",
+      "firstSeenAt": 1798559876.8190153,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776",
+      "provider": "ABC News Australia",
+      "title": "Travellers opt for cheaper destinations as 'perfect storm' hits Aussie dollar",
+      "status": "pending",
+      "firstSeenAt": 1798559877.0718708,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/close-call-for-victorian-bushfires/107521584",
+      "provider": "ABC News Australia",
+      "title": "Victoria 'got lucky' in catastrophic conditions with minimal fire damage",
+      "status": "pending",
+      "firstSeenAt": 1798559877.071952,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/sa-fire-day-wrap/107543640",
+      "provider": "ABC News Australia",
+      "title": "'Superhero efforts' from firefighters as SA survives another day of catastrophic danger",
+      "status": "pending",
+      "firstSeenAt": 1798559877.072002,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-30/trump-says-taiwan-is-part-of-china/107544256",
+      "provider": "ABC News Australia",
+      "title": "Taipei alarmed after Trump describes Taiwan as part of China",
+      "status": "pending",
+      "firstSeenAt": 1798559877.0722952,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-30/pope-leo-welcomes-new-puppy-to-the-vatican/107544158",
+      "provider": "ABC News Australia",
+      "title": "Pope Leo welcomes Chow Chow puppy Max to Vatican",
+      "status": "pending",
+      "firstSeenAt": 1798559877.0723443,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/mongolia-appoints-11yo-boy-as-new-spiritual-leader/107544070",
+      "provider": "ABC News Australia",
+      "title": "Mongolia appoints 11yo boy as new spiritual leader",
+      "status": "pending",
+      "firstSeenAt": 1798559877.07246,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/woman-killed-by-falling-tree-branch-at-campsite-gippsland/107544124",
+      "provider": "ABC News Australia",
+      "title": "Woman killed by falling tree branch at Gippsland campsite",
+      "status": "pending",
+      "firstSeenAt": 1798559877.0726013,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/calls-for-change-after-boxing-day-crash-denmark/107543230",
+      "provider": "ABC News Australia",
+      "title": "Fatal crash 'a matter of time' as locals say road safety concerns ignored",
+      "status": "pending",
+      "firstSeenAt": 1798559877.073247,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/video-shows-citizens-arrest-far-north-queensland/107543528",
+      "provider": "ABC News Australia",
+      "title": "Man charged with assault arising from citizen's arrest of alleged shoplifter",
+      "status": "pending",
+      "firstSeenAt": 1798559877.0737305,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
+      "provider": "ABC News Australia",
+      "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
+      "status": "pending",
+      "firstSeenAt": 1798559877.0738454,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802",
+      "provider": "ABC News Australia",
+      "title": "Quick hits: A graceful grab, a shelled sitter and a Green freeze",
+      "status": "pending",
+      "firstSeenAt": 1798559877.0749931,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
