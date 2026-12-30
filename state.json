@@ -171874,9 +171874,441 @@
       "status": "pending",
       "firstSeenAt": 1798651107.7321558,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckz66dxqwvqyo",
+      "provider": "BBC",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "status": "pending",
+      "firstSeenAt": 1798670899.7323449,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9gkkg7pr32no",
+      "provider": "BBC",
+      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base. 4 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798670899.7323883,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm2kkvd35dldo",
+      "provider": "BBC",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds. 5 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798670899.732425,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmwy07x8xn96o",
+      "provider": "BBC",
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience. 3 hrs ago Australia",
+      "status": "pending",
+      "firstSeenAt": 1798670899.7324455,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8g441lqndleo",
+      "provider": "BBC",
+      "title": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court. 2 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798670899.7324655,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm755dweyy73o",
+      "provider": "BBC",
+      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
+      "status": "pending",
+      "firstSeenAt": 1798670899.7325556,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm2dd4wnnnpko",
+      "provider": "BBC",
+      "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation. 4 hrs ago England",
+      "status": "pending",
+      "firstSeenAt": 1798670899.732893,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6q88yz0p2kpo",
+      "provider": "BBC",
+      "title": "Goldie says late mum would be in bits at OBE The Walsall-born musician, who grew up  in Wolverhampton, is honoured for services to the arts.",
+      "status": "pending",
+      "firstSeenAt": 1798670899.7337456,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm9wwjerwq9qo",
+      "provider": "BBC",
+      "title": "The daring flight that saw a plane land on a mountain",
+      "status": "pending",
+      "firstSeenAt": 1798670899.8013916,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqzrrn6kpe4go",
+      "provider": "BBC",
+      "title": "Former pilots awarded $15m from Guernsey company",
+      "status": "pending",
+      "firstSeenAt": 1798670899.801413,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw30gr9rgr2mo",
+      "provider": "BBC",
+      "title": "Why were these five places chosen to put a county on the map?",
+      "status": "pending",
+      "firstSeenAt": 1798670899.801431,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.0882277,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.088258,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/30/how-bad-business-will-gucci-boss-comments-be",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.0884905,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/30/yemens-houthis-attack-saudi-ports-airport-and-power-station",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.088588,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/30/new-year-honours-nick-park-sarah-storey-lando-norris",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.088768,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.0887818,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.0888638,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/30/meta-chief-apologizes-ai-comments",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.088878,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.0888956,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.0889099,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798670900.088924,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/mint-profit-from-making-coins-jumps-to-ten-year-high/107529296",
+      "provider": "ABC News Australia",
+      "title": "Royal Australian Mint's coin-making profit hits 10-year high as demand for coins rises",
+      "status": "pending",
+      "firstSeenAt": 1798670900.776987,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/cuba-vows-not-to-kneel-before-us/107546626",
+      "provider": "ABC News Australia",
+      "title": "Cuba vows not to 'kneel' before US as Trump touts 'good talks'",
+      "status": "pending",
+      "firstSeenAt": 1798670900.777064,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/post-castro-cuba-explainer-communism-liberal-democracy/107540578",
+      "provider": "ABC News Australia",
+      "title": "Why Trump's attack on Cuba won't yield the same results as Venezuela",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7771041,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218",
+      "provider": "ABC News Australia",
+      "title": "Jarman Impey lived life in the fast lane but was not reckless, friend says",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7771306,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/jesuit-social-services-helpline/107158608",
+      "provider": "ABC News Australia",
+      "title": "Child abuse victim-survivors 'appalled' after religious group granted $6m",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7771711,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/2026-abc-photographs-of-the-year-/107357098",
+      "provider": "ABC News Australia",
+      "title": "The photographs that captured Australia in 2026",
+      "status": "pending",
+      "firstSeenAt": 1798670900.777209,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/new-years-eve-weather-first-day-of-2027-forecast/107542244",
+      "provider": "ABC News Australia",
+      "title": "What will the weather be like on New Year's Eve in your capital city?",
+      "status": "pending",
+      "firstSeenAt": 1798670900.777277,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766",
+      "provider": "ABC News Australia",
+      "title": "Consumers urged to check credit scores after Equifax breach",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7773159,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/tribal-warrior-smoking-ceremony-first-event-sydney-new-years-eve/107533184",
+      "provider": "ABC News Australia",
+      "title": "The Aboriginal fleet at the heart of Sydney's NYE celebrations",
+      "status": "pending",
+      "firstSeenAt": 1798670900.777426,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884",
+      "provider": "ABC News Australia",
+      "title": "Iran's winter of rolling shutdowns leaves many with 'no hope'",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7774773,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392",
+      "provider": "ABC News Australia",
+      "title": "Cubans in Australia experiencing anger and hope over US strikes",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7775147,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/old-school-shops-hold-stories-of-bathurst-post-war-migration/107523944",
+      "provider": "ABC News Australia",
+      "title": "Shopkeeper in tears after being shown 50 pages of customer compliments",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7775564,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/december-31-news-quiz/107501198",
+      "provider": "ABC News Australia",
+      "title": "It's our five-round mega news quiz on the big moments of 2026",
+      "status": "pending",
+      "firstSeenAt": 1798670900.777626,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/how-to-learn-to-invest-and-sort-your-super-in-2027/107533858",
+      "provider": "ABC News Australia",
+      "title": "Is property investing dead? Your 2027 investing questions answered",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7777288,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/five-works-to-see-jim-henson-goma/107416248",
+      "provider": "ABC News Australia",
+      "title": "What to see at Make, Believe, Magic: The Worlds of The Jim Henson Company",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7777538,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860",
+      "provider": "ABC News Australia",
+      "title": "Fast-finishing Lynx ends WNBL losing run against Venom",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7781053,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752",
+      "provider": "ABC News Australia",
+      "title": "Black Caps claim they have 'a lot of gas' as they chase rare series win",
+      "status": "pending",
+      "firstSeenAt": 1798670900.778135,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/2026-pictures-stories-perth-western-australia-abc-news/107464290",
+      "provider": "ABC News Australia",
+      "title": "Stunning pictures reveal a year of triumph and tragedy in Western Australia",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7781637,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/beware-lethal-danger-of-tasmanian-poppy/107546262",
+      "provider": "ABC News Australia",
+      "title": "Beware lethal danger of Tasmanian poppy, new campaign warns",
+      "status": "pending",
+      "firstSeenAt": 1798670900.778193,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/nt-remote-residents-appeal-for-relief-over-severe-food-stress/107545202",
+      "provider": "ABC News Australia",
+      "title": "Remote communities still under severe cost-of-living stress despite subsidies",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7782218,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-01-03/sydneys-banh-mi-obsession-bakeries-go-viral-on-social-media/105884842",
+      "provider": "ABC News Australia",
+      "title": "'Bánh mì lover': Vietnamese bakeries go viral on social media",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7782748,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-09-18/big-cars-linked-to-pedestrian-deaths/107053810",
+      "provider": "ABC News Australia",
+      "title": "Researchers who analysed 10,000 crashes say car size does matter",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7783132,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-08-30/marathon-mental-health-running-addiction-pain-brain-/107085016",
+      "provider": "ABC News Australia",
+      "title": "What happens to your brain when you run a marathon?",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7783892,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/triathlete-diagnosis-inspires-phd/107460284",
+      "provider": "ABC News Australia",
+      "title": "Athlete's diagnosis prompts study on 'heartbreaking' under-fuelling condition",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7784276,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/bbl-sydney-thunder-perth-scorcher-tanveer-sangha-catch/107546716",
+      "provider": "ABC News Australia",
+      "title": "Thunder pulls off breathtaking catch in massive BBL win over Scorchers",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7784653,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/pat-cummins-confident-in-australia-after-boxing-day-test/107546310",
+      "provider": "ABC News Australia",
+      "title": "Captain Cummins says MCG Test ended with best two days of the series",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7785404,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/lindsey-clancy-jury-tv-pink-judge/107546666",
+      "provider": "ABC News Australia",
+      "title": "Judge rejects push to stop Lindsay Clancy jurors watching TV",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7786603,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/vic-taskforce-hawk-drug-arrests-construction/107546724",
+      "provider": "ABC News Australia",
+      "title": "Charges laid over alleged drug trafficking in construction sector",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7786984,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/2026-was-the-year-we-realised-how-fragile-the-economy-is/107533494",
+      "provider": "ABC News Australia",
+      "title": "2026 was the year we realised how fragile the economy is",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7788458,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/flydubai-pilot-uae-israel-to-go-on-trial/107546628",
+      "provider": "ABC News Australia",
+      "title": "Flydubai co-pilot to stand trial over alleged plot to attack Israel",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7789214,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/cape-otway-lighthouse-renovation-oldest-light-station/107507604",
+      "provider": "ABC News Australia",
+      "title": "After 178 years, oldest lighthouse on Australian mainland gets restoration",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7789557,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/adelaide-united-and-the-sacking-of-airton-andrioli/107544708",
+      "provider": "ABC News Australia",
+      "title": "To sack or not to sack? United and the 'Josh Fraser effect'",
+      "status": "pending",
+      "firstSeenAt": 1798670900.7790492,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 7,
+  "section_index": 8,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
