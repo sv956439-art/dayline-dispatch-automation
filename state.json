@@ -173514,9 +173514,353 @@
       "status": "pending",
       "firstSeenAt": 1798740473.6978784,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6d99l5721g3o",
+      "provider": "BBC",
+      "title": "Trump says US working to get stranded Americans out of Cuba The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this. 2 hrs ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798759695.8825831,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxr556j571y1o",
+      "provider": "BBC",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "status": "pending",
+      "firstSeenAt": 1798759695.8831606,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmrllk63201no",
+      "provider": "BBC",
+      "title": "The men's footballers who could be on the move in January BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "status": "pending",
+      "firstSeenAt": 1798759695.8834908,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ckm225d7mn31o",
+      "provider": "BBC",
+      "title": "Everton to open talks with Espanyol striker Fernandez",
+      "status": "pending",
+      "firstSeenAt": 1798759695.8835163,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr1eegddg6ewo",
+      "provider": "BBC",
+      "title": "Household energy bills forecast to fall in spring - but by just 1% Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "status": "pending",
+      "firstSeenAt": 1798759695.9428802,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798759696.0679312,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798759696.0679462,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798759696.0679595,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2027/jan/01/australian-military-were-authorised-to-shoot-down-hijacked-planes-at-2006-commonwealth-games-cabinet-papers-reveal",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798759696.0680983,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798759696.0683692,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798759696.06838,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798759696.068445,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/31/trumps-signs-aviation-safety-legislation",
+      "provider": "The Guardian",
+      "title": "Trump signs aviation safety legislation spurred by deadly 2025 midair collision in Washington DC",
+      "status": "pending",
+      "firstSeenAt": 1798759696.068623,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/31/ann-lawani-nurse-released-immigration-detention",
+      "provider": "The Guardian",
+      "title": "Beloved nurse and professor released after spending three months in ICE custody",
+      "status": "pending",
+      "firstSeenAt": 1798759696.0686603,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/new-year-new-ai-social-media-wage-laws-in-force/107371486",
+      "provider": "ABC News Australia",
+      "title": "UK's 'generational' smoking ban amid a raft of new rules to ring in 2027",
+      "status": "pending",
+      "firstSeenAt": 1798759696.458912,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/how-the-world-welcomed-2027/107548846",
+      "provider": "ABC News Australia",
+      "title": "The world welcomes in 2027 with fireworks and celebrations",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4589698,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/cubans-in-havana-and-little-havana-react-to-us-strike/107547042",
+      "provider": "ABC News Australia",
+      "title": "'I've never been able to buy a toy': Cuban mother despairs for kids' future",
+      "status": "pending",
+      "firstSeenAt": 1798759696.459009,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/new-year-alternative-calendars-thailand-2570-ethiopia-2019/107548276",
+      "provider": "ABC News Australia",
+      "title": "Welcome to the year 2570! Or is it 2019?",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4590693,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/base-jumper-alters-will-with-video-day-before-he-died/107545140",
+      "provider": "ABC News Australia",
+      "title": "Base jumper who suffered catastrophic injuries used video to change will",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4591088,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/gadi-eisenkot-faces-first-test-in-anti-arab-protests/107540758",
+      "provider": "ABC News Australia",
+      "title": "Eisenkot faces first test as anti-Arab protests grip Israel",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4591377,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/russia-ukraine-truce-accusations-pows-new-year/107549294",
+      "provider": "ABC News Australia",
+      "title": "Ukraine says three people killed during new year truce with Russia",
+      "status": "pending",
+      "firstSeenAt": 1798759696.459168,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/childhood-dementia-among-conditions-causing-kids-to-lose-skills/107545052",
+      "provider": "ABC News Australia",
+      "title": "Experts push for greater awareness around childhood developmental regression",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4591966,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/vic-capital-file-released-michele-scriva/107527032",
+      "provider": "ABC News Australia",
+      "title": "A key figure in Melbourne's early mafia days stabbed a good Samaritan to death",
+      "status": "pending",
+      "firstSeenAt": 1798759696.459225,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490",
+      "provider": "ABC News Australia",
+      "title": "Post-custody program for women aims to tackle 'dirty little secret'",
+      "status": "pending",
+      "firstSeenAt": 1798759696.459264,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/north-stradbroke-island-weather-man-baz-brown-best-job-in-world/107489836",
+      "provider": "ABC News Australia",
+      "title": "Baz's workday in paradise is over by 10am, but he never gets a day off",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4593213,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/in-person-hobbies-social-connections-to-escape-doomscrolling/107523156",
+      "provider": "ABC News Australia",
+      "title": "'Resurgence of interest' in group activities helping to curb phone addiction",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4593642,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/news-quiz-january-1/107546742",
+      "provider": "ABC News Australia",
+      "title": "Friday news quiz: US strikes Cuba, a pull-up record and an 11yo spiritual leader",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4594212,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/why-i-am-not-chasing-self-improvement-this-year/107420512",
+      "provider": "ABC News Australia",
+      "title": "This year, what if I decide not to improve myself?",
+      "status": "pending",
+      "firstSeenAt": 1798759696.459451,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/nt-cabinet-records-1996-clp-mandatory-sentencing/107547134",
+      "provider": "ABC News Australia",
+      "title": "1996 cabinet records show NT grappling with same issues as today",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4597242,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/east-arnhem-nt-yolngu-aboriginal-mental-health-solutions/107537732",
+      "provider": "ABC News Australia",
+      "title": "Woman makes history as first Yolŋu mental health first aid instructor",
+      "status": "pending",
+      "firstSeenAt": 1798759696.45979,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190",
+      "provider": "ABC News Australia",
+      "title": "Spirit overcomes injury to clinch WNBL thriller against Fire",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4598145,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/calls-for-road-safety-reset-after-2026-worst-road-deaths/107545490",
+      "provider": "ABC News Australia",
+      "title": "After grim 2026, SA road safety advocates call for strategy rethink",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4598384,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/perth-live-music-challenges-venue-closures-ai-threat/107426536",
+      "provider": "ABC News Australia",
+      "title": "Musicians lament 'obscenely unfair' AI training amid venue closures",
+      "status": "pending",
+      "firstSeenAt": 1798759696.459972,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990",
+      "provider": "ABC News Australia",
+      "title": "Iran 'ready for war' as Trump weighs fresh military action",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4600117,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/mandatory-e-tagging-for-sheep-and-goats-in-australia-from-jan-1/107542692",
+      "provider": "ABC News Australia",
+      "title": "E-tagging for sheep and goats among changes in agriculture in 2027",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4601018,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/queensland-rob-borbidge-cabinet-documents-1996/107533388",
+      "provider": "ABC News Australia",
+      "title": "What these unsealed 1996 documents reveal about Queensland",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4601781,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886",
+      "provider": "ABC News Australia",
+      "title": "The youth podcast where interviewees range from sports stars to police",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4602656,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/queensland-severe-weather-warnings-across-state-new-years-day/107547120",
+      "provider": "ABC News Australia",
+      "title": "Cooler change on the way for south-east Queensland",
+      "status": "pending",
+      "firstSeenAt": 1798759696.460306,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/new-years-eve-police-victoria-arrests/107549054",
+      "provider": "ABC News Australia",
+      "title": "Police generally happy with Victorian New Year's Eve revellers",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4603317,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
+      "provider": "ABC News Australia",
+      "title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
+      "status": "pending",
+      "firstSeenAt": 1798759696.46036,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/tas-south-west-wilderness-fires-update/107546932",
+      "provider": "ABC News Australia",
+      "title": "Bushfire burning near Tasmanian hike contained, track to reopen",
+      "status": "pending",
+      "firstSeenAt": 1798759696.460388,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
+      "provider": "ABC News Australia",
+      "title": "Taipans coach launches expletive-laden tirade at NBL referee",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4604993,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
+      "provider": "ABC News Australia",
+      "title": "Former number one starting quest for career grand slam in Brisbane",
+      "status": "pending",
+      "firstSeenAt": 1798759696.4605286,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 2,
+  "section_index": 3,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
