@@ -172306,9 +172306,369 @@
       "status": "pending",
       "firstSeenAt": 1798670900.7790492,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm933gg8dwl2o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2722855,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c9vgg16xdmm1o",
+      "provider": "BBC",
+      "title": "The 'quiet' Indian films that made a mark in 2026 Indian cinema saw many smaller films win over audiences in unexpected ways this year. 4 hrs ago India",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2723348,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqx22g7npx1go",
+      "provider": "BBC",
+      "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s. 3 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2723658,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck8ddgprq20mo",
+      "provider": "BBC",
+      "title": "Islamabad tries to go 'cashless' as Pakistan faces digital payment issues This comes even as banks and digital payment providers report service disruptions. 2 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2724156,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20260731-the-tiny-spanish-village-where-darkness-will-fall-twice",
+      "provider": "BBC",
+      "title": "The tiny Spanish village that will have two sunsets in a single night",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2728434,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c65yy5xl4k5qo",
+      "provider": "BBC",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2734725,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cmp331yd7r5lo",
+      "provider": "BBC",
+      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2734976,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/articles/cre33l4leyvyo",
+      "provider": "BBC",
+      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
+      "status": "pending",
+      "firstSeenAt": 1798686501.273542,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/credqd1jz2lxo",
+      "provider": "BBC",
+      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2736857,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c8933pzyr930o",
+      "provider": "BBC",
+      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+      "status": "pending",
+      "firstSeenAt": 1798686501.2737093,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm366w6x3pr7o",
+      "provider": "BBC",
+      "title": "Dumfries lorry driver's debut country single delivers chart success",
+      "status": "pending",
+      "firstSeenAt": 1798686501.273733,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck5y1z1rz134o",
+      "provider": "BBC",
+      "title": "Animal stories you may have missed in 2026 We pick an animal story from each month in 2026 across the south of England.",
+      "status": "pending",
+      "firstSeenAt": 1798686501.342175,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmkgg8g8e720o",
+      "provider": "BBC",
+      "title": "Butterfly numbers booming in an 'unlikely spot'",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3422046,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqp88vz4nmp2o",
+      "provider": "BBC",
+      "title": "Pine martens spotted in Glasgow as species recovers from near extinction",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3422506,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmkggw51egl3o",
+      "provider": "BBC",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3424568,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm7005z1ewrxo",
+      "provider": "BBC",
+      "title": "Storm Eric snow warning for parts of West Midlands",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3424811,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwdd8dyy6861o",
+      "provider": "BBC",
+      "title": "21 hrs ago What is the state of wildlife and nature in the West? The West has enjoyed a number of success stories this year, including the reintroduction of beavers. 21 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3427243,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c83vgq929yk6o",
+      "provider": "BBC",
+      "title": "21 hrs ago Treasured bothies threatened by 'mindless damage' Bothies are a treasured part of the fells, but vandalism threatens their future, a charity warns. 21 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3427644,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxnvvqv52007o",
+      "provider": "BBC",
+      "title": "2 days ago Donkey stuck up to his shoulders in mud rescued Norris the donkey was rescued from the muck heap by Wiltshire Fire and Rescue Service. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3427992,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm1dd7yp5y1lo",
+      "provider": "BBC",
+      "title": "2 days ago Spectacular wildlife encounters in changing seas Rupert Kirkwood said seeing marine creatures throughout the year has been thrilling. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.342827,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm9q89g7j358o",
+      "provider": "BBC",
+      "title": "2 days ago Wildlife shelter to honour farmer The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3428538,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxlyy2lz94q5o",
+      "provider": "BBC",
+      "title": "2 days ago Beach clean finds ships' litter from 13 countries Volunteers fill three bulk bags with plastic bottles during a litter pick on Chesil Beach. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3428807,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqvg27k98gl4o",
+      "provider": "BBC",
+      "title": "2 days ago The weird and wonderful animal stories of 2026 The 2026 headlines from the region featuring thirsty ducklings, playful orcas and thieving cats. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.342908,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckp80g04jnzeo",
+      "provider": "BBC",
+      "title": "2 days ago Walking group keeps town active for 25 years The Wivey Walkers group is celebrating 25 years of keeping the town on Exmoor active. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798686501.3429346,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4726481,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/31/ute-driver-charged-murder-alleged-hit-and-run-killed-motorcyclist-greta-nsw-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.472672,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4729533,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/law/2026/dec/31/millions-of-workers-to-gain-stronger-unfair-dismissal-rights-from-friday",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4732237,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/30/black-and-asian-women-ivf-study",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4732466,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/jeffrey-epstein-report-new-mexico-ranch",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4733653,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/30/california-social-media-law-meta-google-tiktok",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4733875,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4734092,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798686501.4734507,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/impact-woolworths-cyber-attack-1-billion-dollars/107547270",
+      "provider": "ABC News Australia",
+      "title": "Woolworths reveals $1 billion cost of cyber attack",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8028255,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/jeffrey-epstein-report-shows-law-enforcement-failures-new-mexico/107547176",
+      "provider": "ABC News Australia",
+      "title": "Epstein report exposes 'societal failures' for not investigating abuse",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8031647,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+      "provider": "ABC News Australia",
+      "title": "Revellers flock to secure prime New Year's Eve fireworks spots",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8032794,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514",
+      "provider": "ABC News Australia",
+      "title": "Kiwis brush off online ball-tampering accusations as a 'low five'",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8033912,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
+      "provider": "ABC News Australia",
+      "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8034666,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/gucci-leaked-comments-fallout-explained/107547082",
+      "provider": "ABC News Australia",
+      "title": "How an internal meeting about Gucci's 'tough time' made things much worse",
+      "status": "pending",
+      "firstSeenAt": 1798686501.803567,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/nt-katherine-crime-spree-stolen-vehicles/107544994",
+      "provider": "ABC News Australia",
+      "title": "Man moving to Top End has car and possessions stolen, destroyed",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8037617,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/rideshare-driver-court-sexual-assault-canberra/107547168",
+      "provider": "ABC News Australia",
+      "title": "Uber driver charged with sexually assaulting customer",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8045442,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944",
+      "provider": "ABC News Australia",
+      "title": "Stolen SUV crashes into NSW home with mother and children inside",
+      "status": "pending",
+      "firstSeenAt": 1798686501.805331,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/hong-kong-s-largest-ever-drone-show-lights-up-night-sky/107547014",
+      "provider": "ABC News Australia",
+      "title": "Hong Kong's largest-ever drone show lights up night sky",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8053858,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/latoya-fulupualasi-tonuia-identified-as-girl-killed-by-jet-ski/107546824",
+      "provider": "ABC News Australia",
+      "title": "Teenager killed in jet ski incident was visiting from tiny Pacific nation",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8054223,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/social-media-food-trends-2026/107524230",
+      "provider": "ABC News Australia",
+      "title": "Unpacking the social media food trends of 2026",
+      "status": "pending",
+      "firstSeenAt": 1798686501.8055263,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 8,
+  "section_index": 0,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
