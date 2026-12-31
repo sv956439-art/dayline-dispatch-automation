@@ -172666,9 +172666,417 @@
       "status": "pending",
       "firstSeenAt": 1798686501.8055263,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwlyy8dexke3o",
+      "provider": "BBC",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4502845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crvgg8qxqn5wo",
+      "provider": "BBC",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help Following the US airstrikes on Cuba, people on the island worry about what may lie in store. 2 hrs ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4503057,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr622xg3x9z9o",
+      "provider": "BBC",
+      "title": "Trump signs legislation to ban Chinese cars from US market The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs. 3 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4503343,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c39ww88kpjpro",
+      "provider": "BBC",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited. 26 mins ago",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4503715,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20251230-the-best-way-to-drink-champagne-according-to-science",
+      "provider": "BBC",
+      "title": "How to make your glass of champagne taste better From the best way to hold your glass while pouring, to choosing the right glass shape and when to drink it – this is how science says you can get the most from your sparkling wine.",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4504132,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw0kkx3gdgz4o",
+      "provider": "BBC",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city. 16 mins ago Africa",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4506297,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/ckreejrzrrnzo",
+      "provider": "BBC",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months. 3 hrs ago Football",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4506454,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxg55q0zp831o",
+      "provider": "BBC",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25 The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says. 4 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4506612,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crpddzjznj4yo",
+      "provider": "BBC",
+      "title": "Former Liberia vice-president ordered back to prison over drug charges Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4509647,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cjzxx150rrpwo",
+      "provider": "BBC",
+      "title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4512715,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c3zxvvp4jvpzo",
+      "provider": "BBC",
+      "title": "How UK's best place to live is reaping the rewards Stefan Gurney says footfall in Norwich is up and retail vacancies are down.",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4513533,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmj4rr7gvr54o",
+      "provider": "BBC",
+      "title": "The National Year of Reading has been 'phenomenal'",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4513817,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwddd7l337pqo",
+      "provider": "BBC",
+      "title": "Can the food we eat boost our mood? There is a deep connection between our mind and our gut - so could the right foods boost our mental health? 9 hrs ago Health",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4924772,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6lyy4qlpq10o",
+      "provider": "BBC",
+      "title": "The dogs that survived a house of 'horror' and found loving homes Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry. 11 hrs ago South Yorkshire",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4924955,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwz0kze7zxjmo",
+      "provider": "BBC",
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on Questions are being raised about Britain's energy security and the system's increasing cost. 11 hrs ago BBC InDepth",
+      "status": "pending",
+      "firstSeenAt": 1798713552.492512,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5vggwgzr2v1o",
+      "provider": "BBC",
+      "title": "2 Ex-pilot calls for apology after $15m judgement",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4926476,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cx4gg2mj93lvo",
+      "provider": "BBC",
+      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\". 11 hrs ago Football",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4927452,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c8dxxnqx9d0xo",
+      "provider": "BBC",
+      "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication? 11 hrs ago Dundee",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4927604,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/articles/c6jee25lejkwo",
+      "provider": "BBC",
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026? What better way to bring in 2027 than by testing your knowledge on all things sport in 2026? 2 hrs ago Sport Quizzes",
+      "status": "pending",
+      "firstSeenAt": 1798713552.4927971,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/30-years-anc-domination-south-african-politics-fading",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7533522,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/minority-arabs-flee-niger-ahead-of-expulsion-order",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.753379,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7535217,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.753535,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.753596,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7536678,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/greece-cabinet-ministers-barred-trial-predator-spyware-surveillance",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7536802,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/trump-iran-us-president-timeline",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7537413,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/people-dead-in-kashmir-avalanche-gg-sheikh-heaviest-snowfall-in-decades",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7538161,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/money/2026/dec/31/households-warned-energy-bills-will-not-drop-much-in-april-over-cost-of-grid-upgrades",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7538893,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/business/2026/dec/31/canned-cocktail-tins-premixed-drinks-sales-leap-2026",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7539012,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/31/storm-eric-yellow-weather-warning-snow-cold-health-alert-england-met-office",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.753913,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/31/scientists-taking-ingenious-steps-in-search-for-aliens",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.753925,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/31/wildcats-breed-in-english-countryside-for-first-time-in-more-than-a-century",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7539365,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2026/dec/31/obama-cuba-negotiator-ricardo-zuniga-trump-airstrikes-escalation",
+      "provider": "The Guardian",
+      "title": "Obama’s Cuba negotiator Ricardo Zúñiga on Trump’s airstrikes: ‘It’s a recipe for unintended escalation’",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7541273,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-cuba-iran-war-disaster-2027-democrats",
+      "provider": "The Guardian",
+      "title": "double quotation mark Democrats must bring Trump to heel before he sinks the world deeper into the quagmire of his wars",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7541804,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/audio/2026/dec/31/is-it-all-going-to-get-worse-for-trump-2027-predictions-podcast",
+      "provider": "The Guardian",
+      "title": "Is it all going to get worse for Trump? 2027 predictions – podcast",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7541952,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/society/2026/dec/31/police-issue-warning-as-viral-mog-battles-descend-on-britains-high-streets",
+      "provider": "The Guardian",
+      "title": "Police issue warning as viral ‘mog battles’ descend on Britain’s high streets",
+      "status": "pending",
+      "firstSeenAt": 1798713552.754214,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/tv-and-radio/2026/dec/31/the-day-review-paramount-minnie-driver",
+      "provider": "The Guardian",
+      "title": "The Day review – Minnie Driver’s heist thriller is utterly mesmerising … and will leave you agog",
+      "status": "pending",
+      "firstSeenAt": 1798713552.7542286,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/anthony-albanese-urges-australians-to-face-new-year-united/107547796",
+      "provider": "ABC News Australia",
+      "title": "Prime minister urges Australians to face 2027 challenges 'united'",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0468292,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/trump-signs-law-banning-chinese-cars-until-2042/107548260",
+      "provider": "ABC News Australia",
+      "title": "US bans Chinese cars until at least 2042",
+      "status": "pending",
+      "firstSeenAt": 1798713553.046864,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210",
+      "provider": "ABC News Australia",
+      "title": "CommSec customers have passport details stolen in third-party hack",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0468972,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572",
+      "provider": "ABC News Australia",
+      "title": "At least 60 people feared buried under avalanche in Indian Kashmir valley",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0469751,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/vietnamese-restaurant-founder-phan-quang-dinh-remembered/107547462",
+      "provider": "ABC News Australia",
+      "title": "Tributes for revered restaurateur who gave SA a taste of Vietnam",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0470643,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836",
+      "provider": "ABC News Australia",
+      "title": "Aussie coach addresses Smith's retirement speculation",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0470946,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/vic-half-price-public-transport-pass-purchases/107547318",
+      "provider": "ABC News Australia",
+      "title": "End of half-price fares drives 18,000 Victorians to purchase annual myki",
+      "status": "pending",
+      "firstSeenAt": 1798713553.047192,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/us-rapper-future-accused-of-raping-ex-girlfriend/107548552",
+      "provider": "ABC News Australia",
+      "title": "US rapper Future accused of raping ex-girlfriend",
+      "status": "pending",
+      "firstSeenAt": 1798713553.047293,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/shepparton-push-to-immortalise-hometown-hero-jarman-impey/107547172",
+      "provider": "ABC News Australia",
+      "title": "Shepparton's push to immortalise hometown hero Jarman Impey",
+      "status": "pending",
+      "firstSeenAt": 1798713553.047339,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844",
+      "provider": "ABC News Australia",
+      "title": "Melbourne to Hobart yacht race decided by just 59 seconds",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0479593,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/tassal-florfenicol-use-bruny-island-great-taylors-bay/107546928",
+      "provider": "ABC News Australia",
+      "title": "Salmon company Tassal to start using antibiotic florfenicol in Tasmania",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0479906,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/alice-springs-man-arrested-over-alleged-axe-attack/107547834",
+      "provider": "ABC News Australia",
+      "title": "Man arrested over alleged tomahawk attack in Alice Springs",
+      "status": "pending",
+      "firstSeenAt": 1798713553.048376,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2026-12-31/sydney-hobart-2026-bci-origami-overall-winners-trophy/107546930",
+      "provider": "ABC News Australia",
+      "title": "BCI Origami crew presented with Sydney Hobart trophy after 'race for everyone'",
+      "status": "pending",
+      "firstSeenAt": 1798713553.0489962,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 0,
+  "section_index": 1,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
