@@ -173858,9 +173858,249 @@
       "status": "pending",
       "firstSeenAt": 1798759696.4605286,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw0778394981o",
+      "provider": "BBC",
+      "title": "At least 60 dead after avalanche buries Kashmir village The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said. 2 hrs ago India",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6254117,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw622g1xkmn2o",
+      "provider": "BBC",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations Southern California is bracing for continued excessive rainfall, high winds, and potential flooding. 1 hr ago US & Canada",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6255167,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmwyynz2qyvlo",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6259081,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5wyy0elmz9yo",
+      "provider": "BBC",
+      "title": "Child killer Mary Bell has died Bell killed Martin Brown, four, and Brian Howe, three, in Newcastle upon Tyne in 1968. 6 hrs ago Tyne",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6259668,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260612-erectile-dysfunction-and-longevity-why-the-penis-is-a-bellwether-of-mens-health",
+      "provider": "BBC",
+      "title": "What the penis can reveal about a man's health Erectile dysfunction can be an early warning of heart attack, stroke, diabetes and dementia.",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6262896,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260501-nature-vs-nurture-how-much-of-our-personalities-are-determined-at-birth",
+      "provider": "BBC",
+      "title": "How much of our personalities are fixed at birth? Research is revealing surprising new insights about how much our genes do – and don't – make us who we are.",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6263378,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwj33n44y14zo",
+      "provider": "BBC",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6265676,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmlyy8yv9z7yo",
+      "provider": "BBC",
+      "title": "Energy bills rise for millions as new price cap kicks in Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6266687,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cxlyyqglyr4jo",
+      "provider": "BBC",
+      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
+      "status": "pending",
+      "firstSeenAt": 1798775690.6272624,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c920x27re746o",
+      "provider": "BBC",
+      "title": "New video games and industry trends to watch in 2027 Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch. 2 days ago Newsbeat",
+      "status": "pending",
+      "firstSeenAt": 1798775690.714327,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwm22j2128qzo",
+      "provider": "BBC",
+      "title": "2 days ago Concerns over data centre's electricity and water use The project involves demolishing office buildings at Thames Valley Park in Earley. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798775690.7149894,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx281yl5pxlo",
+      "provider": "BBC",
+      "title": "2 days ago The Anti-Clickbait Society fighting 'terrible news' Its creator says the group started because he was fed up with news with a \"vague headline with no good caption\". 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798775690.7150195,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cx30e56zy4dyo",
+      "provider": "BBC",
+      "title": "2 days ago Heat-seeking drone helps detect battery fires A recycling centre boss says the technology is a \"godsend\" for keeping his yard safe 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798775690.7150476,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798775690.8567204,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798775690.8569846,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798775690.8570082,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798775690.8575091,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798775690.857533,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798775690.8576546,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/ukraine-war-briefing-russia-made-almost-no-battlefield-advances-in-2026-isw-analysis",
+      "provider": "The Guardian",
+      "title": "Ukraine war briefing: Russia made almost no battlefield advances in 2026, analysis shows",
+      "status": "pending",
+      "firstSeenAt": 1798775690.8578486,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/books/2026/dec/31/why-book-lovers-leaving-goodreads-storygraph-fable",
+      "provider": "The Guardian",
+      "title": "‘Big corporations suck the joy out of reading’: why book lovers are leaving Goodreads",
+      "status": "pending",
+      "firstSeenAt": 1798775690.8580375,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
+      "provider": "ABC News Australia",
+      "title": "Victorian authorities to investigate Jarman Impey's death on Murray River",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1547132,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/sa-new-years-eve-police-arrests/107549402",
+      "provider": "ABC News Australia",
+      "title": "Medical episode delayed midnight fireworks, police say",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1548638,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/first-baby-of-new-year-canberra-born-just-after-midnight-2027/107549344",
+      "provider": "ABC News Australia",
+      "title": "Nazareth is Canberra's first baby of 2027",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1549027,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644",
+      "provider": "ABC News Australia",
+      "title": "Woman accused of defrauding man of $1.1m over six years",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1549733,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/motorcyclist-allegedly-passes-police-car-at-double-speed-limit/107549612",
+      "provider": "ABC News Australia",
+      "title": "'Bloody idiot' motorcyclist allegedly overtakes police at double the speed limit",
+      "status": "pending",
+      "firstSeenAt": 1798775691.155029,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360",
+      "provider": "ABC News Australia",
+      "title": "Police renew plea for information over suspected 1990 gay hate murder",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1551852,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/liberty-bell-bay-manganese-ore-stockpile-sale/107549834",
+      "provider": "ABC News Australia",
+      "title": "Taxpayers set to lose millions through ore stockpile sale",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1561718,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/first-nations-seasons-limestone-coast-seaweed-change/107522876",
+      "provider": "ABC News Australia",
+      "title": "Secrets of seasonal shifts revealed using AI – Aboriginal intelligence",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1562147,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/thommos-community-garden-helps-foodbank/107529924",
+      "provider": "ABC News Australia",
+      "title": "Volunteers love helping others as community garden produces $75k of food",
+      "status": "pending",
+      "firstSeenAt": 1798775691.1569316,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 3,
+  "section_index": 4,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
