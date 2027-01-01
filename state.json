@@ -174482,9 +174482,417 @@
       "status": "pending",
       "firstSeenAt": 1798804592.4541209,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c94ggked2rzjo",
+      "provider": "BBC",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use. 59 mins ago Latin America",
+      "status": "pending",
+      "firstSeenAt": 1798831069.4984822,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmx22q790zl6o",
+      "provider": "BBC",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days Local people were left to search for survivors on their own as mobile networks were down and roads blocked. 2 hrs ago India",
+      "status": "pending",
+      "firstSeenAt": 1798831069.498514,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmy44k8v3pk1o",
+      "provider": "BBC",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives. 4 hrs ago World",
+      "status": "pending",
+      "firstSeenAt": 1798831069.4985409,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckq6692g1yg4o",
+      "provider": "BBC",
+      "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening. 5 hrs ago Europe",
+      "status": "pending",
+      "firstSeenAt": 1798831069.498599,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/travel/article/20261221-romes-unique-death-defying-new-years-tradition",
+      "provider": "BBC",
+      "title": "Rome's unique, death-defying New Year's tradition Every 1 January at 12:00, men throw themselves off a bridge and plunge into the frigid Tiber River below, in a custom meant to symbolise leaving the previous year behind.",
+      "status": "pending",
+      "firstSeenAt": 1798831069.498624,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck3008qlzrg3o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.498962,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c6geenzn487zo",
+      "provider": "BBC",
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "status": "pending",
+      "firstSeenAt": 1798831069.499924,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/cqz00drllv9ro",
+      "provider": "BBC",
+      "title": "Patterson-White can handle decider - Atkinson",
+      "status": "pending",
+      "firstSeenAt": 1798831069.4999444,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckpdd4v6xzx8o",
+      "provider": "BBC",
+      "title": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73 His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5001173,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cx8ddje5lnmro",
+      "provider": "BBC",
+      "title": "Blacksmith makes weapons for Hollywood horror film",
+      "status": "pending",
+      "firstSeenAt": 1798831069.500154,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm2dd492relzo",
+      "provider": "BBC",
+      "title": "London stars recognised in New Year Honours West End star and soap actress Sharon D Clarke is among the many Londoners honoured by King Charles. 1 day ago London",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5660388,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c64gn1wl594vo",
+      "provider": "BBC",
+      "title": "10 hrs ago How the Bailgate Papestry 'moved people to tears' Papestry Artist Matthew Wright describes bailgate artwork that was displayed in Usher Gallery 10 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5668414,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqy7rmn8yl4po",
+      "provider": "BBC",
+      "title": "11 hrs ago Man says unexpected reunion with father opened door to new family Oliver Archer shares what life has been like since meeting his dad by chance at a  Ladbroke Grove corner shop last year. 11 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.566866,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cmly7dg41yl5o",
+      "provider": "BBC",
+      "title": "11 hrs ago How a drunk neighbour inspired a 90s Chumbawamba hit How the Chumbawamba song Tubthumping, released 30 years ago this year, became a timeless anthem. 11 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5668907,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cr866jy8vvxqo",
+      "provider": "BBC",
+      "title": "12 hrs ago Store plan for rare books kept in college staircase The rare books have been stored at the top of a spiral staircase at Oxford's Brasenose College. 12 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5669148,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cm0jjwzq0dleo",
+      "provider": "BBC",
+      "title": "12 hrs ago Hull's cultural revolution, 10 years on A decade after becoming UK City of Culture, how has Hull built on its moment in the spotlight? 12 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5669389,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwm23q20v575o",
+      "provider": "BBC",
+      "title": "13 hrs ago What is next for Beds, Herts and Bucks politics in 2027? Our political reporters take a look at what the big stories could be in politics this year. 13 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.566962,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw7vv5q3qg9lo",
+      "provider": "BBC",
+      "title": "13 hrs ago A lost industry and passion knitted together on an island Ulster University students are helping to showcase Rathlin wool as \"agricultural waste\" from the island is used in their work. 13 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5669858,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9q835d8np2o",
+      "provider": "BBC",
+      "title": "2 days ago Artist sketches abbey dig beneath chalk giant The sketches show the people behind the hard work and the exciting moments of discovery at the dig. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.567073,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5rmm2vxw3y1o",
+      "provider": "BBC",
+      "title": "2 days ago The 99-year-old man with no plans to stop dancing Ron Smith, who has been dancing for 83 years, still takes to the dance floor for two hours every week. 2 days ago",
+      "status": "pending",
+      "firstSeenAt": 1798831069.5671115,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/lifeandstyle/2027/jan/01/new-year-london-message-of-togetherness-david-attenborough-pope-leo-uae-fireworks",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.826921,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8269427,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/crans-montana-fire-anniversary-switzerland",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8272371,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.827255,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8273454,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2027/jan/01/reform-uk-rapidly-increases-online-ads-and-goes-on-hiring-spree-after-72m-donation",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8275566,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8275752,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2027/jan/01/bedfordshire-police-christmas-cards-prompt-wanted-suspects-to-hand-themselves-in",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8275955,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2027/jan/01/nigel-farage-marries-laure-ferrari-george-cottrell-best-man",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8276136,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2027/jan/01/aslef-members-vote-pay-rise-gwr-train-drivers-sunday-working",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8276308,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8276815,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8277063,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8277256,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/trump-anti-communist-law-reaction",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.827744,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8277633,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/russia-dmitry-glukhovsky-registration-ukraine-war",
+      "provider": "The Guardian",
+      "title": "Love, death and money: exiled novelist explores impact of Ukraine war on Russian society",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8278387,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/tan-qindong-death-chinese-doctor-outpouring-sadness-china",
+      "provider": "The Guardian",
+      "title": "Death of doctor jailed by China for criticising traditional medicine sparks grief and anger",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8278618,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/its-history-repeating-donald-trump-is-not-the-first-us-president-to-want-to-control-cuba",
+      "provider": "The Guardian",
+      "title": "‘It’s history repeating’: Donald Trump is not the first US president to want to control Cuba",
+      "status": "pending",
+      "firstSeenAt": 1798831069.827933,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+      "provider": "The Guardian",
+      "title": "double quotation mark Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8279989,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/picture/2027/jan/01/martin-rowson-on-new-year-2027-geopolitical-shocks-domestic-crises-cartoon",
+      "provider": "The Guardian",
+      "title": "Martin Rowson on new year 2027 – cartoon",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8280504,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/lawmakers-prosecute-defend-trump-administration",
+      "provider": "The Guardian",
+      "title": "The nine US lawmakers who will prosecute and defend the Trump administration in 2027",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8280709,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+      "provider": "The Guardian",
+      "title": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+      "status": "pending",
+      "firstSeenAt": 1798831069.8281558,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/record-number-australians-seek-mental-health-support/107528846",
+      "provider": "ABC News Australia",
+      "title": "Mental health presentations hit record highs, but complex needs unmet",
+      "status": "pending",
+      "firstSeenAt": 1798831070.2003746,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/series-of-attacks-against-palestinians-raises-safety-fears/107545290",
+      "provider": "ABC News Australia",
+      "title": "Attacks against Palestinians in Israel raise safety fears",
+      "status": "pending",
+      "firstSeenAt": 1798831070.2004461,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/rubio-career-aspiration-of-regime-change/107548574",
+      "provider": "ABC News Australia",
+      "title": "Marco Rubio wanted to take Cuba long before Trump became president",
+      "status": "pending",
+      "firstSeenAt": 1798831070.2005403,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/australians-turn-to-china-to-buy-furniture-direct/107443080",
+      "provider": "ABC News Australia",
+      "title": "'Like pulling teeth': The reality of buying furniture direct from China",
+      "status": "pending",
+      "firstSeenAt": 1798831070.2006297,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/dr-karl-how-things-work-surprises-testing-four-wheel-drives/107500840",
+      "provider": "ABC News Australia",
+      "title": "The TV episode that had Dr Karl down on his knee",
+      "status": "pending",
+      "firstSeenAt": 1798831070.2008476,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/taiwan-president-calls-for-peace-as-china-urges-reunification/107550894",
+      "provider": "ABC News Australia",
+      "title": "Taiwan urges peace as Xi pushes reunification in New Year address",
+      "status": "pending",
+      "firstSeenAt": 1798831070.2009506,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/georgian-folk-musics-unlikely-home-at-footscray-hotel/107497052",
+      "provider": "ABC News Australia",
+      "title": "At a gritty Melbourne pub, Georgian folk music has found an unlikely home",
+      "status": "pending",
+      "firstSeenAt": 1798831070.201066,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/australian-milo-popularity-in-south-east-asia/107453832",
+      "provider": "ABC News Australia",
+      "title": "How did Milo become a household name in South-East Asia?",
+      "status": "pending",
+      "firstSeenAt": 1798831070.20113,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/2027-quiz/107548320",
+      "provider": "ABC News Australia",
+      "title": "World Cup, new films and big birthdays: can you ace our 2027 quiz?",
+      "status": "pending",
+      "firstSeenAt": 1798831070.2011764,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 5,
+  "section_index": 6,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
