@@ -175234,9 +175234,265 @@
       "status": "pending",
       "firstSeenAt": 1798850854.3896222,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9ddqyqg8gwo",
+      "provider": "BBC",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup The performance has stirred controversy because Myanmar's government has been largely shunned for years. 5 hrs ago Asia",
+      "status": "pending",
+      "firstSeenAt": 1798874101.8606188,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/crq8ljw2wx9xo",
+      "provider": "BBC",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet. 5 hrs ago BBC InDepth",
+      "status": "pending",
+      "firstSeenAt": 1798874101.860958,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c674483yey3go",
+      "provider": "BBC",
+      "title": "Boreen: A cog in the rise of daily quizzing Game creator Oisín McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.",
+      "status": "pending",
+      "firstSeenAt": 1798874101.8613994,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cq9881xjl9l4o",
+      "provider": "BBC",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "status": "pending",
+      "firstSeenAt": 1798874101.8618102,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/ckpqqe77nnepo",
+      "provider": "BBC",
+      "title": "The sidearm men - meet England's secret weapons",
+      "status": "pending",
+      "firstSeenAt": 1798874101.861831,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck9d78v0n5w0o",
+      "provider": "BBC",
+      "title": "From Gavin and Stacey to Jeeves - and a panto dream Berkhamsted's Adrian Scarborough talks life in the Hertfordshire town, his upcoming role as Jeeves and his pantomime dream.",
+      "status": "pending",
+      "firstSeenAt": 1798874101.8619404,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c90kk3nxrxl5o",
+      "provider": "BBC",
+      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+      "status": "pending",
+      "firstSeenAt": 1798874101.8619587,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cv8e0j996xnyo",
+      "provider": "BBC",
+      "title": "After almost a decade of devolution, is a watershed moment approaching for mayors?",
+      "status": "pending",
+      "firstSeenAt": 1798874101.9229043,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6n44wdwwjrpo",
+      "provider": "BBC",
+      "title": "Guernsey sees summer visitor boost - tourism board",
+      "status": "pending",
+      "firstSeenAt": 1798874101.922927,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ckx270ne2vjyo",
+      "provider": "BBC",
+      "title": "Never mind the Cotswolds, have you heard of the Notswolds?",
+      "status": "pending",
+      "firstSeenAt": 1798874101.9229734,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798874102.2060938,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798874102.2063127,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798874102.206332,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798874102.2065265,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/trumps-fresh-attempt-to-wipe-our-irans-leadership-appears-to-be-a-second-stab-at-the-same-goal",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798874102.2065434,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/2027/jan/02/west-midlands-police-must-talk-to-extremists-scott-green",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798874102.2067149,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/concrete-giants-new-zealands-divisive-brutalist-buildings-in-pictures",
+      "provider": "The Guardian",
+      "title": "Concrete giants: New Zealand’s divisive brutalist buildings – in pictures",
+      "status": "pending",
+      "firstSeenAt": 1798874102.2069821,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/us-and-israel-launch-joint-attack-on-iran-what-we-know-so-far-about-latest-strikes",
+      "provider": "The Guardian",
+      "title": "US and Israel launch joint attack on Iran: what we know so far about latest strikes",
+      "status": "pending",
+      "firstSeenAt": 1798874102.207005,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/ukraine-fears-loss-key-allies-far-right-ascends-europe",
+      "provider": "The Guardian",
+      "title": "‘Exactly what Putin hopes for’: Ukraine fears loss of key allies as far right ascends in Europe",
+      "status": "pending",
+      "firstSeenAt": 1798874102.2070446,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/china-boom-weight-loss-camps",
+      "provider": "The Guardian",
+      "title": "‘I wanted to change myself’: what’s behind China’s boom in weight-loss camps?",
+      "status": "pending",
+      "firstSeenAt": 1798874102.207063,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/the-message-behind-trump-s-strike-on-iran/107551248",
+      "provider": "ABC News Australia",
+      "title": "Trump delivered a lethal message to Iran in defiance of new Congress",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7222798,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/us-israel-strikes-against-iran-what-we-know-why-now/107551172",
+      "provider": "ABC News Australia",
+      "title": "What we know about the latest US-Israel strikes against Iran",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7223322,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/space-orbital-satellite-data-centres-google-spacex/107400488",
+      "provider": "ABC News Australia",
+      "title": "Data centre satellites are shaping up to be the next space race",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7223642,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/afl-hall-of-fame-carlton-legend-john-nicholls-obituary/107551382",
+      "provider": "ABC News Australia",
+      "title": "Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7225728,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/wa-community-in-shock-after-wagin-dumbleyung-road-fatal-attack/107550538",
+      "provider": "ABC News Australia",
+      "title": "Police video shows dramatic arrest after woman killed in random roadside attack",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7226393,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/qld-sunshine-oyster-launched-for-queensland/107551262",
+      "provider": "ABC News Australia",
+      "title": "Sydney rock oyster has new competition in Queensland",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7227888,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/sa-police-union-president-supports-members-after-custody-death/107551378",
+      "provider": "ABC News Australia",
+      "title": "Union boss outraged at 'appalling' rush to condemn police over death in custody",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7228348,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/grilled-salmon-and-lentil-salad/107529298",
+      "provider": "ABC News Australia",
+      "title": "Lightly spiced salmon and lentil salad is an easy weeknight dinner",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7229881,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/devonport-nye-assault-victim-cody-medcraft-recovery/107551142",
+      "provider": "ABC News Australia",
+      "title": "Alleged New Year's assault victim wakes from coma",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7235,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
+      "provider": "ABC News Australia",
+      "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7238317,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/denmark-wa-service-station-driveway-service/107547366",
+      "provider": "ABC News Australia",
+      "title": "Tourists enjoy 'old school luxury' when fuelling up",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7239523,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368",
+      "provider": "ABC News Australia",
+      "title": "Carlton and AFL pay tribute to legend John Nicholls",
+      "status": "pending",
+      "firstSeenAt": 1798874102.7249956,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 7,
+  "section_index": 8,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
