@@ -175874,9 +175874,281 @@
       "status": "pending",
       "firstSeenAt": 1798900206.5856256,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cqlyygk5gmglo",
+      "provider": "BBC",
+      "title": "Gracie Abrams announces engagement to actor Paul Mescal The American singer-songwriter shares a picture of her kissing the Gladiator II star with a ring on her finger. 3 hrs ago Culture",
+      "status": "pending",
+      "firstSeenAt": 1798918576.3735697,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c63ee5kp8q5yo",
+      "provider": "BBC",
+      "title": "How 'entertainers' Brighton are becoming Arsenal's closest title rivals",
+      "status": "pending",
+      "firstSeenAt": 1798918576.3736453,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/c9m22yp3gm28o",
+      "provider": "BBC",
+      "title": "Benitez appointed as Ipswich boss",
+      "status": "pending",
+      "firstSeenAt": 1798918576.3736591,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cw77715y23r2o",
+      "provider": "BBC",
+      "title": "UK flights to Middle East disrupted as travel warnings issued British Airways cancels flights to several airports until next week, with airline passengers advised to check before they travel. 5 hrs ago UK",
+      "status": "pending",
+      "firstSeenAt": 1798918576.3738635,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/ck0557qgqrppo",
+      "provider": "BBC",
+      "title": "Military action not the answer when dealing with Iran, Burnham tells BBC The prime minister says he told Trump a \"stronger response in terms of economic pressure\" is the right way to go. 23 mins ago UK",
+      "status": "pending",
+      "firstSeenAt": 1798918576.373897,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cwzr5gk76vj6o",
+      "provider": "BBC",
+      "title": "How Pepsi lost its fizz in the soda wars The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures. 18 hrs ago Business",
+      "status": "pending",
+      "firstSeenAt": 1798918576.3739111,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cqwyyjl0ll10o",
+      "provider": "BBC",
+      "title": "An appointment out of the blue - will Benitez save Ipswich?",
+      "status": "pending",
+      "firstSeenAt": 1798918576.3744812,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/cricket/articles/c60mmr74jjjmo",
+      "provider": "BBC",
+      "title": "Brook is not scared of high pace, says Root",
+      "status": "pending",
+      "firstSeenAt": 1798918576.3744953,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm877jv43422o",
+      "provider": "BBC",
+      "title": "'I will be fighting until my last day at Fulham' - Arbeloa still defiant",
+      "status": "pending",
+      "firstSeenAt": 1798918576.374509,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/weather/articles/cj7520xvewpwo",
+      "provider": "BBC",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027 A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027. 18 hrs ago",
+      "status": "pending",
+      "firstSeenAt": 1798918576.424813,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/weather/articles/cmgqq3kwnpp2o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.4248512,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c6pww7dl7ldgo",
+      "provider": "BBC",
+      "title": "Nigel Farage marries long-term partner Laure Ferrari The couple have been in a relationship for a number of years but had not previously announced their engagement. 1 day ago UK",
+      "status": "pending",
+      "firstSeenAt": 1798918576.4249024,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/environment/2027/jan/03/queensland-authorised-shooting-of-600-flying-foxes-in-2026",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7131147,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/why-us-israel-launched-fresh-airstrikes-iran",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7132494,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/trump-says-irans-supreme-leader-mojtaba-khamenei-killed-in-airstrikes",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7132711,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/middle-east-flights-cancelled-attacks-iran-us-israel",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.713285,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7132957,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.713402,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/02/california-storm-flooding",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7134762,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/democrats-call-for-trump-impeachment-us-strikes-iran",
+      "provider": "The Guardian",
+      "title": "Two Democrats call for Trump’s impeachment over US military strikes in Iran",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7135804,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/02/republicans-trump-iran-attacks",
+      "provider": "The Guardian",
+      "title": "Republicans rally around Trump after fresh military strikes in Iran",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7136216,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/commentisfree/2027/jan/02/trump-bombs-iran-gangster-president",
+      "provider": "The Guardian",
+      "title": "double quotation mark As Trump bombs Iran, there are ways to stop this gangster president. We must now try",
+      "status": "pending",
+      "firstSeenAt": 1798918576.713664,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/02/van-gogh-starry-night-red-paint",
+      "provider": "The Guardian",
+      "title": "Van Gogh’s Starry Night splashed with paint by man protesting US military aid to Israel",
+      "status": "pending",
+      "firstSeenAt": 1798918576.7136855,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/donald-trump-says-iran-supreme-leader-khamenei-killed/107551798",
+      "provider": "ABC News Australia",
+      "title": "Iran's supreme leader was killed in strikes, US and Israel say",
+      "status": "pending",
+      "firstSeenAt": 1798918577.244014,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/iran-us-israel-trump-strikes/107551688",
+      "provider": "ABC News Australia",
+      "title": "Trump claims colossal military victory as Iran's Supreme leader killed",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2440593,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/mojtaba-khamenei-is-killed-by-us-israeli-strikes/107552004",
+      "provider": "ABC News Australia",
+      "title": "Mojtaba Khamenei followed his father to power, and now to the grave",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2440906,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/what-lost-cargo-tells-us-about-the-ocean/107420096",
+      "provider": "ABC News Australia",
+      "title": "'The last Wild West': What lost cargo tells us about our oceans",
+      "status": "pending",
+      "firstSeenAt": 1798918577.244143,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/how-to-set-up-password-manager-and-passkeys/107505638",
+      "provider": "ABC News Australia",
+      "title": "Leave your same old passwords in 2026. Here's what to do instead",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2441895,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/us-cuba-military-strike-china-interests-energy/107544522",
+      "provider": "ABC News Australia",
+      "title": "Why Cuba matters to China and what Beijing stands to lose",
+      "status": "pending",
+      "firstSeenAt": 1798918577.244219,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/princess-catherine-wales-kate-birthday-monarchy-reset/107540252",
+      "provider": "ABC News Australia",
+      "title": "As she turns 45, Princess Catherine is ready to reset the monarchy",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2442448,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/japan-invisible-supply-ai-chain-turns-msg-to-microchips/107528958",
+      "provider": "ABC News Australia",
+      "title": "The unlikely ingredient behind almost every AI chip in the world",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2442954,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/central-station-records-50th-anniversary-vengaboys-heres-johnny/107508638",
+      "provider": "ABC News Australia",
+      "title": "The record store that took on the music industry and landed in court",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2444987,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/when-should-you-ring-your-bike-bell/107547742",
+      "provider": "ABC News Australia",
+      "title": "When should you ring your bike bell?",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2445407,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-03/hard-quiz-tom-gleeson/107344096",
+      "provider": "ABC News Australia",
+      "title": "New year, same mediocre Hard Quiz performance?",
+      "status": "pending",
+      "firstSeenAt": 1798918577.2445598,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 0,
+  "section_index": 1,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
