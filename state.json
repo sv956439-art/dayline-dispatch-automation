@@ -174890,9 +174890,353 @@
       "status": "pending",
       "firstSeenAt": 1798831070.2011764,
       "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/c5x220xz21k4o",
+      "provider": "BBC",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8110538,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260102-five-lifestyle-tweaks-to-help-you-live-well-for-longer",
+      "provider": "BBC",
+      "title": "Five lifestyle tweaks to live well for longer Simple, science-backed changes you can make now to keep yourself healthier in later life.",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8112934,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260424-diet-why-enjoying-your-food-is-key-to-weight-loss",
+      "provider": "BBC",
+      "title": "How enjoying your food could help you lose weight The mind-body connection can shape our appetite because our expectation of what we've eaten influences the brain's perceptions of hunger and satiation.",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8113139,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20251230-the-surprising-health-benefits-of-a-glass-of-orange-juice",
+      "provider": "BBC",
+      "title": "Is orange juice good for your health? The habit of drinking a glass of orange juice can have a considerable effect on your health.",
+      "status": "pending",
+      "firstSeenAt": 1798850853.811333,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/future/article/20260414-the-monkey-selfie-that-predicted-the-ai-age",
+      "provider": "BBC",
+      "title": "This monkey selfie will protect you from AI slop",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8113708,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cre339210x1ko",
+      "provider": "BBC",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "status": "pending",
+      "firstSeenAt": 1798850853.81141,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/news/articles/cv4gg681zw37o",
+      "provider": "BBC",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8114705,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cv1jj5w51450o",
+      "provider": "BBC",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump? Defeat to Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8117702,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/crgqq3ny2q4no",
+      "provider": "BBC",
+      "title": "My family received death threats - Calvert-Lewin",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8117845,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/darts/articles/cqdjj9g7pgg3o",
+      "provider": "BBC",
+      "title": "Littler to face Humphries in huge semi-final clash",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8117986,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.bbc.com/sport/football/articles/cm200xdy25yzo",
+      "provider": "BBC",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "status": "pending",
+      "firstSeenAt": 1798850853.8118117,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/australia-news/2027/jan/02/man-in-custody-after-woman-dies-and-another-hospitalised-after-alleged-attack-in-wa-ntwnfb",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.9684968,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.9686615,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.9686747,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.9688768,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.9688885,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.968901,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+      "provider": "The Guardian",
+      "title": "",
+      "status": "pending",
+      "firstSeenAt": 1798850853.968914,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones",
+      "provider": "The Guardian",
+      "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+      "status": "pending",
+      "firstSeenAt": 1798850853.9689915,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.theguardian.com/uk-news/gallery/2027/jan/01/new-years-day-swimmers-take-the-plunge-in-pictures",
+      "provider": "The Guardian",
+      "title": "New Year’s Day swimmers take the plunge – in pictures",
+      "status": "pending",
+      "firstSeenAt": 1798850853.9691417,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+      "provider": "ABC News Australia",
+      "title": "US and Israel launch fresh strikes on Iran, Trump and IDF confirm",
+      "status": "pending",
+      "firstSeenAt": 1798850854.388123,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/uk-generational-tobacco-cigarette-smoking-ban-explained/107551084",
+      "provider": "ABC News Australia",
+      "title": "UK enacts groundbreaking law to create smoke-free generation",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3883393,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/single-officer-police-station-victoria-birregurra/107402890",
+      "provider": "ABC News Australia",
+      "title": "Life as a small town's only police officer",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3883615,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/cuba-says-drones-at-bombed-military-site-strictly-for-defence/107550990",
+      "provider": "ABC News Australia",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3884063,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/nt-pigeon-racing-enthusiasts-hope-to-establish-official-club/107543802",
+      "provider": "ABC News Australia",
+      "title": "Unlikely friends with a pigeon 'obsession' hope to get club off the ground",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3885207,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/two-potential-lows-forming-either-side-qld-cape-york/107549636",
+      "provider": "ABC News Australia",
+      "title": "Dual tropical systems form near Queensland as weekend storms expected",
+      "status": "pending",
+      "firstSeenAt": 1798850854.388552,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/carlos-alcaraz-feeling-ready-to-defend-open-crown/107551050",
+      "provider": "ABC News Australia",
+      "title": "Alcaraz 'feeling ready' to defend Australian Open crown",
+      "status": "pending",
+      "firstSeenAt": 1798850854.388583,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/brisbane-international-olympic-redevelopments/107523946",
+      "provider": "ABC News Australia",
+      "title": "Brisbane International 'knocking on the door' to level up",
+      "status": "pending",
+      "firstSeenAt": 1798850854.388617,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534",
+      "provider": "ABC News Australia",
+      "title": "Historical submarine engine and circus tank hidden beneath Sydney's theatres",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3886456,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/bots-are-writing-5-star-reviews-how-to-spot-the-fakes/107547752",
+      "provider": "ABC News Australia",
+      "title": "Fake reviews can sound more human than human. Here's how to spot them",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3887022,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-01/new-year-2027-baby-police-victoria/107549054",
+      "provider": "ABC News Australia",
+      "title": "Presley makes an entrance as Victorians welcome the new year",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3890653,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/emergency-services-called-to-hope-valley-incident/107551154",
+      "provider": "ABC News Australia",
+      "title": "Police at scene of incident in Adelaide's north-east",
+      "status": "pending",
+      "firstSeenAt": 1798850854.389129,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252",
+      "provider": "ABC News Australia",
+      "title": "Sport steeped in tradition makes bid to feature at Brisbane Olympics",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3891535,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/december-weather-western-australia-picture-wrap/107543902",
+      "provider": "ABC News Australia",
+      "title": "Summer showcases the extremes of life in Western Australia",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3891776,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604",
+      "provider": "ABC News Australia",
+      "title": "These kelpies and their owners are training for success",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3892057,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/adelaide-36ers-under-new-coach-marko-marinovic/107547916",
+      "provider": "ABC News Australia",
+      "title": "Why Adelaide 36ers' shock coaching call is paying dividends",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3893511,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+      "provider": "ABC News Australia",
+      "title": "Sewage discharge in flooded waterways stops oyster harvesting",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3893821,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094",
+      "provider": "ABC News Australia",
+      "title": "Army beats navy in lesser-known Sydney Hobart competition",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3894129,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974",
+      "provider": "ABC News Australia",
+      "title": "Heat goes top of BBL as Hobart suffers injury blow",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3894572,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
+      "provider": "ABC News Australia",
+      "title": "Rainstorm postpones California's Rose Bowl game",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3894887,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/exotic-macaw-is-mums-best-friend-and-reason-to-leave-house/107473114",
+      "provider": "ABC News Australia",
+      "title": "Exotic macaw became woman's reason to leave her house",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3895185,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/family-donates-ultrasound-to-adelaide-wildlife-clinic/107546902",
+      "provider": "ABC News Australia",
+      "title": "Donated ultrasound a family legacy in action for Adelaide wildlife",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3895662,
+      "attemptedAt": 0
+    },
+    {
+      "sourceUrl": "https://www.abc.net.au/news/2027-01-02/act-orchestra-program-connecting-generations-through-music/107526944",
+      "provider": "ABC News Australia",
+      "title": "Canberra orchestra program connecting generations through music",
+      "status": "pending",
+      "firstSeenAt": 1798850854.3896222,
+      "attemptedAt": 0
     }
   ],
-  "section_index": 6,
+  "section_index": 7,
   "discovery_errors": [],
   "provider_index": 1,
   "researchPolicyVersion": 2,
